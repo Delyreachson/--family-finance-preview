@@ -221,7 +221,7 @@ $('changePasswordBtn').addEventListener('click',()=>{
  if(!isMobilePasswordDialog)$('currentPasswordInput').focus({preventScroll:true});
 });
 
-$('logoutBtn').addEventListener('click',async()=>{if(db)await db.auth.signOut();showLogin()});
+$('logoutBtn').addEventListener('click',async()=>{if(!db)return;const {error}=await db.auth.signOut();if(error)showToast('មិនអាចចាកចេញបានទេ៖ '+error.message,true)});
 $('repairCurrentDevicePushBtn').addEventListener('click',async()=>{
  const button=$('repairCurrentDevicePushBtn');
  button.disabled=true;
@@ -712,27 +712,41 @@ async function repairCurrentDevicePushSubscription(){
  showToast('បានជួសជុល Push Subscription លើឧបករណ៍នេះរួចរាល់។');
 }
 
-let appLoadingPromise=null,appVisible=false;
-async function showApp(){
+let appLoadingPromise=null,appLoadingRevision=-1,appVisible=false,authStateRevision=0;
+async function showApp(revision=authStateRevision){
+ if(revision!==authStateRevision)return;
  if(appVisible)return;
- if(appLoadingPromise)return appLoadingPromise;
+ if(appLoadingPromise&&appLoadingRevision===revision)return appLoadingPromise;
  document.documentElement.classList.add('data-loading');
- appLoadingPromise=(async()=>{
+ const startup=(async()=>{
   $('loginPanel').classList.add('hidden');syncBrowserChromeTheme(document.documentElement.dataset.theme||'light');document.body.classList.add('app-authenticated');$('appPanel').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');$('themeToggle').classList.remove('hidden');$('changePasswordBtn').classList.remove('hidden');
   await Promise.all([loadCategories(),loadTransactions(),loadSavingsGoals()]);
-   void loadDailyExpenseNotificationSettings();
+  // A sign-out or newer auth event may arrive while startup data is loading.
+  // Never let an older startup reveal the authenticated UI after that transition.
+  if(revision!==authStateRevision)return;
+  void loadDailyExpenseNotificationSettings();
   void loadNotificationDashboard();
   void loadBackupReminderStatus();
   void loadAdvancedSecurityMonitor(true);
   subscribeCategories();appVisible=true;
  })();
- try{return await appLoadingPromise}
+ appLoadingPromise=startup;appLoadingRevision=revision;
+ try{return await startup}
  finally{
-  appLoadingPromise=null;
-  document.documentElement.classList.remove('data-loading');
+  if(appLoadingPromise===startup){appLoadingPromise=null;appLoadingRevision=-1}
+  if(revision===authStateRevision)document.documentElement.classList.remove('data-loading');
  }
 }
-function showLogin(){appVisible=false;if(categoryChannel&&db){db.removeChannel(categoryChannel);categoryChannel=null}document.body.classList.remove('app-authenticated');$('appPanel').classList.add('hidden');$('loginPanel').classList.remove('hidden');syncBrowserChromeTheme(document.documentElement.dataset.theme||'light');$('logoutBtn').classList.add('hidden');$('themeToggle').classList.add('hidden');$('changePasswordBtn').classList.add('hidden')}
+function showLogin(revision=authStateRevision){
+ if(revision!==authStateRevision)return;
+ appVisible=false;
+ if(categoryChannel&&db){db.removeChannel(categoryChannel);categoryChannel=null}
+ document.documentElement.classList.remove('data-loading');
+ document.body.classList.remove('app-authenticated');
+ $('appPanel').classList.add('hidden');$('loginPanel').classList.remove('hidden');
+ syncBrowserChromeTheme(document.documentElement.dataset.theme||'light');
+ $('logoutBtn').classList.add('hidden');$('themeToggle').classList.add('hidden');$('changePasswordBtn').classList.add('hidden');
+}
 
 function formatSecurityMonitorDate(value){
  if(!value)return 'មិនមានទិន្នន័យ';
@@ -1890,7 +1904,9 @@ if(db){
  // Defer UI/data work out of the auth callback to avoid holding the auth lock.
  db.auth.onAuthStateChange((event,session)=>{
   if(event==='PASSWORD_RECOVERY'){
+   const revision=++authStateRevision;
    setTimeout(()=>{
+    if(revision!==authStateRevision)return;
     document.documentElement.classList.remove('auth-initializing');
     $('appPanel').classList.add('hidden');
     $('loginPanel').classList.remove('hidden');
@@ -1900,14 +1916,16 @@ if(db){
    return;
   }
   if(event==='INITIAL_SESSION'||event==='SIGNED_IN'||event==='SIGNED_OUT'){
+   const revision=++authStateRevision;
    setTimeout(()=>{
+    if(revision!==authStateRevision)return;
     if(session){
-     const startup=showApp();
+     const startup=showApp(revision);
      document.documentElement.classList.remove('auth-initializing');
      void startup.catch(error=>{console.error('Family Finance startup failed:',error);showToast('មិនអាចផ្ទុកទិន្នន័យបានទេ។ សូមពិនិត្យការតភ្ជាប់។',true)});
     }else{
      document.documentElement.classList.remove('auth-initializing');
-     if(event==='INITIAL_SESSION'||event==='SIGNED_OUT'){showLogin();restoreLoginForm()}
+     if(event==='INITIAL_SESSION'||event==='SIGNED_OUT'){showLogin(revision);restoreLoginForm()}
     }
    },0);
   }
