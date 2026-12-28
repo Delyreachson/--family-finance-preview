@@ -168,6 +168,15 @@
 }
 
 
+/* Restore the original mobile menu vertical position (removed in PR #975). */
+@media (max-width: 760px) {
+  .mobile-bottom-nav a,
+  .mobile-bottom-nav button {
+    position: relative !important;
+    top: -12px !important;
+  }
+}
+
 /* Keep each mobile menu SVG optically centered inside its circular icon badge. */
 @media (max-width: 760px) {
   .mobile-bottom-nav a > span:first-child > svg,
