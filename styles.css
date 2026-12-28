@@ -18914,3 +18914,16 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
     background-color: #edf2fb !important;
   }
 }
+
+
+/* Fix iOS mobile Login safe-area/status-bar: use the same soft surface as the Login card.
+   Override the earlier page gradient, which otherwise remains visible above the card. */
+@media (max-width: 760px) {
+  html:has(#loginPanel:not(.hidden)) {
+    background: #f8faff !important;
+  }
+  body:has(#loginPanel:not(.hidden)) {
+    background: linear-gradient(145deg, #f8faff 0%, #edf2fb 100%) !important;
+    background-attachment: scroll !important;
+  }
+}
