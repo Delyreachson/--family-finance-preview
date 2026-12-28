@@ -7079,10 +7079,8 @@ dialog.savings-contribution-modal textarea:focus{
 }
 
 @media (max-width: 760px) {
-  body:has(#appPanel:not(.hidden)) .shell {
-    padding-top: 0 !important;
-  }
-
+  /* Restore the original shell top inset (18px, or 14px on narrow phones).
+     Keep the shared 8px gap before the first panel. */
   #appPanel > .app-view:not(.hidden) {
     padding-top: 8px !important;
   }
