@@ -300,7 +300,7 @@
   }
 
   .mobile-more-menu {
-    bottom: calc(106px + env(safe-area-inset-bottom, 0px)) !important;
+    bottom: calc(91px + env(safe-area-inset-bottom, 0px)) !important;
   }
 
   .mobile-more-menu a {
