@@ -12,8 +12,8 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#f8faff",
-  "theme_color": "#f8faff",
+  "background_color": "#071426",
+  "theme_color": "#071426",
   "icons": [
     {
       "src": "icons/family-finance-original.jpg",
