@@ -18989,3 +18989,28 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
     touch-action: manipulation !important;
   }
 }
+
+
+/* Unified Login palette: use the original deep navy for both page canvas and Login card. */
+html:has(#loginPanel:not(.hidden)),
+body:has(#loginPanel:not(.hidden)) {
+  background: #071426 !important;
+  background-color: #071426 !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+  background: #071426 !important;
+  background-image: none !important;
+  color: #f7f9fc !important;
+  border: 2px solid #B89552 !important;
+}
+@media (max-width: 760px) {
+  html:has(#loginPanel:not(.hidden)),
+  body:has(#loginPanel:not(.hidden)) {
+    background: #071426 !important;
+    background-color: #071426 !important;
+    background-image: none !important;
+  }
+  body:has(#loginPanel:not(.hidden)) .shell {
+    background: transparent !important;
+  }
+}
