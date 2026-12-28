@@ -738,36 +738,39 @@
 }
 
 
-/* Mobile menu: set the background bar to the requested 70px height while keeping five items comfortably sized. */
+/* Mobile menu: increase background bar to 80px and make all five menu items visibly larger. */
 @media (max-width: 760px) {
   .mobile-bottom-nav {
     box-sizing: border-box !important;
-    min-height: 70px !important;
-    height: 70px !important;
+    min-height: 80px !important;
+    height: 80px !important;
     padding: 4px 7px calc(4px + env(safe-area-inset-bottom, 0px)) !important;
     align-items: center !important;
   }
 
   .mobile-bottom-nav a,
   .mobile-bottom-nav button {
-    min-height: 60px !important;
+    min-height: 72px !important;
     justify-content: center !important;
-    gap: 4px !important;
+    gap: 5px !important;
     padding: 2px !important;
-    font-size: 10.5px !important;
+    font-size: 12px !important;
+    font-weight: 750 !important;
+    line-height: 1.25 !important;
   }
 
   .mobile-bottom-nav a > span:first-child,
   .mobile-bottom-nav button > span:first-child {
-    width: 36px !important;
-    height: 36px !important;
-    flex-basis: 36px !important;
+    width: 42px !important;
+    height: 42px !important;
+    flex-basis: 42px !important;
+    font-size: 23px !important;
   }
 
   .mobile-bottom-nav a > span:first-child > svg,
   .mobile-bottom-nav button > span:first-child > svg {
-    width: 22px !important;
-    height: 22px !important;
-    flex-basis: 22px !important;
+    width: 25px !important;
+    height: 25px !important;
+    flex-basis: 25px !important;
   }
 }
