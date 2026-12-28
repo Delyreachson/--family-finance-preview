@@ -4058,7 +4058,7 @@ body:has(#loginPanel:not(.hidden)) {
 @supports (padding: env(safe-area-inset-top)) {
   html:has(#loginPanel:not(.hidden)),
   body:has(#loginPanel:not(.hidden)) {
-    background-color: #f5f0e6;
+    background-color: #071426;
   }
 }
 
@@ -18951,5 +18951,41 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
     body:has(#loginPanel:not(.hidden)) .shell {
       padding-top: calc(18px + env(safe-area-inset-top)) !important;
     }
+  }
+}
+
+
+/* iPhone Home Screen Login: keep the safe-area canvas navy and ensure form controls receive taps and text input. */
+@media (max-width: 760px) {
+  html:has(#loginPanel:not(.hidden)) {
+    background: #071426 !important;
+    background-color: #071426 !important;
+  }
+  body:has(#loginPanel:not(.hidden)) {
+    background: #071426 !important;
+    background-color: #071426 !important;
+    background-image: radial-gradient(ellipse at 50% 8%, rgba(33,73,119,.42), transparent 48%), linear-gradient(145deg,#071426 0%,#0b1c32 55%,#101f35 100%) !important;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+    position: relative !important;
+    z-index: 2 !important;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginForm,
+  body:has(#loginPanel:not(.hidden)) #loginForm label,
+  body:has(#loginPanel:not(.hidden)) #loginForm .password-field {
+    position: relative !important;
+    z-index: 3 !important;
+    pointer-events: auto !important;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginForm input#email,
+  body:has(#loginPanel:not(.hidden)) #loginForm input#password {
+    position: relative !important;
+    z-index: 4 !important;
+    display: block !important;
+    pointer-events: auto !important;
+    -webkit-user-select: text !important;
+    user-select: text !important;
+    -webkit-touch-callout: default;
+    touch-action: manipulation !important;
   }
 }
