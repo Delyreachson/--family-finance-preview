@@ -18903,3 +18903,14 @@ body:has(#loginPanel:not(.hidden)) #loginForm .password-field > #password:focus 
 body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
   border: 2px solid #B89552 !important;
 }
+
+
+/* Mobile Login: align the browser/status-bar top area with the Login page's soft blue-gray canvas. */
+@media (max-width: 760px) {
+  html:has(#loginPanel:not(.hidden)) {
+    background-color: #edf2fb !important;
+  }
+  body:has(#loginPanel:not(.hidden)) {
+    background-color: #edf2fb !important;
+  }
+}
