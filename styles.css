@@ -19021,3 +19021,14 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
   background: #10243B !important;
   background-image: none !important;
 }
+
+
+/* Savings deposit form: override the global .form-grid 22px top margin.
+   The heading and form are adjacent siblings, so reducing only panel-head spacing
+   cannot remove the form's own margin. Apply the tighter gap on desktop and mobile. */
+#savingsGoalsView .savings-goal-form-panel > .panel-head {
+  margin-bottom: 0 !important;
+}
+#savingsGoalsView .savings-goal-form-panel > #savingsGoalForm {
+  margin-top: 4px !important;
+}
