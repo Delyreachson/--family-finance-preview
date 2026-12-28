@@ -40,7 +40,8 @@ function syncBrowserChromeTheme(theme){
  const loginVisible = Boolean(loginPanel && !loginPanel.classList.contains('hidden'));
  // Keep the installed iPhone Home Screen Login safe area on the same navy
  // canvas as the Login screen, independent of the saved app theme.
- const color = loginVisible ? '#071426' : (dark ? '#142b43' : '#d9edff');
+ // Match the iPhone Home Screen safe area to the Login card's deep-navy surface.
+ const color = loginVisible ? '#172e49' : (dark ? '#142b43' : '#d9edff');
  const themeMeta = document.querySelector('meta[name="theme-color"]');
  const statusBarMeta = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]');
  if(themeMeta)themeMeta.setAttribute('content',color);
