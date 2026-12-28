@@ -761,3 +761,45 @@
     top: 14px !important;
   }
 }
+
+/* Final mobile More-menu overrides.
+   Earlier legacy rules enlarged this panel later in the stylesheet and overrode
+   the previous compact settings. Keep this final block authoritative. */
+@media (max-width: 760px) {
+  #mobileMoreMenu.mobile-more-menu {
+    top: auto !important;
+    right: 8px !important;
+    bottom: calc(74px + env(safe-area-inset-bottom, 0px)) !important;
+    left: auto !important;
+    width: min(248px, calc(100vw - 32px)) !important;
+    max-width: calc(100vw - 32px) !important;
+    box-sizing: border-box !important;
+    padding: 6px !important;
+    gap: 3px !important;
+  }
+
+  #mobileMoreMenu.mobile-more-menu a,
+  #mobileMoreMenu.mobile-more-menu button {
+    box-sizing: border-box !important;
+    min-height: 39px !important;
+    padding: 6px 9px !important;
+    gap: 8px !important;
+    border-radius: 9px !important;
+    font-size: 11px !important;
+    line-height: 1.25 !important;
+    font-weight: 600 !important;
+  }
+
+  #mobileMoreMenu.mobile-more-menu .finance-menu-svg {
+    width: 17px !important;
+    height: 17px !important;
+  }
+
+  #mobileMoreMenu.mobile-more-menu > a > span,
+  #mobileMoreMenu.mobile-more-menu .mobile-utility-icon {
+    width: 18px !important;
+    min-width: 18px !important;
+    height: 18px !important;
+    flex: 0 0 18px !important;
+  }
+}
