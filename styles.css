@@ -18480,3 +18480,234 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
     background: var(--page-glow) !important;
   }
 }
+
+
+/* Elegant Dark Finance login — identical palette in Light and Dark app themes. */
+html:has(#loginPanel:not(.hidden)),
+body:has(#loginPanel:not(.hidden)) {
+  min-height: 100%;
+  background: #071426 !important;
+  color: #f7f9fc !important;
+}
+body:has(#loginPanel:not(.hidden)) {
+  min-height: 100vh;
+  min-height: 100svh;
+  background:
+    radial-gradient(ellipse at 50% 8%, rgba(33,73,119,.42), transparent 48%),
+    linear-gradient(145deg,#071426 0%,#0b1c32 55%,#101f35 100%) !important;
+  background-attachment: fixed !important;
+}
+body:has(#loginPanel:not(.hidden)) .shell {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  isolation: isolate;
+}
+body:has(#loginPanel:not(.hidden)) .shell::before,
+body:has(#loginPanel:not(.hidden)) .shell::after {
+  opacity: .42;
+  border-color: rgba(213,174,91,.12);
+  pointer-events: none;
+}
+body:has(#loginPanel:not(.hidden)) .topbar {
+  display: none !important;
+}
+body:has(#loginPanel:not(.hidden)) #setupNotice {
+  width: min(100%, 430px);
+  margin: 0 auto 14px;
+  color: #f7f9fc;
+  background: #142943;
+  border: 1px solid rgba(213,174,91,.35);
+}
+body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+  width: min(100%, 440px);
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 36px 34px 28px;
+  border: 1px solid rgba(213,174,91,.28) !important;
+  border-radius: 25px;
+  color: #f7f9fc !important;
+  text-align: center;
+  background: linear-gradient(160deg,rgba(23,46,73,.98),rgba(12,29,49,.99)) !important;
+  box-shadow: 0 28px 75px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.045) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+body:has(#loginPanel:not(.hidden)) .login-mark {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 16px;
+  overflow: hidden;
+  border-radius: 21px;
+  border: 1px solid rgba(220,184,107,.45);
+  box-shadow: 0 8px 26px rgba(0,0,0,.28);
+}
+body:has(#loginPanel:not(.hidden)) .login-mark img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  border-radius: inherit;
+}
+body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow {
+  color: #dfbd78 !important;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 2.5px;
+}
+body:has(#loginPanel:not(.hidden)) #loginPanel h2 {
+  margin: 9px 0 7px;
+  color: #fff !important;
+  font-size: clamp(22px,3vw,26px);
+  font-weight: 750;
+}
+body:has(#loginPanel:not(.hidden)) #loginPanel .muted {
+  color: #bdc9d8 !important;
+  line-height: 1.7;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm {
+  display: grid;
+  gap: 15px;
+  margin-top: 24px;
+  text-align: left;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm label,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm label {
+  display: grid;
+  gap: 8px;
+  color: #f0f3f8 !important;
+  font-size: 13px;
+  font-weight: 650;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm input,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  color: #fff !important;
+  background: #0a1b2e !important;
+  border: 1px solid #344a63 !important;
+  border-radius: 11px;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,.18);
+}
+body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input::placeholder {
+  color: #8fa0b5 !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm input:focus,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input:focus {
+  outline: none;
+  border-color: #d9b56c !important;
+  box-shadow: 0 0 0 3px rgba(217,181,108,.16) !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .password-field {
+  position: relative;
+  width: 100%;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .password-field > #password {
+  padding-right: 58px;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .password-field > .password-toggle {
+  color: #d9b56c !important;
+}
+body:has(#loginPanel:not(.hidden)) .login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .remember-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d7e0eb !important;
+  font-size: 12px;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .remember-option input {
+  width: 16px;
+  min-height: 16px;
+  accent-color: #d9b56c;
+}
+body:has(#loginPanel:not(.hidden)) .login-link {
+  color: #e3c27e !important;
+  font-size: 12px;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .login-submit,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit {
+  width: 100%;
+  min-height: 49px;
+  margin-top: 3px;
+  color: #17243a !important;
+  background: linear-gradient(135deg,#f0d69b,#c99b4c) !important;
+  border: 1px solid #e5c47f !important;
+  border-radius: 12px;
+  box-shadow: 0 9px 24px rgba(201,155,76,.2) !important;
+  font-weight: 800;
+  letter-spacing: .2px;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:hover,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .message,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .message {
+  color: #dce7f3 !important;
+  overflow-wrap: anywhere;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm .message.error,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .message.error {
+  color: #ffaaa5 !important;
+}
+body:has(#loginPanel:not(.hidden)) .login-privacy {
+  margin: 19px 0 0;
+  color: #aebdd0 !important;
+  font-size: 11px;
+}
+body:has(#loginPanel:not(.hidden)) .login-privacy span {
+  color: #dfbd78 !important;
+}
+body:has(#loginPanel:not(.hidden)) .recovery-cancel {
+  justify-self: center;
+}
+body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
+  display: none !important;
+}
+@media (max-width: 760px) {
+  body:has(#loginPanel:not(.hidden)) .shell {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 22px 16px;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+    width: min(100%, 430px);
+    max-width: 430px;
+    margin: 0 auto;
+    padding: 29px 22px 23px;
+    border-radius: 22px;
+  }
+  body:has(#loginPanel:not(.hidden)) .login-mark {
+    width: 66px;
+    height: 66px;
+    margin-bottom: 13px;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginForm,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm {
+    gap: 13px;
+    margin-top: 20px;
+  }
+}
+@media (max-width: 380px) {
+  body:has(#loginPanel:not(.hidden)) .shell { padding: 16px 12px; }
+  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card { padding: 24px 17px 20px; }
+  body:has(#loginPanel:not(.hidden)) .login-options { flex-wrap: wrap; }
+}
