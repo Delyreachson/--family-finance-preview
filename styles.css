@@ -19018,6 +19018,6 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
 
 /* Login card interior: brighter blue surface on both desktop and mobile. */
 body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-  background: #1D3F5C !important;
+  background: #193653 !important;
   background-image: none !important;
 }
