@@ -1417,3 +1417,31 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card
   background: #10243B !important;
   background-image: none !important;
 }
+
+/* Mobile Login: center the login card within the available screen height.
+   This is intentionally mobile-only; desktop positioning is unchanged. */
+@media (max-width: 760px) {
+  html:has(#loginPanel:not(.hidden)),
+  body:has(#loginPanel:not(.hidden)) {
+    min-height: 100%;
+  }
+
+  body:has(#loginPanel:not(.hidden)) .shell {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: max(12px, env(safe-area-inset-top));
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+    flex: 0 0 auto;
+    margin: auto !important;
+  }
+}
