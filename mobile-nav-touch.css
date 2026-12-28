@@ -848,3 +848,15 @@
     background: transparent !important;
   }
 }
+
+
+/* Mobile menu: add a green top-only frame line above the five navigation items. */
+@media (max-width: 760px) {
+  .mobile-bottom-nav {
+    border-top: 2px solid #168e7a !important;
+  }
+
+  :root[data-theme="dark"] .mobile-bottom-nav {
+    border-top-color: #70c9a8 !important;
+  }
+}
