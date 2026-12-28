@@ -545,7 +545,7 @@
 
   #appPanel > .app-view:not(.hidden) {
     box-sizing: border-box !important;
-    padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px)) !important;
+    padding-bottom: 93px !important;
   }
 
   #appPanel > .app-view:not(.hidden) > :last-child {
