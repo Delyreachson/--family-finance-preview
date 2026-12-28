@@ -463,12 +463,6 @@
 }
 
 
-/* Keep mobile scroll arrows exactly 8px above the 85px bottom navigation bar. */
-@media (max-width: 760px) {
-  .page-scroll-controls {
-    bottom: 93px !important;
-  }
-
   .app-toast {
     bottom: calc(104px + env(safe-area-inset-bottom, 0px)) !important;
   }
@@ -808,11 +802,11 @@
 /* Enforce the original mobile top inset after all shared/navigation overrides. */
 @media (max-width: 760px) {
   body:has(#appPanel:not(.hidden)) .shell {
-    padding-top: 26px !important;
+    padding-top: 34px !important;
   }
 }
 @media (max-width: 420px) {
   body:has(#appPanel:not(.hidden)) .shell {
-    padding-top: 22px !important;
+    padding-top: 30px !important;
   }
 }
