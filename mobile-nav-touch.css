@@ -738,22 +738,22 @@
 }
 
 
-/* Mobile menu: set only the background bar height to 90px.
+/* Mobile menu: set only the background bar height to 85px.
    Preserve the existing menu item size, spacing, and alignment. */
 @media (max-width: 760px) {
   .mobile-bottom-nav {
     box-sizing: border-box !important;
-    min-height: 90px !important;
-    height: 90px !important;
+    min-height: 85px !important;
+    height: 85px !important;
   }
 }
 
 
-/* Move all five mobile bottom-menu items 12px down from their original position. */
+/* Move all five mobile bottom-menu items 16px down from their original position. */
 @media (max-width: 760px) {
   .mobile-bottom-nav a,
   .mobile-bottom-nav button {
     position: relative !important;
-    top: 12px !important;
+    top: 16px !important;
   }
 }
