@@ -17444,3 +17444,10 @@ dialog.transaction-modal[data-receipt-image-dialog="true"] .delete-confirm-actio
 {
     display: none !important;
   }}
+
+/* Mobile only: lower the floating TOP/DOWN controls slightly. */
+@media (max-width: 760px) {
+  .page-scroll-controls {
+    bottom: calc(6px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
