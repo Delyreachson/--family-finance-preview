@@ -300,12 +300,16 @@
   }
 
   .mobile-more-menu {
-    bottom: calc(91px + env(safe-area-inset-bottom, 0px)) !important;
+    bottom: calc(87px + env(safe-area-inset-bottom, 0px)) !important;
+    width: min(280px, calc(100vw - 20px)) !important;
+    padding: 8px !important;
   }
 
-  .mobile-more-menu a {
-    min-height: 52px !important;
-    padding: 12px 14px !important;
+  .mobile-more-menu a,
+  .mobile-more-menu button {
+    min-height: 46px !important;
+    padding: 9px 12px !important;
+    font-size: 13px !important;
     touch-action: manipulation;
   }
 }
