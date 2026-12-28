@@ -749,11 +749,11 @@
 }
 
 
-/* Move all five mobile bottom-menu items 8px down from their original position. */
+/* Move all five mobile bottom-menu items 12px down from their original position. */
 @media (max-width: 760px) {
   .mobile-bottom-nav a,
   .mobile-bottom-nav button {
     position: relative !important;
-    top: 8px !important;
+    top: 12px !important;
   }
 }
