@@ -18647,8 +18647,8 @@ body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit {
   min-height: 49px;
   margin-top: 3px;
   color: #17243a !important;
-  background: linear-gradient(135deg,#f0d69b,#c99b4c) !important;
-  border: 1px solid #e5c47f !important;
+  background: linear-gradient(135deg,#d6ad5d 0%,#b98532 100%) !important;
+  border: 1px solid #e2bd76 !important;
   border-radius: 12px;
   box-shadow: 0 9px 24px rgba(201,155,76,.2) !important;
   font-weight: 800;
