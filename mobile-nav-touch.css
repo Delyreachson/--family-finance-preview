@@ -771,7 +771,7 @@
     right: 8px !important;
     bottom: calc(58px + env(safe-area-inset-bottom, 0px)) !important;
     left: auto !important;
-    width: min(218px, calc(100vw - 32px)) !important;
+    width: min(225px, calc(100vw - 32px)) !important;
     max-width: calc(100vw - 32px) !important;
     box-sizing: border-box !important;
     padding: 5px !important;
@@ -781,7 +781,7 @@
   #mobileMoreMenu.mobile-more-menu a,
   #mobileMoreMenu.mobile-more-menu button {
     box-sizing: border-box !important;
-    min-height: 37px !important;
+    min-height: 38px !important;
     padding: 5px 8px !important;
     gap: 7px !important;
     border-radius: 9px !important;
