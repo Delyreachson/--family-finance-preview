@@ -18897,3 +18897,9 @@ body:has(#loginPanel:not(.hidden)) #loginForm .password-field > #password:focus 
     margin-top: 12px;
   }
 }
+
+
+/* Login card outer frame: match the Email and Password gold border color at 2px. */
+body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+  border: 2px solid #B89552 !important;
+}
