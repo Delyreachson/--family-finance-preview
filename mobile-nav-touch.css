@@ -754,6 +754,6 @@
   .mobile-bottom-nav a,
   .mobile-bottom-nav button {
     position: relative !important;
-    top: 16px !important;
+    top: 14px !important;
   }
 }
