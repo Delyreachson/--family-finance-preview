@@ -848,3 +848,16 @@
     background: transparent !important;
   }
 }
+
+
+/* Keep mobile navigation completely hidden while the startup/auth loading screen is active. */
+@media(max-width:760px){
+  html.auth-initializing .mobile-bottom-nav,
+  html.data-loading .mobile-bottom-nav,
+  html.auth-initializing .mobile-more-menu,
+  html.data-loading .mobile-more-menu{
+    display:none !important;
+    visibility:hidden !important;
+    pointer-events:none !important;
+  }
+}
