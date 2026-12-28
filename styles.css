@@ -1430,12 +1430,6 @@ body.sidebar-open{overflow:hidden}
 .app-view{width:100%;min-width:0;scroll-margin-top:18px}
 .app-view.hidden{display:none!important}
 .sidebar-nav a[aria-current="page"]{background:#ffffff20;color:#fff;box-shadow:inset 3px 0 #76d7c1}
-.page-scroll-controls{position:fixed;z-index:900;right:max(18px,calc((100vw - 1180px)/2 + 18px));bottom:22px;display:flex;flex-direction:column;gap:9px}
-.scroll-control{width:43px;height:43px;border:1px solid var(--border-main);border-radius:14px;background:var(--surface);color:var(--text-main);font:700 23px/1 'Kantumruy Pro',sans-serif;box-shadow:0 7px 22px rgba(13,35,60,.18);cursor:pointer;transition:transform .18s ease,background .18s ease}
-.scroll-control:hover{transform:translateY(-2px);background:var(--surface-soft);border-color:#168e7a}
-.scroll-control[hidden]{display:none}
-@media(max-width:760px){.page-scroll-controls{right:12px;bottom:14px}.scroll-control{width:40px;height:40px;border-radius:12px}}
-@media(prefers-reduced-motion:reduce){.scroll-control{transition:none}}
 
 
 /* Keep the three header actions compact and on one row on mobile. */
@@ -4275,30 +4269,6 @@ html.auth-initializing body::after {
 }
 
 
-/* Move desktop scroll controls a little farther left for easier clicking. */
-@media(min-width:761px){
-  .page-scroll-controls{right:40px}
-}
-
-/* Improve visibility of floating scroll controls and give the arrows a clear contrasting color. */
-.page-scroll-controls .scroll-control{
-  background:#087f8c;
-  border:1px solid #066674;
-  color:#ffffff;
-  -webkit-text-fill-color:#ffffff;
-  box-shadow:0 5px 18px rgba(4,76,88,.32);
-}
-.page-scroll-controls .scroll-control:hover{
-  background:#066674;
-  border-color:#044e59;
-  color:#ffffff;
-  -webkit-text-fill-color:#ffffff;
-}
-.page-scroll-controls .scroll-control:focus-visible{
-  outline:3px solid #f4c95d;
-  outline-offset:3px;
-}
-
 
 /* Change Password form uses the shared accessible modal and full-width fields. */
 #changePasswordForm{grid-template-columns:1fr;gap:13px}
@@ -4595,19 +4565,6 @@ html.auth-initializing body::after {
   }
 }
 
-
-/* Keep the up/down scroll symbols precisely centered in their buttons on every screen size. */
-.page-scroll-controls .scroll-control{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:0;
-  line-height:1;
-  text-align:center;
-  -webkit-appearance:none;
-  appearance:none;
-  vertical-align:middle;
-}
 
 
 /* Dashboard daily-expense table: use the shared dark palette for mobile transaction cards. */
@@ -8631,14 +8588,6 @@ dialog.savings-contribution-modal textarea:focus{
   }
 }
 
-
-/* Desktop-only: move the floating page scroll controls closer to the right edge.
-   Mobile positioning is unchanged. */
-@media (min-width: 761px) {
-  .page-scroll-controls {
-    right: 6px !important;
-  }
-}
 
 /* Keep the desktop Logout label red while the other sidebar items stay green. */
 @media (min-width: 761px) {
@@ -17443,9 +17392,3 @@ dialog.transaction-modal[data-receipt-image-dialog="true"] .delete-confirm-actio
     display: none !important;
   }}
 
-/* Mobile only: lower the floating TOP/DOWN controls slightly. */
-@media (max-width: 760px) {
-  .page-scroll-controls {
-    bottom: calc(6px + env(safe-area-inset-bottom, 0px)) !important;
-  }
-}
