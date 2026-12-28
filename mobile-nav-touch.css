@@ -808,11 +808,11 @@
 /* Enforce the original mobile top inset after all shared/navigation overrides. */
 @media (max-width: 760px) {
   body:has(#appPanel:not(.hidden)) .shell {
-    padding-top: 18px !important;
+    padding-top: 26px !important;
   }
 }
 @media (max-width: 420px) {
   body:has(#appPanel:not(.hidden)) .shell {
-    padding-top: 14px !important;
+    padding-top: 22px !important;
   }
 }
