@@ -765,7 +765,7 @@
     right: 8px !important;
     bottom: calc(58px + env(safe-area-inset-bottom, 0px)) !important;
     left: auto !important;
-    width: min(225px, calc(100vw - 32px)) !important;
+    width: min(228px, calc(100vw - 32px)) !important;
     max-width: calc(100vw - 32px) !important;
     box-sizing: border-box !important;
     padding: 5px !important;
@@ -775,7 +775,7 @@
   #mobileMoreMenu.mobile-more-menu a,
   #mobileMoreMenu.mobile-more-menu button {
     box-sizing: border-box !important;
-    min-height: 38px !important;
+    min-height: 35px !important;
     padding: 5px 8px !important;
     gap: 7px !important;
     border-radius: 9px !important;
@@ -808,5 +808,43 @@
 @media (max-width: 420px) {
   body:has(#appPanel:not(.hidden)) .shell {
     padding-top: 30px !important;
+  }
+}
+
+
+/* Keep all three mobile utility actions left-aligned and visually neutral.
+   Explicitly reset native/legacy button presentation only inside the mobile More menu. */
+@media (max-width: 760px) {
+  #mobileMoreMenu #mobileThemeToggleBtn,
+  #mobileMoreMenu #mobileChangePasswordBtn,
+  #mobileMoreMenu #mobileLogoutBtn {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    text-align: left !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    appearance: none !important;
+    -webkit-appearance: none !important;
+  }
+
+  #mobileMoreMenu #mobileThemeToggleBtn > span:last-child,
+  #mobileMoreMenu #mobileChangePasswordBtn > span:last-child,
+  #mobileMoreMenu #mobileLogoutBtn > span:last-child {
+    display: block !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    text-align: left !important;
+  }
+
+  #mobileMoreMenu #mobileThemeToggleBtn:hover,
+  #mobileMoreMenu #mobileThemeToggleBtn:active,
+  #mobileMoreMenu #mobileChangePasswordBtn:hover,
+  #mobileMoreMenu #mobileChangePasswordBtn:active,
+  #mobileMoreMenu #mobileLogoutBtn:hover,
+  #mobileMoreMenu #mobileLogoutBtn:active {
+    background: transparent !important;
   }
 }
