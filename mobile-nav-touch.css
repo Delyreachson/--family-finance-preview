@@ -623,7 +623,7 @@
 /* Slightly enlarge the existing mobile menu without changing its layout or behavior. */
 @media (max-width: 760px) {
   .mobile-bottom-nav {
-    min-height: 92px !important;
+    min-height: 82px !important;
   }
 
   .mobile-bottom-nav a,
