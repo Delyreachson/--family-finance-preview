@@ -19021,3 +19021,15 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
   background: #10243B !important;
   background-image: none !important;
 }
+
+
+/* Savings deposit form: bring the section heading closer to the first field label
+   consistently on desktop and mobile, without changing typography or controls. */
+#savingsGoalsView .savings-goal-form-panel > .panel-head{
+  margin-bottom:8px;
+}
+@media(max-width:760px){
+  #savingsGoalsView .savings-goal-form-panel > .panel-head{
+    margin-bottom:8px;
+  }
+}
