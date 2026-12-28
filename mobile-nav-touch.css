@@ -1,3 +1,437 @@
+.footer-utility-actions
+{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  gap:5px;
+  margin-left:auto;
+}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  min-width:0;
+  min-height:34px;
+  margin:0;
+  padding:6px 10px;
+  border:1px solid var(--border-main);
+  border-radius:9px;
+  background:var(--surface-soft);
+  color:var(--text-main);
+  box-shadow:none;
+  font-size:11px;
+  font-weight:700;
+  line-height:1.2;
+  white-space:nowrap;
+  cursor:pointer;
+}.footer-utility-actions .sidebar-action-btn:hover,
+.footer-utility-actions .sidebar-refresh-btn:hover
+{
+  border-color:var(--corp-teal,#258779);
+  background:var(--surface);
+}.footer-utility-actions .sidebar-action-btn:disabled
+{opacity:.65;cursor:wait}
+@media(max-width:600px){.footer-utility-actions
+{justify-content:center;gap:4px;margin:0}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    min-height:33px;
+    padding:6px 8px;
+    font-size:10px;
+  }}
+@media(max-width:360px){.footer-utility-actions
+{gap:3px}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    min-height:31px;
+    padding:5px 7px;
+    font-size:9px;
+  }}.footer-utility-actions
+{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:nowrap;
+  gap:9px;
+  margin-left:auto;
+}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+  flex:0 1 auto;
+  width:auto;
+  white-space:nowrap;
+}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+  display:inline-flex;
+  width:100%;
+  min-width:0;
+  min-height:42px;
+  gap:8px;
+  padding:9px 12px;
+  border:1px solid transparent;
+  border-radius:11px;
+  color:#fff;
+  font-size:12px;
+  font-weight:700;
+  box-shadow:0 4px 12px rgba(20,45,75,.12);
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}.footer-utility-actions #refreshBtn
+{
+  background:linear-gradient(135deg,#2699e8,#1769bd);
+  border-color:#2385d0;
+}.footer-utility-actions #themeToggle
+{
+  background:linear-gradient(135deg,#8b72e8,#6550c5);
+  border-color:#7965d4;
+}.footer-utility-actions #changePasswordBtn
+{
+  color:#eafff8;
+  background:linear-gradient(135deg,#159b83,#08745f);
+  border-color:#20a88e;
+}.footer-utility-actions #changePasswordBtn:hover
+{
+  background:linear-gradient(135deg,#1bb394,#0b896e);
+  border-color:#73e0c7;
+}.footer-utility-actions #logoutBtn
+{
+  background:linear-gradient(135deg,#f07870,#d94c58);
+  border-color:#e36668;
+}.footer-utility-actions .sidebar-action-btn:hover,
+.footer-utility-actions .sidebar-refresh-btn:hover
+{
+  color:#fff;
+  filter:brightness(1.06);
+  transform:translateY(-2px);
+  box-shadow:0 7px 16px rgba(20,45,75,.2);
+}.footer-utility-actions .sidebar-action-btn:active,
+.footer-utility-actions .sidebar-refresh-btn:active
+{transform:translateY(0)}.footer-utility-actions .sidebar-action-btn:focus-visible,
+.footer-utility-actions .sidebar-refresh-btn:focus-visible
+{
+  outline:3px solid #77cdbd;
+  outline-offset:3px;
+}.footer-utility-actions .sidebar-action-btn>span[aria-hidden="true"],
+.footer-utility-actions .sidebar-refresh-btn>span[aria-hidden="true"]
+{
+  display:inline-grid;
+  place-items:center;
+  width:22px;
+  height:22px;
+  flex:0 0 22px;
+  border-radius:7px;
+  background:rgba(255,255,255,.2);
+  font-size:16px;
+  line-height:1;
+}
+@media(max-width:600px){.footer-utility-actions
+{
+    width:100%;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:7px;
+    margin:0;
+  }.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    flex:1 1 auto;
+    width:auto;
+    min-width:max-content;
+  }.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    min-height:42px;
+    gap:5px;
+    padding:7px 5px;
+    font-size:11px;
+  }}
+@media(max-width:360px){.footer-utility-actions
+{gap:5px}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    gap:4px;
+    padding:6px 3px;
+    font-size:10px;
+  }.footer-utility-actions .sidebar-action-btn>span[aria-hidden="true"],
+.footer-utility-actions .sidebar-refresh-btn>span[aria-hidden="true"]
+{
+    width:19px;
+    height:19px;
+    flex-basis:19px;
+    font-size:14px;
+  }}/* Mobile Bottom Navigation + More: keep all eight destinations reachable without horizontal scrolling. */
+/* Mobile Bottom Navigation + More: keep all eight destinations reachable without horizontal scrolling. */
+.mobile-bottom-nav,
+.mobile-more-menu
+{display:none}
+@media(max-width:760px){.mobile-bottom-nav
+{
+    position:fixed;
+    z-index:1200;
+    right:0;
+    bottom:0;
+    left:0;
+    display:flex;
+    align-items:stretch;
+    justify-content:space-around;
+    gap:2px;
+    min-height:66px;
+    padding:7px 5px calc(7px + env(safe-area-inset-bottom, 0px));
+    border-top:1px solid var(--border-main);
+    background:var(--surface);
+    box-shadow:0 -8px 24px rgba(13,35,60,.12);
+    -webkit-backdrop-filter:blur(16px);
+    backdrop-filter:blur(16px);
+  }.mobile-bottom-nav a,
+.mobile-bottom-nav button
+{
+    display:flex;
+    flex:1 1 0;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:4px;
+    min-width:0;
+    min-height:50px;
+    padding:4px 2px;
+    border:0;
+    border-radius:11px;
+    background:transparent;
+    color:var(--text-muted);
+    font:inherit;
+    font-size:10px;
+    font-weight:700;
+    line-height:1.25;
+    text-align:center;
+    text-decoration:none;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }.mobile-bottom-nav a>span:first-child,
+.mobile-bottom-nav button>span:first-child
+{
+    font-size:19px;
+    line-height:1;
+  }.mobile-bottom-nav a[aria-current="page"],
+.mobile-bottom-nav button.is-active
+{
+    background:rgba(40,101,143,.11);
+    color:#28658f;
+  }:root[data-theme="dark"] .mobile-bottom-nav a[aria-current="page"],
+:root[data-theme="dark"] .mobile-bottom-nav button.is-active
+{
+    background:rgba(91,164,213,.18);
+    color:#a7d5f5;
+  }.mobile-bottom-nav a:focus-visible,
+.mobile-bottom-nav button:focus-visible,
+.mobile-more-menu a:focus-visible
+{
+    outline:2px solid var(--corp-teal,#258779);
+    outline-offset:2px;
+  }.mobile-more-menu
+{
+    position:fixed;
+    z-index:1201;
+    right:10px;
+    bottom:calc(76px + env(safe-area-inset-bottom, 0px));
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+    width:min(290px,calc(100vw - 20px));
+    padding:9px;
+    border:1px solid var(--border-main);
+    border-radius:16px;
+    background:var(--surface);
+    box-shadow:0 12px 32px rgba(13,35,60,.2);
+  }.mobile-more-menu.hidden
+{display:none}.mobile-more-menu a
+{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    min-height:46px;
+    padding:10px 12px;
+    border-radius:10px;
+    color:var(--text-main);
+    font-size:13px;
+    font-weight:650;
+    line-height:1.4;
+    text-decoration:none;
+  }.mobile-more-menu a[aria-current="page"]
+{
+    background:rgba(40,101,143,.11);
+    color:#28658f;
+  }:root[data-theme="dark"] .mobile-more-menu a[aria-current="page"]
+{
+    background:rgba(91,164,213,.18);
+    color:#a7d5f5;
+  }}
+@media(prefers-reduced-motion:reduce){.mobile-bottom-nav a,
+.mobile-bottom-nav button,
+.mobile-more-menu a
+{transition:none}}
+
+
+/* Mobile Top Navigation + More: same destinations and styling, positioned at the top. */
+@media(max-width:760px){.mobile-bottom-nav
+{
+    top:0;
+    right:0;
+    bottom:auto;
+    left:0;
+    padding:calc(7px + env(safe-area-inset-top, 0px)) 5px 7px;
+    border-top:0;
+    border-bottom:1px solid var(--border-main);
+    box-shadow:0 8px 24px rgba(13,35,60,.12);
+  }.mobile-more-menu
+{
+    top:calc(76px + env(safe-area-inset-top, 0px));
+    right:10px;
+    bottom:auto;
+  }}
+
+
+/* Improve mobile top navigation contrast for easier reading. */
+@media(max-width:760px){.mobile-bottom-nav a,
+.mobile-bottom-nav button
+{
+    color:#40566f;
+    font-weight:700;
+  }.mobile-bottom-nav a>span:first-child,
+.mobile-bottom-nav button>span:first-child
+{
+    color:#31516f;
+  }.mobile-bottom-nav a[aria-current="page"],
+.mobile-bottom-nav button.is-active
+{
+    background:#dcecf8;
+    color:#174f78;
+  }.mobile-bottom-nav a[aria-current="page"]>span:first-child,
+.mobile-bottom-nav button.is-active>span:first-child
+{
+    color:#174f78;
+  }.mobile-more-menu a
+{
+    color:#304b67;
+    font-weight:700;
+  }.mobile-more-menu a[aria-current="page"]
+{
+    background:#dcecf8;
+    color:#174f78;
+  }.mobile-more-menu a:active,
+.mobile-more-menu a:hover
+{
+    background:#edf4fa;
+  }.mobile-bottom-nav a:focus-visible,
+.mobile-bottom-nav button:focus-visible,
+.mobile-more-menu a:focus-visible
+{
+    outline-color:#176b9b;
+  }}:root[data-theme="dark"] .mobile-bottom-nav a,
+:root[data-theme="dark"] .mobile-bottom-nav button
+{
+  color:#c3d1e2;
+}:root[data-theme="dark"] .mobile-bottom-nav a>span:first-child,
+:root[data-theme="dark"] .mobile-bottom-nav button>span:first-child
+{
+  color:#b3c8df;
+}:root[data-theme="dark"] .mobile-bottom-nav a[aria-current="page"],
+:root[data-theme="dark"] .mobile-bottom-nav button.is-active
+{
+  background:#294b68;
+  color:#e4f3ff;
+}:root[data-theme="dark"] .mobile-bottom-nav a[aria-current="page"]>span:first-child,
+:root[data-theme="dark"] .mobile-bottom-nav button.is-active>span:first-child
+{
+  color:#e4f3ff;
+}:root[data-theme="dark"] .mobile-more-menu a
+{
+  color:#d4dfed;
+}:root[data-theme="dark"] .mobile-more-menu a[aria-current="page"]
+{
+  background:#294b68;
+  color:#e4f3ff;
+}:root[data-theme="dark"] .mobile-more-menu a:active,
+:root[data-theme="dark"] .mobile-more-menu a:hover
+{
+  background:#243a53;
+}
+
+
+/* Desktop navigation: one horizontal row with six primary links and a separate More menu.
+   On narrower desktop widths, the links scroll horizontally instead of wrapping. */
+@media (min-width: 761px) {.mobile-bottom-nav,
+.mobile-more-menu
+{
+    display: none !important;
+  }}
+
+
+/* Restore the mobile navigation bar to the bottom of the screen. */
+@media (max-width: 760px) {.mobile-bottom-nav
+{
+    display: flex !important;
+    position: fixed !important;
+    top: auto !important;
+    right: 0;
+    bottom: 0 !important;
+    left: 0;
+    border-radius: 0 !important;
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    padding: 7px 5px calc(7px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--border-main);
+    border-right: 0;
+    border-bottom: 0;
+    border-left: 0;
+    box-shadow: 0 -8px 24px rgba(13, 35, 60, .12);
+  }.mobile-more-menu
+{
+    display: flex !important;
+    top: auto !important;
+    right: 10px;
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+  }.mobile-more-menu.hidden
+{
+    display: none !important;
+  }}/* Modern Finance menu icon system: consistent line icons across desktop and mobile navigation. */
+.mobile-bottom-nav .finance-menu-svg,
+.mobile-more-menu .finance-menu-svg,
+.mobile-utility-icon .finance-menu-svg
+{
+  display: block;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}.mobile-more-menu > a > span,
+.mobile-more-menu .mobile-utility-icon
+{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  min-width: 22px;
+  height: 22px;
+}.mobile-bottom-nav a > span:first-child,
+.mobile-bottom-nav button > span:first-child
+{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* iPhone touch usability: enlarge bottom navigation hit areas and keep them clear of the Home Indicator. */
 @media (max-width: 760px) {
   .mobile-bottom-nav {
