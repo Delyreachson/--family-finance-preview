@@ -850,13 +850,4 @@
 }
 
 
-/* Mobile menu: use a gold top-only frame line above the five navigation items. */
-@media (max-width: 760px) {
-  .mobile-bottom-nav {
-    border-top: 2px solid #D4AF37 !important;
-  }
 
-  :root[data-theme="dark"] .mobile-bottom-nav {
-    border-top-color: #E5C76B !important;
-  }
-}
