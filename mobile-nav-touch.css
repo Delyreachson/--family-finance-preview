@@ -736,3 +736,38 @@
     color: #91d9b9 !important;
   }
 }
+
+
+/* Mobile menu: set the background bar to the requested 70px height while keeping five items comfortably sized. */
+@media (max-width: 760px) {
+  .mobile-bottom-nav {
+    box-sizing: border-box !important;
+    min-height: 70px !important;
+    height: 70px !important;
+    padding: 4px 7px calc(4px + env(safe-area-inset-bottom, 0px)) !important;
+    align-items: center !important;
+  }
+
+  .mobile-bottom-nav a,
+  .mobile-bottom-nav button {
+    min-height: 60px !important;
+    justify-content: center !important;
+    gap: 4px !important;
+    padding: 2px !important;
+    font-size: 10.5px !important;
+  }
+
+  .mobile-bottom-nav a > span:first-child,
+  .mobile-bottom-nav button > span:first-child {
+    width: 36px !important;
+    height: 36px !important;
+    flex-basis: 36px !important;
+  }
+
+  .mobile-bottom-nav a > span:first-child > svg,
+  .mobile-bottom-nav button > span:first-child > svg {
+    width: 22px !important;
+    height: 22px !important;
+    flex-basis: 22px !important;
+  }
+}
