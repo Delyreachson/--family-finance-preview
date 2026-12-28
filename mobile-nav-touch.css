@@ -738,7 +738,7 @@
 }
 
 
-/* Mobile menu: increase background bar to 80px and make all five menu items visibly larger. */
+/* Mobile menu: increase background bar to 90px and keep all five menu items visibly larger. */
 @media (max-width: 760px) {
   .mobile-bottom-nav {
     box-sizing: border-box !important;
