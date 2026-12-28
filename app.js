@@ -36,11 +36,15 @@ let selectedActivityDate = localDate(new Date());
 const THEME_STORAGE_KEY = 'family-finance-theme';
 function syncBrowserChromeTheme(theme){
  const dark = theme === 'dark';
- const color = dark ? '#142b43' : '#d9edff';
+ const loginPanel = document.getElementById('loginPanel');
+ const loginVisible = Boolean(loginPanel && !loginPanel.classList.contains('hidden'));
+ // Keep the installed iPhone Home Screen Login safe area on the same navy
+ // canvas as the Login screen, independent of the saved app theme.
+ const color = loginVisible ? '#071426' : (dark ? '#142b43' : '#d9edff');
  const themeMeta = document.querySelector('meta[name="theme-color"]');
  const statusBarMeta = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]');
  if(themeMeta)themeMeta.setAttribute('content',color);
- if(statusBarMeta)statusBarMeta.setAttribute('content',dark?'black':'default');
+ if(statusBarMeta)statusBarMeta.setAttribute('content',loginVisible ? 'black-translucent' : (dark?'black':'default'));
  document.documentElement.style.backgroundColor = color;
 }
 function applyTheme(theme){
@@ -713,7 +717,7 @@ async function showApp(){
  if(appLoadingPromise)return appLoadingPromise;
  document.documentElement.classList.add('data-loading');
  appLoadingPromise=(async()=>{
-  $('loginPanel').classList.add('hidden');document.body.classList.add('app-authenticated');$('appPanel').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');$('themeToggle').classList.remove('hidden');$('changePasswordBtn').classList.remove('hidden');
+  $('loginPanel').classList.add('hidden');syncBrowserChromeTheme(document.documentElement.dataset.theme||'light');document.body.classList.add('app-authenticated');$('appPanel').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');$('themeToggle').classList.remove('hidden');$('changePasswordBtn').classList.remove('hidden');
   await Promise.all([loadCategories(),loadTransactions(),loadSavingsGoals()]);
    void loadDailyExpenseNotificationSettings();
   void loadNotificationDashboard();
@@ -727,7 +731,7 @@ async function showApp(){
   document.documentElement.classList.remove('data-loading');
  }
 }
-function showLogin(){appVisible=false;if(categoryChannel&&db){db.removeChannel(categoryChannel);categoryChannel=null}document.body.classList.remove('app-authenticated');$('appPanel').classList.add('hidden');$('loginPanel').classList.remove('hidden');$('logoutBtn').classList.add('hidden');$('themeToggle').classList.add('hidden');$('changePasswordBtn').classList.add('hidden')}
+function showLogin(){appVisible=false;if(categoryChannel&&db){db.removeChannel(categoryChannel);categoryChannel=null}document.body.classList.remove('app-authenticated');$('appPanel').classList.add('hidden');$('loginPanel').classList.remove('hidden');syncBrowserChromeTheme(document.documentElement.dataset.theme||'light');$('logoutBtn').classList.add('hidden');$('themeToggle').classList.add('hidden');$('changePasswordBtn').classList.add('hidden')}
 
 function formatSecurityMonitorDate(value){
  if(!value)return 'មិនមានទិន្នន័យ';
