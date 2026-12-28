@@ -954,3 +954,32 @@
     box-shadow: 0 -7px 26px rgba(0, 0, 0, .32) !important;
   }
 }
+
+
+/* Mobile loading screen must cover the entire visible viewport so app content
+   cannot show through below or around the waiting overlay. */
+@media (max-width: 760px) {
+  html.auth-initializing,
+  html.data-loading,
+  html.auth-initializing body,
+  html.data-loading body {
+    min-height: 100% !important;
+    overflow: hidden !important;
+  }
+
+  html.auth-initializing .app-loading-screen,
+  html.data-loading .app-loading-screen {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    min-height: 100vh !important;
+    min-height: 100dvh !important;
+    box-sizing: border-box !important;
+    z-index: 2147483647 !important;
+    overflow: hidden !important;
+    background: #ffffff !important;
+    isolation: isolate !important;
+  }
+}
