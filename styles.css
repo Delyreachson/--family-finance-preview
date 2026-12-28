@@ -18796,3 +18796,45 @@ body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:foc
   outline: 2px solid #d7b17c !important;
   outline-offset: 3px;
 }
+
+
+/* Definitive Bronze login CTA override: match and supersede legacy .btn.btn-primary selectors. */
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:link,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:visited,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:hover,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:focus,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:focus-visible,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:active,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:hover,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:focus,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:focus-visible,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:active {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: none !important;
+  background-color: #95602b !important;
+  background-image: linear-gradient(135deg,#a97036 0%,#95602b 56%,#805023 100%) !important;
+  border: 1px solid #bd8a50 !important;
+  box-shadow: 0 7px 18px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.14) !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:hover,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:hover {
+  background-color: #a97036 !important;
+  background-image: linear-gradient(135deg,#b77c40 0%,#a97036 56%,#8d5928 100%) !important;
+  transform: translateY(-1px);
+}
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:active,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:active {
+  background-color: #805023 !important;
+  background-image: linear-gradient(135deg,#95602b 0%,#805023 100%) !important;
+  transform: translateY(0);
+}
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:focus-visible,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:focus-visible {
+  outline: 2px solid #d7b17c !important;
+  outline-offset: 3px;
+}
