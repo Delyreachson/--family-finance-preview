@@ -17451,3 +17451,15 @@ dialog.transaction-modal[data-receipt-image-dialog="true"] .delete-confirm-actio
     bottom: calc(6px + env(safe-area-inset-bottom, 0px)) !important;
   }
 }
+
+
+/* Savings deposit form: bring the section heading closer to the first field label
+   consistently on desktop and mobile, without changing typography or controls. */
+#savingsGoalsView .savings-goal-form-panel > .panel-head{
+  margin-bottom:8px;
+}
+@media(max-width:760px){
+  #savingsGoalsView .savings-goal-form-panel > .panel-head{
+    margin-bottom:8px;
+  }
+}
