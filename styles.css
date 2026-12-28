@@ -18432,3 +18432,51 @@ dialog.transaction-modal[data-receipt-image-dialog="true"] .delete-confirm-actio
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Login page polish: keep the login surface continuous with the page canvas
+   in both themes, and hide workspace scroll controls while authentication is shown. */
+body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
+  display: none !important;
+}
+html:has(#loginPanel:not(.hidden)) {
+  background-color: var(--page-bg) !important;
+  background-image: none !important;
+}
+body:has(#loginPanel:not(.hidden)) {
+  background:
+    radial-gradient(circle at 90% 0%, var(--page-glow) 0, transparent 30%),
+    var(--page-bg) !important;
+  background-attachment: scroll !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+  color: var(--text-main) !important;
+  background: transparent !important;
+  border-color: color-mix(in srgb, var(--text-muted) 18%, transparent) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel h2,
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow,
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel .muted,
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel label,
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel .login-privacy {
+  color: var(--text-main) !important;
+}
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginForm input,
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input {
+  color: var(--text-main) !important;
+  background: var(--input-bg) !important;
+  border-color: var(--border-main) !important;
+}
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder,
+:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input::placeholder {
+  color: var(--text-muted) !important;
+}
+@media (max-width: 760px) {
+  html:has(#loginPanel:not(.hidden)),
+  body:has(#loginPanel:not(.hidden)) {
+    background: var(--page-glow) !important;
+  }
+}
