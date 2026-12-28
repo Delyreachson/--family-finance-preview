@@ -463,10 +463,10 @@
 }
 
 
-/* Keep mobile scroll arrows and every global toast notification above the fixed bottom menu. */
+/* Keep mobile scroll arrows exactly 8px above the 85px bottom navigation bar. */
 @media (max-width: 760px) {
   .page-scroll-controls {
-    bottom: calc(104px + env(safe-area-inset-bottom, 0px)) !important;
+    bottom: 93px !important;
   }
 
   .app-toast {
