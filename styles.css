@@ -18937,3 +18937,19 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
     box-shadow: 0 28px 75px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.045) !important;
   }
 }
+
+
+/* iOS Home Screen PWA Login: let the deep-navy page canvas extend behind
+   the translucent iPhone status bar, while keeping the form below the safe area. */
+@media (max-width: 760px) {
+  @supports (padding: env(safe-area-inset-top)) {
+    html:has(#loginPanel:not(.hidden)),
+    body:has(#loginPanel:not(.hidden)) {
+      min-height: 100%;
+      background-color: #071426 !important;
+    }
+    body:has(#loginPanel:not(.hidden)) .shell {
+      padding-top: calc(18px + env(safe-area-inset-top)) !important;
+    }
+  }
+}
