@@ -742,8 +742,8 @@
 @media (max-width: 760px) {
   .mobile-bottom-nav {
     box-sizing: border-box !important;
-    min-height: 80px !important;
-    height: 80px !important;
+    min-height: 105px !important;
+    height: 105px !important;
     padding: 4px 7px calc(4px + env(safe-area-inset-bottom, 0px)) !important;
     align-items: center !important;
   }
