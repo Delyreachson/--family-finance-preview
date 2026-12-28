@@ -1,7 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Kantumruy+Pro:wght@400;500;600;700&display=swap');
-:root{font-family:'Kantumruy Pro','Battambang',sans-serif;color:#172b46;background:#f2f6fb;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 90% 0%,#d9edff 0,transparent 30%),#f3f6fb}.shell{max-width:1180px;margin:auto;padding:28px 22px 50px}.topbar,.brand,.welcome,.panel-head{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{justify-content:flex-start}.logo{width:52px;height:52px;border-radius:17px;background:linear-gradient(135deg,#1a9b83,#1b5fa8);color:white;display:grid;place-items:center;font-size:25px;box-shadow:0 9px 22px #1a6c8a33}.brand h1{font-size:22px;margin:0;color:#102b4e}.brand p,.muted{margin:3px 0 0;color:#75849a;font-size:13px}.login-card,.panel,.stat{background:#fff;border:1px solid #e5edf5;border-radius:20px;box-shadow:0 12px 34px #17385c0b}.login-card{max-width:460px;margin:70px auto;padding:32px}.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:700;color:#168b79}.login-card h2,.welcome h2{margin:8px 0;font-size:24px}.login-card form{display:grid;gap:16px;margin-top:25px}label{display:grid;gap:7px;font-size:13px;font-weight:600;color:#40536c}input,select{width:100%;border:1px solid #dce5ef;border-radius:11px;padding:12px 13px;font:inherit;font-size:14px;color:#172b46;background:#fff;outline:none}input:focus,select:focus{border-color:#219b88;box-shadow:0 0 0 3px #219b8818}.btn{border:0;border-radius:11px;padding:11px 17px;font:inherit;font-weight:700;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-1px)}.btn-primary{background:linear-gradient(110deg,#168e7a,#1767a5);color:#fff}.btn-ghost{background:#e8eef5;color:#36506d}.btn-light{background:#fff;color:#246b78;border:1px solid #dce8ee}.hidden{display:none!important}.notice{padding:14px;background:#fff4d8;border:1px solid #f1d48a;border-radius:12px;margin:24px 0}.welcome{margin:42px 0 22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}.stat{padding:21px 23px;position:relative;overflow:hidden}.stat:after{content:'';position:absolute;width:85px;height:85px;border-radius:50%;right:-22px;top:-28px;background:#e9f7f3}.stat span{font-size:13px;color:#718096}.stat strong{display:block;font-size:25px;margin-top:8px;position:relative;z-index:1}.income strong{color:#159574}.expense strong{color:#e06c62}.balance strong{color:#236eae}.content-grid{display:grid;grid-template-columns:minmax(280px,.85fr) minmax(0,1.4fr);gap:18px}.panel{padding:22px;min-width:0}.panel h3{font-size:17px;margin:5px 0 0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.full{grid-column:1/-1}.message{font-size:13px;margin:0;color:#16836f;min-height:18px}.message.error{color:#c34e4e}.table-wrap{overflow:auto;margin-top:20px}table{width:100%;border-collapse:collapse;text-align:left;font-size:12px}th{color:#8290a2;font-weight:600;padding:10px;border-bottom:1px solid #eaf0f5}td{padding:12px 10px;border-bottom:1px solid #f0f3f7;white-space:nowrap}.amount-in{color:#159574;font-weight:700}.amount-out{color:#df6a61;font-weight:700}.delete{border:0;background:#ffe0dd;color:#b42318;border-radius:8px;padding:6px 9px;cursor:pointer;font-weight:700;transition:background-color .2s ease,color .2s ease,transform .18s ease}.duplicate{border:0;background:#e5f5e9;color:#187044;border-radius:8px;padding:6px 9px;cursor:pointer;font-weight:700;transition:background-color .2s ease,color .2s ease,transform .18s ease}.duplicate:hover{background:#c9ecd4;color:#105a35;transform:translateY(-1px)}
+:root{font-family:'Kantumruy Pro','Battambang',sans-serif;color:#172b46;background:#f2f6fb;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 90% 0%,#d9edff 0,transparent 30%),#f3f6fb}.shell{max-width:1180px;margin:auto;padding:28px 22px 50px}.topbar,.brand,.welcome,.panel-head{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{justify-content:flex-start}.logo{width:52px;height:52px;border-radius:17px;background:linear-gradient(135deg,#1a9b83,#1b5fa8);color:white;display:grid;place-items:center;font-size:25px;box-shadow:0 9px 22px #1a6c8a33}.brand h1{font-size:22px;margin:0;color:#102b4e}.brand p,.muted{margin:3px 0 0;color:#75849a;font-size:13px}.panel,
+.stat
+{background:#fff;border:1px solid #e5edf5;border-radius:20px;box-shadow:0 12px 34px #17385c0b}.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:700;color:#168b79}.welcome h2
+{margin:8px 0;font-size:24px}label{display:grid;gap:7px;font-size:13px;font-weight:600;color:#40536c}input,select{width:100%;border:1px solid #dce5ef;border-radius:11px;padding:12px 13px;font:inherit;font-size:14px;color:#172b46;background:#fff;outline:none}input:focus,select:focus{border-color:#219b88;box-shadow:0 0 0 3px #219b8818}.btn{border:0;border-radius:11px;padding:11px 17px;font:inherit;font-weight:700;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-1px)}.btn-primary{background:linear-gradient(110deg,#168e7a,#1767a5);color:#fff}.btn-ghost{background:#e8eef5;color:#36506d}.btn-light{background:#fff;color:#246b78;border:1px solid #dce8ee}.hidden{display:none!important}.notice{padding:14px;background:#fff4d8;border:1px solid #f1d48a;border-radius:12px;margin:24px 0}.welcome{margin:42px 0 22px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}.stat{padding:21px 23px;position:relative;overflow:hidden}.stat:after{content:'';position:absolute;width:85px;height:85px;border-radius:50%;right:-22px;top:-28px;background:#e9f7f3}.stat span{font-size:13px;color:#718096}.stat strong{display:block;font-size:25px;margin-top:8px;position:relative;z-index:1}.income strong{color:#159574}.expense strong{color:#e06c62}.balance strong{color:#236eae}.content-grid{display:grid;grid-template-columns:minmax(280px,.85fr) minmax(0,1.4fr);gap:18px}.panel{padding:22px;min-width:0}.panel h3{font-size:17px;margin:5px 0 0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.full{grid-column:1/-1}.message{font-size:13px;margin:0;color:#16836f;min-height:18px}.message.error{color:#c34e4e}.table-wrap{overflow:auto;margin-top:20px}table{width:100%;border-collapse:collapse;text-align:left;font-size:12px}th{color:#8290a2;font-weight:600;padding:10px;border-bottom:1px solid #eaf0f5}td{padding:12px 10px;border-bottom:1px solid #f0f3f7;white-space:nowrap}.amount-in{color:#159574;font-weight:700}.amount-out{color:#df6a61;font-weight:700}.delete{border:0;background:#ffe0dd;color:#b42318;border-radius:8px;padding:6px 9px;cursor:pointer;font-weight:700;transition:background-color .2s ease,color .2s ease,transform .18s ease}.duplicate{border:0;background:#e5f5e9;color:#187044;border-radius:8px;padding:6px 9px;cursor:pointer;font-weight:700;transition:background-color .2s ease,color .2s ease,transform .18s ease}.duplicate:hover{background:#c9ecd4;color:#105a35;transform:translateY(-1px)}
 .edit{border:0;background:#d5e9ff;color:#1459a6;border-radius:8px;padding:6px 9px;cursor:pointer;font-weight:700;transition:background-color .2s ease,color .2s ease,transform .18s ease}.edit:hover{background:#b9dcff;color:#0d4385;transform:translateY(-1px)}.delete:hover{background:#ffc7c1;color:#941b13;transform:translateY(-1px)}.empty{text-align:center;color:#95a1b0;padding:25px}footer{text-align:center;color:#9aa6b5;font-size:12px;margin-top:30px}
-@media(max-width:760px){.shell{padding:18px 14px 35px}.stats{grid-template-columns:1fr;gap:10px}.stat{padding:16px 18px}.stat strong{font-size:22px}.content-grid{grid-template-columns:1fr}.welcome{align-items:flex-start;flex-direction:column}.login-card{margin:45px auto;padding:24px}.topbar{align-items:flex-start}.brand h1{font-size:19px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.panel{padding:18px}}
+@media(max-width:760px){.shell{padding:18px 14px 35px}.stats{grid-template-columns:1fr;gap:10px}.stat{padding:16px 18px}.stat strong{font-size:22px}.content-grid{grid-template-columns:1fr}.welcome{align-items:flex-start;flex-direction:column}.topbar{align-items:flex-start}.brand h1{font-size:19px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.panel{padding:18px}}
 .month-tools{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:24px 0 14px}.month-tools label{max-width:260px;width:100%}.monthly-stats{margin-top:12px}.chart-panel{margin:0 0 18px}.chart-wrap{height:300px;position:relative;margin-top:18px}.chart-panel .panel-head{justify-content:flex-start}@media(max-width:760px){.month-tools{align-items:stretch;flex-direction:column}.month-tools label{max-width:none}.chart-wrap{height:250px}.monthly-stats{grid-template-columns:1fr}}
 
 .category-manage-btn{align-self:end;white-space:nowrap}.category-manager{background:#fff;border:1px solid #e5edf5;border-radius:18px;padding:20px;margin-top:18px;box-shadow:0 10px 28px #17385c08}.category-manager .panel-head{margin-bottom:10px}.category-rows{display:grid;gap:14px;margin-top:18px}.category-group{display:grid;gap:9px}.category-chips{display:flex;flex-wrap:wrap;gap:8px}.category-chip{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border-radius:10px;background:#f1f6fa;color:#304760;font-size:13px}.category-chip button{border:0;background:#e2ebf3;color:#31536f;border-radius:6px;padding:4px 7px;font:inherit;font-size:11px;cursor:pointer}.category-chip button:last-child{background:#fff0ef;color:#c85d56}.category-highlight{outline:2px solid #168e7a}@media(max-width:760px){.category-manager{padding:16px}.category-manager .panel-head{align-items:flex-start;flex-direction:column}.category-manage-btn{width:100%}}
@@ -149,8 +152,10 @@
 :root{color-scheme:light;--page-bg:#f3f6fb;--page-glow:#d9edff;--surface:#fff;--surface-soft:#f7fafc;--surface-muted:#f1f6fa;--text-main:#172b46;--text-muted:#75849a;--border-main:#e5edf5;--input-bg:#fff;--table-line:#f0f3f7;--shadow-soft:0 12px 34px #17385c0b}
 :root[data-theme="dark"]{color-scheme:dark;--page-bg:#0c1422;--page-glow:#142b43;--surface:#172337;--surface-soft:#1c2a40;--surface-muted:#22334b;--text-main:#e8eef8;--text-muted:#a6b4c8;--border-main:#2b3b52;--input-bg:#111d2e;--table-line:#293950;--shadow-soft:0 14px 36px #0005}
 body{color:var(--text-main);background:radial-gradient(circle at 90% 0%,var(--page-glow) 0,transparent 30%),var(--page-bg);transition:background-color .25s ease,color .25s ease}
-.brand h1{color:var(--text-main)}
-.login-card,.panel,.stat,.category-manager{background:var(--surface);border-color:var(--border-main);box-shadow:var(--shadow-soft)}
+.brand h1{color:var(--text-main)}.panel,
+.stat,
+.category-manager
+{background:var(--surface);border-color:var(--border-main);box-shadow:var(--shadow-soft)}
 label{color:var(--text-muted)}
 input,select{color:var(--text-main);background:var(--input-bg);border-color:var(--border-main)}
 input::placeholder{color:var(--text-muted);opacity:.75}
@@ -185,8 +190,10 @@ footer{color:var(--text-muted)}
 .topbar-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px}
 .topbar-refresh{white-space:nowrap;min-height:42px}
-.theme-icon{font-size:16px;line-height:1}
-.panel,.stat,.login-card,.category-manager{animation:ff-rise-in .45s ease both}
+.theme-icon{font-size:16px;line-height:1}.panel,
+.stat,
+.category-manager
+{animation:ff-rise-in .45s ease both}
 .stat:nth-child(2){animation-delay:.05s}.stat:nth-child(3){animation-delay:.1s}
 .btn{transition:transform .18s ease,box-shadow .18s ease,background-color .2s ease}
 .btn:hover{box-shadow:0 7px 18px #17385c18}
@@ -197,8 +204,9 @@ footer{color:var(--text-muted)}
 /* Mobile usability: prevent horizontal page overflow and improve touch targets. */
 html,body{max-width:100%;overflow-x:hidden}
 .shell{width:100%;min-width:0}
-.topbar,.brand,.topbar-actions,.panel-head,.welcome,.month-tools{min-width:0}
-.panel,.category-manager,.login-card{min-width:0}
+.topbar,.brand,.topbar-actions,.panel-head,.welcome,.month-tools{min-width:0}.panel,
+.category-manager
+{min-width:0}
 input,select,button,.btn{max-width:100%}
 button,.btn,.category-chip button,.edit,.delete{min-height:40px}
 .table-wrap{-webkit-overflow-scrolling:touch}
@@ -242,7 +250,6 @@ button,.btn,.category-chip button,.edit,.delete{min-height:40px}
  .transaction-summary .search-total{padding:9px}
  .transaction-summary .search-total strong{font-size:13px}
  .data-tools-actions,.backup-actions{grid-template-columns:1fr}
- .login-card{padding:20px;margin:32px auto}
  .chart-wrap{height:210px}
 }
 @media(prefers-reduced-motion:reduce){
@@ -2869,41 +2876,6 @@ body.sidebar-open{overflow:hidden}
   box-shadow:0 8px 24px rgba(13,35,60,.09);
 }
 .app-footer .footer-brand{font-size:11px;line-height:1.4}
-.footer-utility-actions{
-  display:flex;
-  align-items:center;
-  justify-content:flex-end;
-  flex-wrap:wrap;
-  gap:5px;
-  margin-left:auto;
-}
-.footer-utility-actions .sidebar-action-btn,
-.footer-utility-actions .sidebar-refresh-btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:5px;
-  min-width:0;
-  min-height:34px;
-  margin:0;
-  padding:6px 10px;
-  border:1px solid var(--border-main);
-  border-radius:9px;
-  background:var(--surface-soft);
-  color:var(--text-main);
-  box-shadow:none;
-  font-size:11px;
-  font-weight:700;
-  line-height:1.2;
-  white-space:nowrap;
-  cursor:pointer;
-}
-.footer-utility-actions .sidebar-action-btn:hover,
-.footer-utility-actions .sidebar-refresh-btn:hover{
-  border-color:var(--corp-teal,#258779);
-  background:var(--surface);
-}
-.footer-utility-actions .sidebar-action-btn:disabled{opacity:.65;cursor:wait}
 :root[data-theme="dark"] .app-footer{
   border-color:var(--border-main);
   background:var(--surface);
@@ -2922,22 +2894,8 @@ body.sidebar-open{overflow:hidden}
     text-align:center;
     font-size:10px;
   }
-  .footer-utility-actions{justify-content:center;gap:4px;margin:0}
-  .footer-utility-actions .sidebar-action-btn,
-  .footer-utility-actions .sidebar-refresh-btn{
-    min-height:33px;
-    padding:6px 8px;
-    font-size:10px;
-  }
 }
 @media(max-width:360px){
-  .footer-utility-actions{gap:3px}
-  .footer-utility-actions .sidebar-action-btn,
-  .footer-utility-actions .sidebar-refresh-btn{
-    min-height:31px;
-    padding:5px 7px;
-    font-size:9px;
-  }
 }
 
 
@@ -2954,84 +2912,6 @@ body.sidebar-open{overflow:hidden}
   color:var(--text-muted);
   font-size:12px;
   font-weight:600;
-}
-.footer-utility-actions{
-  display:flex;
-  flex-direction:row;
-  align-items:center;
-  justify-content:flex-end;
-  flex-wrap:nowrap;
-  gap:9px;
-  margin-left:auto;
-}
-.footer-utility-actions .sidebar-action-btn,
-.footer-utility-actions .sidebar-refresh-btn{
-  flex:0 1 auto;
-  width:auto;
-  white-space:nowrap;
-}
-.footer-utility-actions .sidebar-action-btn,
-.footer-utility-actions .sidebar-refresh-btn{
-  display:inline-flex;
-  width:100%;
-  min-width:0;
-  min-height:42px;
-  gap:8px;
-  padding:9px 12px;
-  border:1px solid transparent;
-  border-radius:11px;
-  color:#fff;
-  font-size:12px;
-  font-weight:700;
-  box-shadow:0 4px 12px rgba(20,45,75,.12);
-  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
-}
-.footer-utility-actions #refreshBtn{
-  background:linear-gradient(135deg,#2699e8,#1769bd);
-  border-color:#2385d0;
-}
-.footer-utility-actions #themeToggle{
-  background:linear-gradient(135deg,#8b72e8,#6550c5);
-  border-color:#7965d4;
-}
-.footer-utility-actions #changePasswordBtn{
-  color:#eafff8;
-  background:linear-gradient(135deg,#159b83,#08745f);
-  border-color:#20a88e;
-}
-.footer-utility-actions #changePasswordBtn:hover{
-  background:linear-gradient(135deg,#1bb394,#0b896e);
-  border-color:#73e0c7;
-}
-.footer-utility-actions #logoutBtn{
-  background:linear-gradient(135deg,#f07870,#d94c58);
-  border-color:#e36668;
-}
-.footer-utility-actions .sidebar-action-btn:hover,
-.footer-utility-actions .sidebar-refresh-btn:hover{
-  color:#fff;
-  filter:brightness(1.06);
-  transform:translateY(-2px);
-  box-shadow:0 7px 16px rgba(20,45,75,.2);
-}
-.footer-utility-actions .sidebar-action-btn:active,
-.footer-utility-actions .sidebar-refresh-btn:active{transform:translateY(0)}
-.footer-utility-actions .sidebar-action-btn:focus-visible,
-.footer-utility-actions .sidebar-refresh-btn:focus-visible{
-  outline:3px solid #77cdbd;
-  outline-offset:3px;
-}
-.footer-utility-actions .sidebar-action-btn>span[aria-hidden="true"],
-.footer-utility-actions .sidebar-refresh-btn>span[aria-hidden="true"]{
-  display:inline-grid;
-  place-items:center;
-  width:22px;
-  height:22px;
-  flex:0 0 22px;
-  border-radius:7px;
-  background:rgba(255,255,255,.2);
-  font-size:16px;
-  line-height:1;
 }
 :root[data-theme="dark"] .app-footer{
   background:linear-gradient(115deg,#172337 0%,#1d2d45 100%);
@@ -3051,44 +2931,8 @@ body.sidebar-open{overflow:hidden}
     text-align:center;
     font-size:11px;
   }
-  .footer-utility-actions{
-    width:100%;
-    display:flex;
-    flex-direction:row;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:7px;
-    margin:0;
-  }
-  .footer-utility-actions .sidebar-action-btn,
-  .footer-utility-actions .sidebar-refresh-btn{
-    flex:1 1 auto;
-    width:auto;
-    min-width:max-content;
-  }
-  .footer-utility-actions .sidebar-action-btn,
-  .footer-utility-actions .sidebar-refresh-btn{
-    min-height:42px;
-    gap:5px;
-    padding:7px 5px;
-    font-size:11px;
-  }
 }
 @media(max-width:360px){
-  .footer-utility-actions{gap:5px}
-  .footer-utility-actions .sidebar-action-btn,
-  .footer-utility-actions .sidebar-refresh-btn{
-    gap:4px;
-    padding:6px 3px;
-    font-size:10px;
-  }
-  .footer-utility-actions .sidebar-action-btn>span[aria-hidden="true"],
-  .footer-utility-actions .sidebar-refresh-btn>span[aria-hidden="true"]{
-    width:19px;
-    height:19px;
-    flex-basis:19px;
-    font-size:14px;
-  }
 }
 
  
@@ -3749,280 +3593,15 @@ html,body{
 :root[data-theme="dark"] .top-category-total--income strong{
   color:#4ade80;
 }
-
-
-/* Modern Glass login refresh — presentation only; authentication markup and behavior stay unchanged. */
-body:has(#loginPanel:not(.hidden)){
-  min-height:100vh;
-  color:#f5f9ff;
-  background:
-    radial-gradient(circle at 12% 18%,rgba(117,207,255,.42),transparent 28%),
-    radial-gradient(circle at 88% 78%,rgba(72,145,255,.34),transparent 30%),
-    linear-gradient(135deg,#061c45 0%,#0756a6 48%,#1688d8 100%);
-  background-attachment:fixed;
-}
-body:has(#loginPanel:not(.hidden)) .shell{
-  position:relative;
-  isolation:isolate;
-  min-height:100vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:flex-start;
-  padding-top:34px;
-}
-body:has(#loginPanel:not(.hidden)) .shell::before,
-body:has(#loginPanel:not(.hidden)) .shell::after{
-  content:"";
-  position:fixed;
-  z-index:-1;
-  width:310px;
-  height:310px;
-  border:1px solid rgba(255,255,255,.16);
-  border-radius:50%;
-  pointer-events:none;
-  animation:ff-glass-float 9s ease-in-out infinite;
-}
-body:has(#loginPanel:not(.hidden)) .shell::before{top:18%;left:-145px;box-shadow:0 0 0 24px rgba(255,255,255,.035),0 0 0 52px rgba(255,255,255,.025)}
-body:has(#loginPanel:not(.hidden)) .shell::after{right:-155px;bottom:8%;width:390px;height:390px;animation-delay:-4s;box-shadow:0 0 0 26px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}
-body:has(#loginPanel:not(.hidden)) .topbar{justify-content:center;margin:12px 0 0}
-body:has(#loginPanel:not(.hidden)) .brand{justify-content:center;text-align:left;gap:14px}
-body:has(#loginPanel:not(.hidden)) .brand .logo{
-  width:62px;height:62px;border-radius:20px;
-  background:linear-gradient(145deg,rgba(255,255,255,.34),rgba(255,255,255,.12));
-  border:1px solid rgba(255,255,255,.48);
-  box-shadow:0 12px 32px rgba(0,18,55,.22),inset 0 1px 0 rgba(255,255,255,.5);
-  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
-}
-body:has(#loginPanel:not(.hidden)) .brand h1{color:#fff;font-size:clamp(22px,3vw,29px);letter-spacing:.2px}
-body:has(#loginPanel:not(.hidden)) .brand p{color:rgba(239,247,255,.82);font-size:13px}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{
-  width:min(100%,470px);
-  margin:48px auto 60px;
-  padding:36px 36px 30px;
-  color:#f7fbff;
-  background:linear-gradient(145deg,rgba(255,255,255,.23),rgba(255,255,255,.11));
-  border:1px solid rgba(255,255,255,.42);
-  border-radius:26px;
-  box-shadow:0 26px 75px rgba(0,18,55,.28),inset 0 1px 0 rgba(255,255,255,.42);
-  backdrop-filter:blur(22px) saturate(145%);
-  -webkit-backdrop-filter:blur(22px) saturate(145%);
-  animation:ff-glass-enter .65s cubic-bezier(.2,.75,.25,1) both;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow{color:#bde8ff;letter-spacing:2.4px}
-body:has(#loginPanel:not(.hidden)) #loginPanel h2{color:#fff;font-size:clamp(21px,3vw,25px);margin:10px 0}
-body:has(#loginPanel:not(.hidden)) #loginPanel .muted{color:rgba(240,247,255,.78);line-height:1.8}
-body:has(#loginPanel:not(.hidden)) #loginForm{gap:17px;margin-top:27px}
-body:has(#loginPanel:not(.hidden)) #loginForm label{color:#f4f8ff;font-size:13px;gap:8px}
-body:has(#loginPanel:not(.hidden)) #loginForm input{
-  min-height:49px;padding:13px 15px;
-  color:#15365d;background:rgba(255,255,255,.91);
-  border:1px solid rgba(255,255,255,.72);border-radius:13px;
-  box-shadow:inset 0 1px 2px rgba(20,54,94,.06);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder{color:#8194aa}
-body:has(#loginPanel:not(.hidden)) #loginForm input:focus{
-  border-color:#a9e2ff;box-shadow:0 0 0 4px rgba(183,231,255,.2),0 8px 22px rgba(0,24,66,.12);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary{
-  min-height:51px;margin-top:3px;border-radius:14px;
-  background:linear-gradient(110deg,#42a8ff,#075de0);
-  box-shadow:0 10px 25px rgba(0,62,165,.32),inset 0 1px 0 rgba(255,255,255,.3);
-  font-size:15px;letter-spacing:.2px;
-}
-/* Keep the login action in the Warm Family sage palette while pressed or focused. */
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary,
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:visited,
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:focus,
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:focus-visible,
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:active{
-  color:#fff !important;
-  -webkit-text-fill-color:#fff;
-  -webkit-tap-highlight-color:transparent;
-  outline-color:rgba(120,134,107,.45);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:active{
-  background:linear-gradient(110deg,#78866b 0%,#68795f 100%) !important;
-  box-shadow:0 4px 12px rgba(93,113,80,.2),inset 0 1px 2px rgba(0,0,0,.08) !important;
-  filter:none !important;
-  transform:translateY(0) !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,62,165,.4)}
-body:has(#loginPanel:not(.hidden)) #loginForm .message{color:#eaf8ff}
-body:has(#loginPanel:not(.hidden)) #setupNotice{width:min(100%,650px);margin:18px auto 0}
 @keyframes ff-glass-enter{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes ff-glass-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
 @media(max-width:600px){
-  body:has(#loginPanel:not(.hidden)) .shell{padding:22px 16px 30px}
-  body:has(#loginPanel:not(.hidden)) .topbar{margin-top:10px}
-  body:has(#loginPanel:not(.hidden)) .brand{gap:11px}
-  body:has(#loginPanel:not(.hidden)) .brand .logo{width:52px;height:52px;border-radius:17px}
-  body:has(#loginPanel:not(.hidden)) .brand h1{font-size:21px}
-  body:has(#loginPanel:not(.hidden)) .brand p{font-size:11px}
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{margin:38px auto 34px;padding:27px 22px 24px;border-radius:22px}
 }
 @media(prefers-reduced-motion:reduce){
-  body:has(#loginPanel:not(.hidden)) .shell::before,
-  body:has(#loginPanel:not(.hidden)) .shell::after{animation:none}
-}
-
-
-/* Premium Dark login refresh — override the previous Modern Glass login theme.
-   Keep the existing logo markup, app name, login form and authentication behavior. */
-body:has(#loginPanel:not(.hidden)){
-  color:#f7f2e8;
-  background:
-    radial-gradient(ellipse at 50% 0%,rgba(177,139,61,.17),transparent 42%),
-    radial-gradient(circle at 12% 82%,rgba(32,55,84,.3),transparent 34%),
-    linear-gradient(145deg,#070b12 0%,#101827 52%,#080d16 100%);
-  background-attachment:fixed;
-}
-body:has(#loginPanel:not(.hidden)) .shell::before,
-body:has(#loginPanel:not(.hidden)) .shell::after{
-  border-color:rgba(211,174,98,.12);
-  box-shadow:0 0 0 26px rgba(211,174,98,.025),0 0 0 58px rgba(211,174,98,.018);
-}
-body:has(#loginPanel:not(.hidden)) .brand .logo{
-  /* Preserve the current logo symbol while giving its existing tile a premium frame. */
-  background:linear-gradient(135deg,#1a9b83,#1b5fa8);
-  border:1px solid rgba(224,190,119,.72);
-  box-shadow:0 10px 30px rgba(0,0,0,.38),0 0 0 4px rgba(211,174,98,.08);
-  backdrop-filter:none;-webkit-backdrop-filter:none;
-}
-body:has(#loginPanel:not(.hidden)) .brand h1{
-  color:#f8f1e3;
-  letter-spacing:.35px;
-}
-body:has(#loginPanel:not(.hidden)) .brand p{
-  color:rgba(230,220,199,.72);
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{
-  color:#f5efe3;
-  background:linear-gradient(150deg,rgba(27,37,53,.97),rgba(13,20,31,.97));
-  border:1px solid rgba(202,164,91,.42);
-  border-radius:22px;
-  box-shadow:0 28px 85px rgba(0,0,0,.52),inset 0 1px 0 rgba(255,255,255,.07),0 0 36px rgba(181,143,66,.07);
-  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow{
-  color:#d9b76e;
-  letter-spacing:2.5px;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel h2{
-  color:#fff8eb;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel .muted{
-  color:#b9c1ce;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm label{
-  color:#e7dfd0;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input{
-  color:#f7f2e8;
-  background:#0b1320;
-  border:1px solid #354257;
-  border-radius:12px;
-  box-shadow:inset 0 1px 3px rgba(0,0,0,.25);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder{
-  color:#8995a6;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input:focus{
-  border-color:#d3ad62;
-  box-shadow:0 0 0 4px rgba(211,173,98,.14),0 8px 22px rgba(0,0,0,.22);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary{
-  color:#17130b;
-  background:linear-gradient(110deg,#f0d28b 0%,#c69b4d 52%,#a97b32 100%);
-  border:1px solid rgba(255,229,174,.55);
-  box-shadow:0 10px 26px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.48);
-  font-weight:800;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:hover{
-  background:linear-gradient(110deg,#f7dfa5 0%,#d7ad60 52%,#bd8d40 100%);
-  box-shadow:0 14px 30px rgba(0,0,0,.38),0 0 22px rgba(211,173,98,.13);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .message{
-  color:#e9d7ad;
-}
-body:has(#loginPanel:not(.hidden)) #setupNotice{
-  color:#f5e6c5;
-  background:rgba(61,47,24,.88);
-  border-color:rgba(211,173,98,.4);
 }
 @media(max-width:600px){
-  body:has(#loginPanel:not(.hidden)) .brand .logo{
-    border-radius:17px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{
-    border-radius:19px;
-  }
 }
 @media(prefers-reduced-motion:reduce){
-  body:has(#loginPanel:not(.hidden)) .shell::before,
-  body:has(#loginPanel:not(.hidden)) .shell::after{animation:none}
-}
-
-
-/* Warm Family Style login — preserve existing logo, app name and auth behavior. */
-body:has(#loginPanel:not(.hidden)){
-  color:#55483b;
-  background:
-    radial-gradient(ellipse at 12% 12%,rgba(255,255,255,.88),transparent 38%),
-    radial-gradient(ellipse at 88% 82%,rgba(217,199,174,.42),transparent 42%),
-    linear-gradient(135deg,#fbf8f1 0%,#f5f0e6 48%,#eee4d5 100%);
-  background-attachment:fixed;
-}
-body:has(#loginPanel:not(.hidden)) .shell::before,
-body:has(#loginPanel:not(.hidden)) .shell::after{
-  border-color:rgba(120,134,107,.13);
-  box-shadow:0 0 0 26px rgba(120,134,107,.035),0 0 0 58px rgba(184,121,85,.025);
-  animation:ff-warm-drift 15s ease-in-out infinite;
-}
-body:has(#loginPanel:not(.hidden)) .brand .logo{
-  /* Keep the current logo symbol and markup; only restyle its tile. */
-  background:linear-gradient(145deg,#78866b,#64765c);
-  border:1px solid rgba(255,255,255,.7);
-  box-shadow:0 9px 24px rgba(83,100,70,.2),0 0 0 5px rgba(120,134,107,.09);
-}
-body:has(#loginPanel:not(.hidden)) .brand h1{color:#493a2c;letter-spacing:.2px}
-body:has(#loginPanel:not(.hidden)) .brand p{color:#857665}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{
-  color:#55483b;
-  background:linear-gradient(155deg,rgba(255,253,248,.97),rgba(250,246,237,.96));
-  border:1px solid rgba(217,199,174,.82);
-  border-radius:25px;
-  box-shadow:0 24px 65px rgba(107,87,62,.14),inset 0 1px 0 rgba(255,255,255,.95);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  animation:ff-warm-enter .72s cubic-bezier(.2,.75,.25,1) both;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow{
-  color:#78866b;letter-spacing:2px;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel h2{color:#493a2c}
-body:has(#loginPanel:not(.hidden)) #loginPanel .muted{color:#857665}
-body:has(#loginPanel:not(.hidden)) #loginForm label{color:#5c4d3d}
-body:has(#loginPanel:not(.hidden)) #loginForm input{
-  color:#493a2c;background:#f8f4ec;border:1px solid #e4d9c8;
-  border-radius:13px;box-shadow:inset 0 1px 2px rgba(91,72,49,.04);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder{color:#a29380}
-body:has(#loginPanel:not(.hidden)) #loginForm input:focus{
-  border-color:#879678;box-shadow:0 0 0 4px rgba(120,134,107,.14),0 7px 18px rgba(91,72,49,.07);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary{
-  color:#fff;background:linear-gradient(110deg,#879678 0%,#78866b 55%,#66775c 100%);
-  border:1px solid rgba(255,255,255,.38);border-radius:13px;
-  box-shadow:0 9px 22px rgba(93,113,80,.22),inset 0 1px 0 rgba(255,255,255,.22);
-  font-weight:750;transition:transform .22s ease,box-shadow .22s ease,filter .22s ease;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:hover{
-  filter:brightness(1.06);transform:translateY(-2px);
-  box-shadow:0 13px 27px rgba(93,113,80,.27);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .message{color:#9a6246}
-body:has(#loginPanel:not(.hidden)) #setupNotice{
-  color:#66523e;background:rgba(255,250,240,.94);
-  border-color:rgba(184,121,85,.3);box-shadow:0 8px 22px rgba(107,87,62,.08);
 }
 @keyframes ff-warm-enter{
   from{opacity:0;transform:translateY(14px) scale(.99)}
@@ -4033,275 +3612,22 @@ body:has(#loginPanel:not(.hidden)) #setupNotice{
   50%{transform:translate3d(0,-9px,0)}
 }
 @media(max-width:600px){
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{
-    margin:34px auto 30px;padding:26px 21px 23px;border-radius:21px;
-  }
-  body:has(#loginPanel:not(.hidden)) .brand .logo{border-radius:17px}
 }
 @media(prefers-reduced-motion:reduce){
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card,
-  body:has(#loginPanel:not(.hidden)) .shell::before,
-  body:has(#loginPanel:not(.hidden)) .shell::after{animation:none;transition:none}
-  body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary{transition:none}
-}
-
-
-/* Match mobile overscroll areas to the Warm Family page background.
-   Keep the login and app content styling unchanged. */
-html:has(#loginPanel:not(.hidden)) {
-  background-color: #f5f0e6;
-  overscroll-behavior-y: auto;
-}
-body:has(#loginPanel:not(.hidden)) {
-  background-color: #f5f0e6;
 }
 @supports (padding: env(safe-area-inset-top)) {
-  html:has(#loginPanel:not(.hidden)),
-  body:has(#loginPanel:not(.hidden)) {
-    background-color: #071426;
-  }
 }
 
 
 /* Mobile login: prevent iOS Safari's automatic input zoom and keep the
    login layout stable when the virtual keyboard opens. */
 @media (max-width: 600px) {
-  body:has(#loginPanel:not(.hidden)) {
-    min-height: 100vh;
-    min-height: 100svh;
-    overflow-anchor: none;
-  }
-  body:has(#loginPanel:not(.hidden)) .shell {
-    padding-top: 18px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    margin-top: 24px;
-    scroll-margin-block: 12px;
-    animation: none;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm input {
-    font-size: 16px;
-    scroll-margin-block: 12px;
-  }
-}
-.password-field {
-  position: relative;
-  display: block;
-  width: 100%;
-}
-.password-field input {
-  padding-right: 54px;
-}
-.password-toggle {
-  position: absolute;
-  top: 50%;
-  right: 9px;
-  transform: translateY(-50%);
-  width: 38px;
-  height: 38px;
-  display: grid;
-  place-items: center;
-  border: 0;
-  border-radius: 9px;
-  background: transparent;
-  color: #78866b;
-  font: inherit;
-  font-size: 19px;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-.password-toggle:hover,
-.password-toggle:focus-visible {
-  background: rgba(120,134,107,.12);
-  outline: 2px solid rgba(120,134,107,.35);
-  outline-offset: 1px;
-}
-.password-toggle:focus:not(:focus-visible) {
-  outline: none;
-}
-
-
-/* Login mobile stability v2: use a real positioned control wrapper and
-   avoid viewport-fixed decoration/entrance transforms while the keyboard opens. */
-#loginForm label {
-  min-width: 0;
-}
-#loginForm .password-field {
-  position: relative !important;
-  display: block !important;
-  width: 100% !important;
-  min-width: 0;
-  line-height: normal;
-}
-#loginForm .password-field > #password {
-  display: block !important;
-  width: 100% !important;
-  min-width: 0;
-  min-height: 49px;
-  padding-inline-end: 58px !important;
-  margin: 0;
-}
-#loginForm .password-field > .password-toggle {
-  position: absolute !important;
-  inset-block: 0 !important;
-  inset-inline-end: 5px !important;
-  top: 0 !important;
-  bottom: 0 !important;
-  transform: none !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 44px !important;
-  height: auto !important;
-  min-height: 44px !important;
-  margin: auto 0 !important;
-  padding: 0 !important;
-  z-index: 2;
-  line-height: 1;
-  touch-action: manipulation;
 }
 @media (max-width: 600px) {
-  html:has(#loginPanel:not(.hidden)) {
-    scroll-padding-top: 8px;
-    overscroll-behavior-y: contain;
-  }
-  body:has(#loginPanel:not(.hidden)) {
-    min-height: 100%;
-    min-height: 100dvh;
-    overflow-anchor: none;
-    background-attachment: scroll !important;
-  }
-  body:has(#loginPanel:not(.hidden)) .shell {
-    min-height: 100%;
-    min-height: 100dvh;
-    padding: max(12px, env(safe-area-inset-top)) 14px 20px;
-  }
-  body:has(#loginPanel:not(.hidden)) .shell::before,
-  body:has(#loginPanel:not(.hidden)) .shell::after {
-    display: none !important;
-    animation: none !important;
-  }
-  body:has(#loginPanel:not(.hidden)) .topbar {
-    margin: 4px 0 0 !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    width: 100%;
-    max-width: 460px;
-    margin: 18px auto 20px !important;
-    padding: 22px 18px 20px !important;
-    animation: none !important;
-    transform: none !important;
-    scroll-margin: 8px 0;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm {
-    gap: 13px !important;
-    margin-top: 18px !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm input {
-    min-height: 48px;
-    height: 48px;
-    font-size: 16px !important;
-    line-height: 1.3;
-    scroll-margin: 8px 0;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm .password-field > .password-toggle {
-    height: 44px !important;
-    min-height: 44px !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary {
-    min-height: 48px;
-    margin-top: 1px;
-  }
 }
 @media (max-width: 380px) {
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    padding-inline: 15px !important;
-  }
-}
-
-/* Final override: make the login button visibly change while it is being pressed.
-   Keep this block last so the Warm Family theme cannot override the pressed state. */
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  -webkit-tap-highlight-color: transparent;
-  transition: background .12s ease, box-shadow .12s ease, filter .12s ease;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary:active {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  background: #52664a !important;
-  background-image: linear-gradient(110deg, #617653 0%, #52664a 100%) !important;
-  border-color: #52664a !important;
-  box-shadow: inset 0 3px 7px rgba(0,0,0,.22), 0 2px 7px rgba(63,82,53,.18) !important;
-  filter: brightness(.92) !important;
-  transform: scale(.985) !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary:focus-visible {
-  outline: 2px solid rgba(120,134,107,.55) !important;
-  outline-offset: 3px;
-}
-
-
-/* Warm Family login button: use a solid Sage Green that matches the form accents.
-   Remove all gold/gradient styling from the login action button. */
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  background: #78866b !important;
-  background-image: none !important;
-  border: 1px solid #78866b !important;
-  box-shadow: 0 8px 18px rgba(93,113,80,.20) !important;
-  font-weight: 750;
-  -webkit-tap-highlight-color: transparent;
-  transition: background-color .12s ease, box-shadow .12s ease, transform .12s ease;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary:hover {
-  background: #6f7e63 !important;
-  background-image: none !important;
-  border-color: #6f7e63 !important;
-  box-shadow: 0 10px 21px rgba(93,113,80,.24) !important;
-  filter: none !important;
-  transform: translateY(-1px);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary:active {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  background: #617653 !important;
-  background-image: none !important;
-  border-color: #617653 !important;
-  box-shadow: inset 0 2px 5px rgba(0,0,0,.16) !important;
-  filter: none !important;
-  transform: scale(.985);
-}
-
-
-/* Extend the Warm Family login gradient to the root canvas so iOS Safari
-   reveals the same warm gradient when the page is pulled past its edges. */
-html:has(#loginPanel:not(.hidden)) {
-  background-color: #f5f0e6 !important;
-  background-image:
-    radial-gradient(ellipse at 12% 12%, rgba(255,255,255,.88), transparent 38%),
-    radial-gradient(ellipse at 88% 82%, rgba(217,199,174,.42), transparent 42%),
-    linear-gradient(135deg, #fbf8f1 0%, #f5f0e6 48%, #eee4d5 100%) !important;
-  background-repeat: no-repeat;
-  background-attachment: scroll;
-}
-body:has(#loginPanel:not(.hidden)) {
-  background-color: #f5f0e6 !important;
-  background-image:
-    radial-gradient(ellipse at 12% 12%, rgba(255,255,255,.88), transparent 38%),
-    radial-gradient(ellipse at 88% 82%, rgba(217,199,174,.42), transparent 42%),
-    linear-gradient(135deg, #fbf8f1 0%, #f5f0e6 48%, #eee4d5 100%) !important;
-  background-attachment: scroll !important;
-}
-
-
-/* Prevent login/dashboard flashes while Supabase restores the saved session. */
-html.auth-initializing #loginPanel,
-html.auth-initializing #appPanel {
+}html.auth-initializing #appPanel
+{
   display: none !important;
 }
 html.auth-initializing body::after {
@@ -4928,308 +4254,24 @@ html.auth-initializing body::after {
     font-size: 15px;
   }
 }
-
-/* Login layout refinement: compact on desktop and vertically centered on mobile. */
-body:has(#loginPanel:not(.hidden)) .shell {
-  min-height: 100vh;
-  min-height: 100svh;
-  justify-content: center;
-  padding: 24px 22px;
-}
-body:has(#loginPanel:not(.hidden)) .topbar {
-  margin: 0;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-  width: min(100%, 440px);
-  margin: 22px auto 0;
-  padding: 24px 30px 22px;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel h2 {
-  margin: 6px 0;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel .muted {
-  line-height: 1.55;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm {
-  gap: 12px;
-  margin-top: 16px;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input {
-  min-height: 44px;
-  padding: 10px 12px;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary {
-  min-height: 46px;
-}
 @media (max-width: 600px) {
-  body:has(#loginPanel:not(.hidden)) .shell {
-    min-height: 100vh;
-    min-height: 100svh;
-    justify-content: center;
-    padding: max(18px, env(safe-area-inset-top)) 16px max(18px, env(safe-area-inset-bottom));
-  }
-  body:has(#loginPanel:not(.hidden)) .topbar {
-    margin: 0 !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    width: 100%;
-    max-width: 440px;
-    margin: 20px auto 0 !important;
-    padding: 20px 18px 18px !important;
-  }
 }
 @media (max-height: 650px) and (min-width: 601px) {
-  body:has(#loginPanel:not(.hidden)) .shell {
-    padding-top: 14px;
-    padding-bottom: 14px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    margin-top: 14px;
-    padding-top: 18px;
-    padding-bottom: 16px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm {
-    gap: 9px;
-    margin-top: 12px;
-  }
-}
-
-
-/* Login without the brand header: center the login card in the available viewport. */
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-  margin: 0 auto;
 }
 @media (max-width: 600px) {
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    margin: 0 auto !important;
-  }
-}
-
-
-/* Login background cleanup: remove only the decorative layer behind the login card.
-   Keep the foreground login card surface, border, shadow and rounded corners. */
-body:has(#loginPanel:not(.hidden)) .shell::before,
-body:has(#loginPanel:not(.hidden)) .shell::after {
-  display: none !important;
 }
 @media (max-width: 600px) {
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    background: linear-gradient(155deg,rgba(255,253,248,.97),rgba(250,246,237,.96)) !important;
-    border: 1px solid rgba(217,199,174,.82) !important;
-    border-radius: 21px !important;
-    box-shadow: 0 24px 65px rgba(107,87,62,.14),inset 0 1px 0 rgba(255,255,255,.95) !important;
-  }
 }
-
-
-/* Soft Neumorphism login refresh — centered viewport layout, responsive card and accessible controls. */
-html:has(#loginPanel:not(.hidden)){min-height:100%;background:#edf2fb}
-body:has(#loginPanel:not(.hidden)){
-  min-height:100vh;min-height:100svh;
-  color:#34435f;
-  background:
-    radial-gradient(circle at 8% 8%,rgba(255,255,255,.96),transparent 30%),
-    radial-gradient(circle at 92% 88%,rgba(199,222,255,.62),transparent 34%),
-    linear-gradient(135deg,#edf2fb 0%,#e9f0fc 52%,#f4f6fc 100%);
-  background-attachment:fixed;
-}
-body:has(#loginPanel:not(.hidden)) .shell{
-  width:100%;max-width:none;min-height:100vh;min-height:100svh;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;
-  gap:0;padding:24px 18px;
-}
-body:has(#loginPanel:not(.hidden)) #setupNotice{width:min(100%,440px);margin:0 auto 14px}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{
-  width:min(100%,440px);max-width:440px;margin:0 auto;padding:30px 34px 24px;
-  color:#34435f;background:linear-gradient(145deg,#f8faff,#edf2fb);
-  border:1px solid rgba(255,255,255,.92);border-radius:27px;
-  box-shadow:12px 12px 28px rgba(163,177,198,.32),-12px -12px 28px rgba(255,255,255,.95),inset 1px 1px 0 rgba(255,255,255,.9);
-  text-align:center;animation:ff-neu-login-enter .48s ease both;
-}
-body:has(#loginPanel:not(.hidden)) .login-mark{
-  width:58px;height:58px;margin:0 auto 12px;display:grid;place-items:center;position:relative;
-  border-radius:19px;color:#2879d7;font-size:34px;font-weight:700;
-  background:linear-gradient(145deg,#f8faff,#e8effa);
-  box-shadow:7px 7px 15px rgba(163,177,198,.28),-7px -7px 15px rgba(255,255,255,.96);
-}
-body:has(#loginPanel:not(.hidden)) .login-mark i{position:absolute;right:8px;bottom:7px;font-size:12px;font-style:normal;color:#45ae78}
-body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow{color:#4286cb;letter-spacing:2px}
-body:has(#loginPanel:not(.hidden)) #loginPanel h2{margin:7px 0 5px;color:#2c4264;font-size:23px}
-body:has(#loginPanel:not(.hidden)) #loginPanel .muted{color:#7889a5;line-height:1.6}
-body:has(#loginPanel:not(.hidden)) #loginForm,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm{display:grid;gap:13px;margin-top:20px;text-align:left}
-body:has(#loginPanel:not(.hidden)) #loginForm label,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm label{display:grid;gap:7px;color:#526783;font-size:13px;font-weight:650}
-body:has(#loginPanel:not(.hidden)) #loginForm input,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input{
-  width:100%;min-height:48px;padding:12px 15px;color:#344967;background:#eef3fb;
-  border:1px solid rgba(255,255,255,.9);border-radius:14px;font-size:15px;
-  box-shadow:inset 4px 4px 8px rgba(163,177,198,.24),inset -4px -4px 8px rgba(255,255,255,.96);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input::placeholder{color:#9aa9bd}
-body:has(#loginPanel:not(.hidden)) #loginForm input:focus,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input:focus{
-  border-color:#91b9e8;outline:none;box-shadow:inset 2px 2px 5px rgba(163,177,198,.2),0 0 0 3px rgba(75,139,211,.14);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .password-field{position:relative;width:100%}
-body:has(#loginPanel:not(.hidden)) #loginForm .password-field>#password{padding-right:58px}
-body:has(#loginPanel:not(.hidden)) #loginForm .password-toggle{
-  position:absolute;inset:0 5px 0 auto;width:42px;height:44px;min-height:44px;margin:auto 0;
-  display:grid;place-items:center;border:0;border-radius:11px;background:transparent;color:#7186a4;cursor:pointer;
-}
-body:has(#loginPanel:not(.hidden)) .login-options{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 1px 1px}
-body:has(#loginPanel:not(.hidden)) #loginForm .remember-option{
-  display:inline-flex;align-items:center;gap:8px;color:#596d89;font-size:12px;font-weight:600;cursor:pointer;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .remember-option input{
-  appearance:auto;width:16px;height:16px;min-height:16px;margin:0;padding:0;accent-color:#438bd8;box-shadow:none;
-}
-body:has(#loginPanel:not(.hidden)) .login-link{
-  padding:4px 0;border:0;background:transparent;color:#2879d7;font:inherit;font-size:12px;font-weight:700;cursor:pointer;
-}
-body:has(#loginPanel:not(.hidden)) .login-link:hover{text-decoration:underline}
-body:has(#loginPanel:not(.hidden)) .login-link:disabled{opacity:.55;cursor:wait}
-body:has(#loginPanel:not(.hidden)) #loginForm .login-submit,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit{
-  width:100%;min-height:49px;margin-top:2px;border-radius:14px;color:#fff;
-  background:linear-gradient(110deg,#4c9be8,#2874d0);
-  box-shadow:6px 6px 13px rgba(69,123,190,.25),-4px -4px 10px rgba(255,255,255,.9),inset 0 1px 0 rgba(255,255,255,.28);
-  font-size:15px;letter-spacing:.2px;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:hover{filter:brightness(1.04);transform:translateY(-1px)}
-body:has(#loginPanel:not(.hidden)) #loginForm .message,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .message{min-height:18px;color:#4d83bd;text-align:center;overflow-wrap:anywhere}
-body:has(#loginPanel:not(.hidden)) #loginForm .message.error,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .message.error{color:#c34e4e}
-body:has(#loginPanel:not(.hidden)) .login-privacy{margin:16px 0 0;color:#8b9ab0;font-size:11px}
-body:has(#loginPanel:not(.hidden)) .login-privacy span{margin-right:5px;color:#5b91cb}
-body:has(#loginPanel:not(.hidden)) .recovery-cancel{justify-self:center}
 @keyframes ff-neu-login-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:600px){
-  body:has(#loginPanel:not(.hidden)) .shell{
-    min-height:100vh;min-height:100svh;
-    padding:max(16px,env(safe-area-inset-top)) 14px max(16px,env(safe-area-inset-bottom));
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{
-    width:100%;max-width:420px;padding:25px 21px 20px;border-radius:24px;
-  }
 }
 @media(max-width:360px){
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{padding:22px 16px 18px}
-  body:has(#loginPanel:not(.hidden)) .login-options{gap:7px}
 }
 @media(max-height:650px) and (min-width:601px){
-  body:has(#loginPanel:not(.hidden)) .shell{padding-top:12px;padding-bottom:12px}
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{padding-top:19px;padding-bottom:16px}
-  body:has(#loginPanel:not(.hidden)) .login-mark{width:45px;height:45px;margin-bottom:7px}
-  body:has(#loginPanel:not(.hidden)) #loginForm,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm{gap:9px;margin-top:12px}
 }
 @media(prefers-reduced-motion:reduce){
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{animation:none}
-}
-
-
-/* Soft Neumorphism v2: enforce the selected cool blue-gray palette and raised login action.
-   These final scoped overrides intentionally supersede legacy warm/green login declarations. */
-html:has(#loginPanel:not(.hidden)){
-  background-color:#e9eff8 !important;
-  background-image:linear-gradient(145deg,#f4f7fc 0%,#e8eef8 52%,#edf2fa 100%) !important;
-}
-body:has(#loginPanel:not(.hidden)){
-  background-color:#e9eff8 !important;
-  background-image:
-    radial-gradient(ellipse at 16% 18%,rgba(255,255,255,.98) 0%,rgba(255,255,255,0) 34%),
-    radial-gradient(ellipse at 86% 82%,rgba(191,211,240,.56) 0%,rgba(191,211,240,0) 38%),
-    linear-gradient(145deg,#eef3fb 0%,#e7edf7 52%,#f1f4fa 100%) !important;
-  background-attachment:fixed !important;
-}
-body:has(#loginPanel:not(.hidden)) .shell{
-  background:transparent !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card{
-  background:linear-gradient(145deg,#f3f6fc,#e9eff8) !important;
-  border:1px solid rgba(255,255,255,.96) !important;
-  box-shadow:10px 10px 24px rgba(163,177,198,.34),-10px -10px 24px rgba(255,255,255,.98),inset 1px 1px 0 rgba(255,255,255,.96) !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .login-submit,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit{
-  color:#42658f !important;
-  background:linear-gradient(145deg,#f3f6fc,#e7edf7) !important;
-  border:1px solid rgba(255,255,255,.96) !important;
-  border-radius:15px !important;
-  box-shadow:7px 7px 15px rgba(163,177,198,.38),-7px -7px 15px rgba(255,255,255,.98),inset 1px 1px 0 rgba(255,255,255,.96) !important;
-  font-weight:750 !important;
-  letter-spacing:.25px;
-  text-shadow:0 1px 0 rgba(255,255,255,.75);
-  transition:box-shadow .18s ease,transform .18s ease,background .18s ease !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:hover{
-  color:#315987 !important;
-  background:linear-gradient(145deg,#f6f8fd,#eaf0f9) !important;
-  box-shadow:5px 5px 11px rgba(163,177,198,.34),-5px -5px 11px rgba(255,255,255,.98),inset 1px 1px 0 rgba(255,255,255,.98) !important;
-  transform:translateY(-1px);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:active{
-  color:#315987 !important;
-  background:#eaf0f9 !important;
-  box-shadow:inset 4px 4px 8px rgba(163,177,198,.34),inset -4px -4px 8px rgba(255,255,255,.96) !important;
-  transform:translateY(0);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:focus-visible{
-  outline:3px solid rgba(75,139,211,.3) !important;
-  outline-offset:3px;
 }
 @media(prefers-reduced-motion:reduce){
-  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit{transition:none !important}
-}
-
-
-/* Highest-specificity login action override: supersede legacy #loginForm button.btn.btn-primary rules. */
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit{
-  color:#42658f !important;
-  background:linear-gradient(145deg,#f3f6fc,#e7edf7) !important;
-  background-color:#edf2fa !important;
-  border:1px solid rgba(255,255,255,.98) !important;
-  border-radius:15px !important;
-  box-shadow:7px 7px 15px rgba(163,177,198,.38),-7px -7px 15px rgba(255,255,255,.98),inset 1px 1px 0 rgba(255,255,255,.96) !important;
-  font-weight:750 !important;
-  text-shadow:0 1px 0 rgba(255,255,255,.75) !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:hover{
-  color:#315987 !important;
-  background:linear-gradient(145deg,#f6f8fd,#eaf0f9) !important;
-  box-shadow:5px 5px 11px rgba(163,177,198,.34),-5px -5px 11px rgba(255,255,255,.98),inset 1px 1px 0 rgba(255,255,255,.98) !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:active{
-  color:#315987 !important;
-  background:#eaf0f9 !important;
-  box-shadow:inset 4px 4px 8px rgba(163,177,198,.34),inset -4px -4px 8px rgba(255,255,255,.96) !important;
-}
-
-
-/* Improve login action label contrast on the Soft Neumorphism button. */
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit{
-  color:#203653 !important;
-  -webkit-text-fill-color:#203653 !important;
-  text-shadow:none !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:active{
-  color:#172b45 !important;
-  -webkit-text-fill-color:#172b45 !important;
 }
 
 
@@ -6296,119 +5338,11 @@ dialog.savings-contribution-modal textarea:focus{
 :root[data-theme="dark"] #savingsGoalsView .savings-contribution-actions .savings-action-copy{
   color:#dcf8e7;background:linear-gradient(135deg,#315f4b,#294f3e);border-color:#4b8064;
 }
-
-
-/* Mobile Bottom Navigation + More: keep all eight destinations reachable without horizontal scrolling. */
-.mobile-bottom-nav,
-.mobile-more-menu{display:none}
 @media(max-width:760px){
   .app-sticky-header{display:none}
   #appPanel{padding-bottom:calc(88px + env(safe-area-inset-bottom, 0px))}
-  .mobile-bottom-nav{
-    position:fixed;
-    z-index:1200;
-    right:0;
-    bottom:0;
-    left:0;
-    display:flex;
-    align-items:stretch;
-    justify-content:space-around;
-    gap:2px;
-    min-height:66px;
-    padding:7px 5px calc(7px + env(safe-area-inset-bottom, 0px));
-    border-top:1px solid var(--border-main);
-    background:var(--surface);
-    box-shadow:0 -8px 24px rgba(13,35,60,.12);
-    -webkit-backdrop-filter:blur(16px);
-    backdrop-filter:blur(16px);
-  }
-  .mobile-bottom-nav a,
-  .mobile-bottom-nav button{
-    display:flex;
-    flex:1 1 0;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    gap:4px;
-    min-width:0;
-    min-height:50px;
-    padding:4px 2px;
-    border:0;
-    border-radius:11px;
-    background:transparent;
-    color:var(--text-muted);
-    font:inherit;
-    font-size:10px;
-    font-weight:700;
-    line-height:1.25;
-    text-align:center;
-    text-decoration:none;
-    cursor:pointer;
-    -webkit-tap-highlight-color:transparent;
-  }
-  .mobile-bottom-nav a>span:first-child,
-  .mobile-bottom-nav button>span:first-child{
-    font-size:19px;
-    line-height:1;
-  }
-  .mobile-bottom-nav a[aria-current="page"],
-  .mobile-bottom-nav button.is-active{
-    background:rgba(40,101,143,.11);
-    color:#28658f;
-  }
-  :root[data-theme="dark"] .mobile-bottom-nav a[aria-current="page"],
-  :root[data-theme="dark"] .mobile-bottom-nav button.is-active{
-    background:rgba(91,164,213,.18);
-    color:#a7d5f5;
-  }
-  .mobile-bottom-nav a:focus-visible,
-  .mobile-bottom-nav button:focus-visible,
-  .mobile-more-menu a:focus-visible{
-    outline:2px solid var(--corp-teal,#258779);
-    outline-offset:2px;
-  }
-  .mobile-more-menu{
-    position:fixed;
-    z-index:1201;
-    right:10px;
-    bottom:calc(76px + env(safe-area-inset-bottom, 0px));
-    display:flex;
-    flex-direction:column;
-    gap:4px;
-    width:min(290px,calc(100vw - 20px));
-    padding:9px;
-    border:1px solid var(--border-main);
-    border-radius:16px;
-    background:var(--surface);
-    box-shadow:0 12px 32px rgba(13,35,60,.2);
-  }
-  .mobile-more-menu.hidden{display:none}
-  .mobile-more-menu a{
-    display:flex;
-    align-items:center;
-    gap:11px;
-    min-height:46px;
-    padding:10px 12px;
-    border-radius:10px;
-    color:var(--text-main);
-    font-size:13px;
-    font-weight:650;
-    line-height:1.4;
-    text-decoration:none;
-  }
-  .mobile-more-menu a[aria-current="page"]{
-    background:rgba(40,101,143,.11);
-    color:#28658f;
-  }
-  :root[data-theme="dark"] .mobile-more-menu a[aria-current="page"]{
-    background:rgba(91,164,213,.18);
-    color:#a7d5f5;
-  }
 }
 @media(prefers-reduced-motion:reduce){
-  .mobile-bottom-nav a,
-  .mobile-bottom-nav button,
-  .mobile-more-menu a{transition:none}
 }
 
 
@@ -6419,89 +5353,11 @@ dialog.savings-contribution-modal textarea:focus{
     padding-top:calc(60px + env(safe-area-inset-top, 0px));
     padding-bottom:24px;
   }
-  .mobile-bottom-nav{
-    top:0;
-    right:0;
-    bottom:auto;
-    left:0;
-    padding:calc(7px + env(safe-area-inset-top, 0px)) 5px 7px;
-    border-top:0;
-    border-bottom:1px solid var(--border-main);
-    box-shadow:0 8px 24px rgba(13,35,60,.12);
-  }
-  .mobile-more-menu{
-    top:calc(76px + env(safe-area-inset-top, 0px));
-    right:10px;
-    bottom:auto;
-  }
 }
 
 
 /* Improve mobile top navigation contrast for easier reading. */
 @media(max-width:760px){
-  .mobile-bottom-nav a,
-  .mobile-bottom-nav button{
-    color:#40566f;
-    font-weight:700;
-  }
-  .mobile-bottom-nav a>span:first-child,
-  .mobile-bottom-nav button>span:first-child{
-    color:#31516f;
-  }
-  .mobile-bottom-nav a[aria-current="page"],
-  .mobile-bottom-nav button.is-active{
-    background:#dcecf8;
-    color:#174f78;
-  }
-  .mobile-bottom-nav a[aria-current="page"]>span:first-child,
-  .mobile-bottom-nav button.is-active>span:first-child{
-    color:#174f78;
-  }
-  .mobile-more-menu a{
-    color:#304b67;
-    font-weight:700;
-  }
-  .mobile-more-menu a[aria-current="page"]{
-    background:#dcecf8;
-    color:#174f78;
-  }
-  .mobile-more-menu a:active,
-  .mobile-more-menu a:hover{
-    background:#edf4fa;
-  }
-  .mobile-bottom-nav a:focus-visible,
-  .mobile-bottom-nav button:focus-visible,
-  .mobile-more-menu a:focus-visible{
-    outline-color:#176b9b;
-  }
-}
-:root[data-theme="dark"] .mobile-bottom-nav a,
-:root[data-theme="dark"] .mobile-bottom-nav button{
-  color:#c3d1e2;
-}
-:root[data-theme="dark"] .mobile-bottom-nav a>span:first-child,
-:root[data-theme="dark"] .mobile-bottom-nav button>span:first-child{
-  color:#b3c8df;
-}
-:root[data-theme="dark"] .mobile-bottom-nav a[aria-current="page"],
-:root[data-theme="dark"] .mobile-bottom-nav button.is-active{
-  background:#294b68;
-  color:#e4f3ff;
-}
-:root[data-theme="dark"] .mobile-bottom-nav a[aria-current="page"]>span:first-child,
-:root[data-theme="dark"] .mobile-bottom-nav button.is-active>span:first-child{
-  color:#e4f3ff;
-}
-:root[data-theme="dark"] .mobile-more-menu a{
-  color:#d4dfed;
-}
-:root[data-theme="dark"] .mobile-more-menu a[aria-current="page"]{
-  background:#294b68;
-  color:#e4f3ff;
-}
-:root[data-theme="dark"] .mobile-more-menu a:active,
-:root[data-theme="dark"] .mobile-more-menu a:hover{
-  background:#243a53;
 }
 
 
@@ -6699,11 +5555,6 @@ dialog.savings-contribution-modal textarea:focus{
   .desktop-more-menu a:active {
     background: var(--surface-soft);
     color: var(--text-main);
-  }
-
-  .mobile-bottom-nav,
-  .mobile-more-menu {
-    display: none !important;
   }
 
   #appPanel {
@@ -8119,37 +6970,6 @@ dialog.savings-contribution-modal textarea:focus{
   #appPanel {
     padding-top: 0 !important;
     padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)) !important;
-  }
-
-  .mobile-bottom-nav {
-    display: flex !important;
-    position: fixed !important;
-    top: auto !important;
-    right: 0;
-    bottom: 0 !important;
-    left: 0;
-    border-radius: 0 !important;
-    border-top-left-radius: 0 !important;
-    border-top-right-radius: 0 !important;
-    border-bottom-right-radius: 0 !important;
-    border-bottom-left-radius: 0 !important;
-    padding: 7px 5px calc(7px + env(safe-area-inset-bottom, 0px));
-    border-top: 1px solid var(--border-main);
-    border-right: 0;
-    border-bottom: 0;
-    border-left: 0;
-    box-shadow: 0 -8px 24px rgba(13, 35, 60, .12);
-  }
-
-  .mobile-more-menu {
-    display: flex !important;
-    top: auto !important;
-    right: 10px;
-    bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
-  }
-
-  .mobile-more-menu.hidden {
-    display: none !important;
   }
 }
 
@@ -9985,16 +8805,7 @@ dialog.savings-contribution-modal textarea:focus{
     margin:0;
   }
 }
-
-
-/* Family Finance four-member app logo */
-body:has(#loginPanel:not(.hidden)) .login-mark{overflow:hidden;padding:0;background:transparent;box-shadow:none;border-radius:15px}
-body:has(#loginPanel:not(.hidden)) .login-mark img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
 .desktop-elegant-sidebar .desktop-sidebar-logo{display:block;object-fit:cover;padding:0;border:0;border-radius:11px;background:transparent;box-shadow:none}
-
-/* Use the approved original family artwork without redrawing it. */
-body:has(#loginPanel:not(.hidden)) .login-mark{overflow:hidden;padding:0;background:transparent;box-shadow:none;border-radius:15px}
-body:has(#loginPanel:not(.hidden)) .login-mark img{display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit}
 .desktop-elegant-sidebar .desktop-sidebar-logo{display:block;object-fit:contain;padding:0;border:0;border-radius:11px;background:transparent;box-shadow:none}
 
 
@@ -10835,15 +9646,10 @@ body:has(#loginPanel:not(.hidden)) .login-mark img{display:block;width:100%;heig
   #appPanel > .app-view .savings-transaction-calendar .calendar-day-count {
     font-size: 10px !important;
   }
-}
-
-
-/* Modern Finance menu icon system: consistent line icons across desktop and mobile navigation. */
+}/* Modern Finance menu icon system: consistent line icons across desktop and mobile navigation. */
 .sidebar-link-icon .finance-menu-svg,
-.theme-icon .finance-menu-svg,
-.mobile-bottom-nav .finance-menu-svg,
-.mobile-more-menu .finance-menu-svg,
-.mobile-utility-icon .finance-menu-svg {
+.theme-icon .finance-menu-svg
+{
   display: block;
   width: 20px;
   height: 20px;
@@ -10855,21 +9661,6 @@ body:has(#loginPanel:not(.hidden)) .login-mark img{display:block;width:100%;heig
   stroke-linejoin: round;
 }
 .sidebar-link-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-.mobile-more-menu > a > span,
-.mobile-more-menu .mobile-utility-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  min-width: 22px;
-  height: 22px;
-}
-.mobile-bottom-nav a > span:first-child,
-.mobile-bottom-nav button > span:first-child {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -11325,11 +10116,6 @@ body:has(#loginPanel:not(.hidden)) .login-mark img{display:block;width:100%;heig
    Scoped to the brief auth-initializing state; the designed login background remains unchanged. */
 html.auth-initializing {
   background-color: var(--page-bg) !important;
-}
-html.auth-initializing body:has(#loginPanel:not(.hidden)) {
-  background-color: var(--page-bg) !important;
-  background-image: radial-gradient(circle at 90% 0%, var(--page-glow) 0, transparent 30%), var(--page-bg) !important;
-  background-attachment: scroll !important;
 }
 html.auth-initializing body::after {
   background: radial-gradient(circle at 90% 0%, var(--page-glow) 0, transparent 30%), var(--page-bg) !important;
@@ -18432,510 +17218,24 @@ dialog.transaction-modal[data-receipt-image-dialog="true"] .delete-confirm-actio
     overflow-wrap: anywhere;
   }
 }
-
-
-/* Login page polish: keep the login surface continuous with the page canvas
-   in both themes, and hide workspace scroll controls while authentication is shown. */
-body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
-  display: none !important;
-}
-html:has(#loginPanel:not(.hidden)) {
-  background-color: var(--page-bg) !important;
-  background-image: none !important;
-}
-body:has(#loginPanel:not(.hidden)) {
-  background:
-    radial-gradient(circle at 90% 0%, var(--page-glow) 0, transparent 30%),
-    var(--page-bg) !important;
-  background-attachment: scroll !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-  color: var(--text-main) !important;
-  background: transparent !important;
-  border-color: color-mix(in srgb, var(--text-muted) 18%, transparent) !important;
-  box-shadow: none !important;
-  backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
-}
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel h2,
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow,
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel .muted,
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel label,
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginPanel .login-privacy {
-  color: var(--text-main) !important;
-}
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginForm input,
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input {
-  color: var(--text-main) !important;
-  background: var(--input-bg) !important;
-  border-color: var(--border-main) !important;
-}
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder,
-:root[data-theme="dark"] body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input::placeholder {
-  color: var(--text-muted) !important;
+@media (max-width: 760px) {
 }
 @media (max-width: 760px) {
-  html:has(#loginPanel:not(.hidden)),
-  body:has(#loginPanel:not(.hidden)) {
-    background: var(--page-glow) !important;
-  }
-}
-
-
-/* Elegant Dark Finance login — identical palette in Light and Dark app themes. */
-html:has(#loginPanel:not(.hidden)),
-body:has(#loginPanel:not(.hidden)) {
-  min-height: 100%;
-  background: #071426 !important;
-  color: #f7f9fc !important;
-}
-body:has(#loginPanel:not(.hidden)) {
-  min-height: 100vh;
-  min-height: 100svh;
-  background:
-    radial-gradient(ellipse at 50% 8%, rgba(33,73,119,.42), transparent 48%),
-    linear-gradient(145deg,#071426 0%,#0b1c32 55%,#101f35 100%) !important;
-  background-attachment: fixed !important;
-}
-body:has(#loginPanel:not(.hidden)) .shell {
-  width: 100%;
-  max-width: none;
-  min-height: 100vh;
-  min-height: 100svh;
-  margin: 0;
-  padding: 30px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  isolation: isolate;
-}
-body:has(#loginPanel:not(.hidden)) .shell::before,
-body:has(#loginPanel:not(.hidden)) .shell::after {
-  opacity: .42;
-  border-color: rgba(213,174,91,.12);
-  pointer-events: none;
-}
-body:has(#loginPanel:not(.hidden)) .topbar {
-  display: none !important;
-}
-body:has(#loginPanel:not(.hidden)) #setupNotice {
-  width: min(100%, 430px);
-  margin: 0 auto 14px;
-  color: #f7f9fc;
-  background: #142943;
-  border: 1px solid rgba(213,174,91,.35);
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-  width: min(100%, 440px);
-  max-width: 440px;
-  margin: 0 auto;
-  padding: 36px 34px 28px;
-  border: 1px solid rgba(213,174,91,.28) !important;
-  border-radius: 25px;
-  color: #f7f9fc !important;
-  text-align: center;
-  background: linear-gradient(160deg,rgba(23,46,73,.98),rgba(12,29,49,.99)) !important;
-  box-shadow: 0 28px 75px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.045) !important;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-}
-body:has(#loginPanel:not(.hidden)) .login-mark {
-  width: 76px;
-  height: 76px;
-  margin: 0 auto 16px;
-  overflow: hidden;
-  border-radius: 21px;
-  border: 1px solid rgba(220,184,107,.45);
-  box-shadow: 0 8px 26px rgba(0,0,0,.28);
-}
-body:has(#loginPanel:not(.hidden)) .login-mark img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: contain;
-  border-radius: inherit;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow {
-  color: #dfbd78 !important;
-  font-size: 11px;
-  font-weight: 750;
-  letter-spacing: 2.5px;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel h2 {
-  margin: 9px 0 7px;
-  color: #fff !important;
-  font-size: clamp(22px,3vw,26px);
-  font-weight: 750;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel .muted {
-  color: #bdc9d8 !important;
-  line-height: 1.7;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm {
-  display: grid;
-  gap: 15px;
-  margin-top: 24px;
-  text-align: left;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm label,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm label {
-  display: grid;
-  gap: 8px;
-  color: #f0f3f8 !important;
-  font-size: 13px;
-  font-weight: 650;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input {
-  width: 100%;
-  min-height: 48px;
-  padding: 12px 14px;
-  color: #fff !important;
-  background: #0a1b2e !important;
-  border: 1px solid #344a63 !important;
-  border-radius: 11px;
-  box-shadow: inset 0 1px 3px rgba(0,0,0,.18);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input::placeholder {
-  color: #8fa0b5 !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm input:focus,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input:focus {
-  outline: none;
-  border-color: #d9b56c !important;
-  box-shadow: 0 0 0 3px rgba(217,181,108,.16) !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .password-field {
-  position: relative;
-  width: 100%;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .password-field > #password {
-  padding-right: 58px;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .password-field > .password-toggle {
-  color: #d9b56c !important;
-}
-body:has(#loginPanel:not(.hidden)) .login-options {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .remember-option {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: #d7e0eb !important;
-  font-size: 12px;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .remember-option input {
-  width: 16px;
-  min-height: 16px;
-  accent-color: #d9b56c;
-}
-body:has(#loginPanel:not(.hidden)) .login-link {
-  color: #e3c27e !important;
-  font-size: 12px;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .login-submit,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit {
-  width: 100%;
-  min-height: 49px;
-  margin-top: 3px;
-  color: #17243a !important;
-  background: linear-gradient(135deg,#d6ad5d 0%,#b98532 100%) !important;
-  border: 1px solid #e2bd76 !important;
-  border-radius: 12px;
-  box-shadow: 0 9px 24px rgba(201,155,76,.2) !important;
-  font-weight: 800;
-  letter-spacing: .2px;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:hover {
-  filter: brightness(1.06);
-  transform: translateY(-1px);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .message,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .message {
-  color: #dce7f3 !important;
-  overflow-wrap: anywhere;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm .message.error,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .message.error {
-  color: #ffaaa5 !important;
-}
-body:has(#loginPanel:not(.hidden)) .login-privacy {
-  margin: 19px 0 0;
-  color: #aebdd0 !important;
-  font-size: 11px;
-}
-body:has(#loginPanel:not(.hidden)) .login-privacy span {
-  color: #dfbd78 !important;
-}
-body:has(#loginPanel:not(.hidden)) .recovery-cancel {
-  justify-self: center;
-}
-body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
-  display: none !important;
-}
-@media (max-width: 760px) {
-  body:has(#loginPanel:not(.hidden)) .shell {
-    min-height: 100vh;
-    min-height: 100svh;
-    padding: 22px 16px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    width: min(100%, 430px);
-    max-width: 430px;
-    margin: 0 auto;
-    padding: 29px 22px 23px;
-    border-radius: 22px;
-  }
-  body:has(#loginPanel:not(.hidden)) .login-mark {
-    width: 66px;
-    height: 66px;
-    margin-bottom: 13px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm {
-    gap: 13px;
-    margin-top: 20px;
-  }
 }
 @media (max-width: 380px) {
-  body:has(#loginPanel:not(.hidden)) .shell { padding: 16px 12px; }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card { padding: 24px 17px 20px; }
-  body:has(#loginPanel:not(.hidden)) .login-options { flex-wrap: wrap; }
-}
-
-
-/* Final login CTA palette: deep antique gold in every interaction state.
-   Keep this after legacy login rules so old .btn-primary active styles cannot win. */
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:link,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:visited,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:focus,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:focus,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:active {
-  color: #fff8e8 !important;
-  -webkit-text-fill-color: #fff8e8 !important;
-  background: #a96816 !important;
-  background-image: linear-gradient(135deg,#c18427 0%,#a96816 58%,#89500f 100%) !important;
-  border: 1px solid #d6a34e !important;
-  box-shadow: 0 7px 18px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,230,175,.22) !important;
-  filter: none !important;
-  opacity: 1 !important;
-  transform: none;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:hover {
-  background: #b8791c !important;
-  background-image: linear-gradient(135deg,#cc902f 0%,#b8791c 58%,#965a12 100%) !important;
-  transform: translateY(-1px);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:active {
-  background: #965a12 !important;
-  background-image: linear-gradient(135deg,#b8791c 0%,#965a12 100%) !important;
-  transform: translateY(0);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:focus-visible {
-  outline: 2px solid #f0c978 !important;
-  outline-offset: 3px;
-}
-
-
-/* Selected login CTA palette: Bronze (#95602B), consistently applied to every state. */
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:link,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:visited,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:focus,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:focus,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:active {
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff !important;
-  background: #95602b !important;
-  background-image: linear-gradient(135deg,#a97036 0%,#95602b 56%,#805023 100%) !important;
-  border: 1px solid #bd8a50 !important;
-  box-shadow: 0 7px 18px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.14) !important;
-  filter: none !important;
-  opacity: 1 !important;
-  transform: none;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:hover {
-  background: #a97036 !important;
-  background-image: linear-gradient(135deg,#b77c40 0%,#a97036 56%,#8d5928 100%) !important;
-  transform: translateY(-1px);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:active {
-  background: #805023 !important;
-  background-image: linear-gradient(135deg,#95602b 0%,#805023 100%) !important;
-  transform: translateY(0);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.login-submit:focus-visible {
-  outline: 2px solid #d7b17c !important;
-  outline-offset: 3px;
-}
-
-
-/* Definitive Bronze login CTA override: match and supersede legacy .btn.btn-primary selectors. */
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit,
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:link,
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:visited,
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:focus,
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:focus,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:active {
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff !important;
-  text-shadow: none !important;
-  background-color: #95602b !important;
-  background-image: linear-gradient(135deg,#a97036 0%,#95602b 56%,#805023 100%) !important;
-  border: 1px solid #bd8a50 !important;
-  box-shadow: 0 7px 18px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.14) !important;
-  filter: none !important;
-  opacity: 1 !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:hover,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:hover {
-  background-color: #a97036 !important;
-  background-image: linear-gradient(135deg,#b77c40 0%,#a97036 56%,#8d5928 100%) !important;
-  transform: translateY(-1px);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:active,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:active {
-  background-color: #805023 !important;
-  background-image: linear-gradient(135deg,#95602b 0%,#805023 100%) !important;
-  transform: translateY(0);
-}
-body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:focus-visible,
-body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:focus-visible {
-  outline: 2px solid #d7b17c !important;
-  outline-offset: 3px;
-}
-
-
-/* Login refinement: gold outlines on the Email and Password fields, plus a no-scroll desktop canvas. */
-body:has(#loginPanel:not(.hidden)) #loginForm > label > #email,
-body:has(#loginPanel:not(.hidden)) #loginForm .password-field > #password {
-  border: 1px solid #B89552 !important;
-  background: #0a1b2e !important;
-  color: #fff !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginForm > label > #email:focus,
-body:has(#loginPanel:not(.hidden)) #loginForm .password-field > #password:focus {
-  border-color: #D6AD5D !important;
-  box-shadow: 0 0 0 3px rgba(214,173,93,.18) !important;
-  outline: none !important;
 }
 @media (min-width: 761px) {
-  html:has(#loginPanel:not(.hidden)),
-  body:has(#loginPanel:not(.hidden)) {
-    height: 100%;
-    min-height: 100%;
-    overflow: hidden !important;
-  }
-  body:has(#loginPanel:not(.hidden)) .shell {
-    height: 100vh;
-    height: 100svh;
-    min-height: 0;
-    padding: 18px 20px;
-    justify-content: center;
-    overflow: hidden;
-  }
-  body:has(#loginPanel:not(.hidden)) #setupNotice {
-    margin-bottom: 10px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    margin-top: auto;
-    margin-bottom: auto;
-    padding-top: 24px;
-    padding-bottom: 22px;
-  }
-  body:has(#loginPanel:not(.hidden)) .login-mark {
-    width: 64px;
-    height: 64px;
-    margin-bottom: 10px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm {
-    gap: 11px;
-    margin-top: 16px;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm input,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input {
-    min-height: 44px;
-    padding-top: 9px;
-    padding-bottom: 9px;
-  }
-  body:has(#loginPanel:not(.hidden)) .login-privacy {
-    margin-top: 12px;
-  }
-}
-
-
-/* Login card outer frame: match the Email and Password gold border color at 2px. */
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-  border: 2px solid #B89552 !important;
 }
 
 
 /* Mobile Login: align the browser/status-bar top area with the Login page's soft blue-gray canvas. */
 @media (max-width: 760px) {
-  html:has(#loginPanel:not(.hidden)) {
-    background-color: #edf2fb !important;
-  }
-  body:has(#loginPanel:not(.hidden)) {
-    background-color: #edf2fb !important;
-  }
 }
  
 /* Mobile Login color correction:
    keep the browser safe-area/status bar on the same deep-navy canvas as the Login screen,
    while explicitly preserving the original dark Login card surface. */
 @media (max-width: 760px) {
-  html:has(#loginPanel:not(.hidden)) {
-    background: #071426 !important;
-    background-color: #071426 !important;
-  }
-  body:has(#loginPanel:not(.hidden)) {
-    background:
-      radial-gradient(ellipse at 50% 8%, rgba(33,73,119,.42), transparent 48%),
-      linear-gradient(145deg,#071426 0%,#0b1c32 55%,#101f35 100%) !important;
-    background-color: #071426 !important;
-    background-attachment: scroll !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    color: #f7f9fc !important;
-    background: linear-gradient(160deg,rgba(23,46,73,.98),rgba(12,29,49,.99)) !important;
-    border: 2px solid #B89552 !important;
-    box-shadow: 0 28px 75px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.045) !important;
-  }
 }
 
 
@@ -18943,83 +17243,14 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
    the translucent iPhone status bar, while keeping the form below the safe area. */
 @media (max-width: 760px) {
   @supports (padding: env(safe-area-inset-top)) {
-    html:has(#loginPanel:not(.hidden)),
-    body:has(#loginPanel:not(.hidden)) {
-      min-height: 100%;
-      background-color: #071426 !important;
-    }
-    body:has(#loginPanel:not(.hidden)) .shell {
-      padding-top: calc(18px + env(safe-area-inset-top)) !important;
-    }
   }
 }
 
 
 /* iPhone Home Screen Login: keep the safe-area canvas navy and ensure form controls receive taps and text input. */
 @media (max-width: 760px) {
-  html:has(#loginPanel:not(.hidden)) {
-    background: #071426 !important;
-    background-color: #071426 !important;
-  }
-  body:has(#loginPanel:not(.hidden)) {
-    background: #071426 !important;
-    background-color: #071426 !important;
-    background-image: radial-gradient(ellipse at 50% 8%, rgba(33,73,119,.42), transparent 48%), linear-gradient(145deg,#071426 0%,#0b1c32 55%,#101f35 100%) !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    position: relative !important;
-    z-index: 2 !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm,
-  body:has(#loginPanel:not(.hidden)) #loginForm label,
-  body:has(#loginPanel:not(.hidden)) #loginForm .password-field {
-    position: relative !important;
-    z-index: 3 !important;
-    pointer-events: auto !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm input#email,
-  body:has(#loginPanel:not(.hidden)) #loginForm input#password {
-    position: relative !important;
-    z-index: 4 !important;
-    display: block !important;
-    pointer-events: auto !important;
-    -webkit-user-select: text !important;
-    user-select: text !important;
-    -webkit-touch-callout: default;
-    touch-action: manipulation !important;
-  }
-}
-
-
-/* Unified Login palette: use the original deep navy for both page canvas and Login card. */
-html:has(#loginPanel:not(.hidden)),
-body:has(#loginPanel:not(.hidden)) {
-  background: #071426 !important;
-  background-color: #071426 !important;
-}
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-  background: #071426 !important;
-  background-image: none !important;
-  color: #f7f9fc !important;
-  border: 2px solid #B89552 !important;
 }
 @media (max-width: 760px) {
-  html:has(#loginPanel:not(.hidden)),
-  body:has(#loginPanel:not(.hidden)) {
-    background: #071426 !important;
-    background-color: #071426 !important;
-    background-image: none !important;
-  }
-  body:has(#loginPanel:not(.hidden)) .shell {
-    background: transparent !important;
-  }
-}
-
-
-/* Login card interior: brighter blue surface on both desktop and mobile. */
-body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-  background: #10243B !important;
-  background-image: none !important;
 }
 
 
@@ -19032,3 +17263,184 @@ body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
 #savingsGoalsView .savings-goal-form-panel > #savingsGoalForm {
   margin-top: 4px !important;
 }
+
+
+/* Desktop footer utility actions — kept in the global stylesheet, not the mobile navigation file. */
+.footer-utility-actions
+{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  gap:5px;
+  margin-left:auto;
+}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  min-width:0;
+  min-height:34px;
+  margin:0;
+  padding:6px 10px;
+  border:1px solid var(--border-main);
+  border-radius:9px;
+  background:var(--surface-soft);
+  color:var(--text-main);
+  box-shadow:none;
+  font-size:11px;
+  font-weight:700;
+  line-height:1.2;
+  white-space:nowrap;
+  cursor:pointer;
+}.footer-utility-actions .sidebar-action-btn:hover,
+.footer-utility-actions .sidebar-refresh-btn:hover
+{
+  border-color:var(--corp-teal,#258779);
+  background:var(--surface);
+}.footer-utility-actions .sidebar-action-btn:disabled
+{opacity:.65;cursor:wait}
+@media(max-width:600px){.footer-utility-actions
+{justify-content:center;gap:4px;margin:0}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    min-height:33px;
+    padding:6px 8px;
+    font-size:10px;
+  }}
+@media(max-width:360px){.footer-utility-actions
+{gap:3px}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    min-height:31px;
+    padding:5px 7px;
+    font-size:9px;
+  }}.footer-utility-actions
+{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:nowrap;
+  gap:9px;
+  margin-left:auto;
+}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+  flex:0 1 auto;
+  width:auto;
+  white-space:nowrap;
+}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+  display:inline-flex;
+  width:100%;
+  min-width:0;
+  min-height:42px;
+  gap:8px;
+  padding:9px 12px;
+  border:1px solid transparent;
+  border-radius:11px;
+  color:#fff;
+  font-size:12px;
+  font-weight:700;
+  box-shadow:0 4px 12px rgba(20,45,75,.12);
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}.footer-utility-actions #refreshBtn
+{
+  background:linear-gradient(135deg,#2699e8,#1769bd);
+  border-color:#2385d0;
+}.footer-utility-actions #themeToggle
+{
+  background:linear-gradient(135deg,#8b72e8,#6550c5);
+  border-color:#7965d4;
+}.footer-utility-actions #changePasswordBtn
+{
+  color:#eafff8;
+  background:linear-gradient(135deg,#159b83,#08745f);
+  border-color:#20a88e;
+}.footer-utility-actions #changePasswordBtn:hover
+{
+  background:linear-gradient(135deg,#1bb394,#0b896e);
+  border-color:#73e0c7;
+}.footer-utility-actions #logoutBtn
+{
+  background:linear-gradient(135deg,#f07870,#d94c58);
+  border-color:#e36668;
+}.footer-utility-actions .sidebar-action-btn:hover,
+.footer-utility-actions .sidebar-refresh-btn:hover
+{
+  color:#fff;
+  filter:brightness(1.06);
+  transform:translateY(-2px);
+  box-shadow:0 7px 16px rgba(20,45,75,.2);
+}.footer-utility-actions .sidebar-action-btn:active,
+.footer-utility-actions .sidebar-refresh-btn:active
+{transform:translateY(0)}.footer-utility-actions .sidebar-action-btn:focus-visible,
+.footer-utility-actions .sidebar-refresh-btn:focus-visible
+{
+  outline:3px solid #77cdbd;
+  outline-offset:3px;
+}.footer-utility-actions .sidebar-action-btn>span[aria-hidden="true"],
+.footer-utility-actions .sidebar-refresh-btn>span[aria-hidden="true"]
+{
+  display:inline-grid;
+  place-items:center;
+  width:22px;
+  height:22px;
+  flex:0 0 22px;
+  border-radius:7px;
+  background:rgba(255,255,255,.2);
+  font-size:16px;
+  line-height:1;
+}
+@media(max-width:600px){.footer-utility-actions
+{
+    width:100%;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:7px;
+    margin:0;
+  }.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    flex:1 1 auto;
+    width:auto;
+    min-width:max-content;
+  }.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    min-height:42px;
+    gap:5px;
+    padding:7px 5px;
+    font-size:11px;
+  }}
+@media(max-width:360px){.footer-utility-actions
+{gap:5px}.footer-utility-actions .sidebar-action-btn,
+.footer-utility-actions .sidebar-refresh-btn
+{
+    gap:4px;
+    padding:6px 3px;
+    font-size:10px;
+  }.footer-utility-actions .sidebar-action-btn>span[aria-hidden="true"],
+.footer-utility-actions .sidebar-refresh-btn>span[aria-hidden="true"]
+{
+    width:19px;
+    height:19px;
+    flex-basis:19px;
+    font-size:14px;
+  }}
+
+
+/* Utility actions live inside the existing mobile More menu.
+   Keep the desktop footer controls and all existing navigation items unchanged. */
+@media (max-width: 760px) {/* The original utility controls remain available in the desktop footer only. */
+/* The original utility controls remain available in the desktop footer only. */
+  .footer-utility-actions
+{
+    display: none !important;
+  }}
