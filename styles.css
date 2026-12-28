@@ -18838,3 +18838,62 @@ body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.
   outline: 2px solid #d7b17c !important;
   outline-offset: 3px;
 }
+
+
+/* Login refinement: gold outlines on the Email and Password fields, plus a no-scroll desktop canvas. */
+body:has(#loginPanel:not(.hidden)) #loginForm > label > #email,
+body:has(#loginPanel:not(.hidden)) #loginForm .password-field > #password {
+  border: 1px solid #B89552 !important;
+  background: #0a1b2e !important;
+  color: #fff !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm > label > #email:focus,
+body:has(#loginPanel:not(.hidden)) #loginForm .password-field > #password:focus {
+  border-color: #D6AD5D !important;
+  box-shadow: 0 0 0 3px rgba(214,173,93,.18) !important;
+  outline: none !important;
+}
+@media (min-width: 761px) {
+  html:has(#loginPanel:not(.hidden)),
+  body:has(#loginPanel:not(.hidden)) {
+    height: 100%;
+    min-height: 100%;
+    overflow: hidden !important;
+  }
+  body:has(#loginPanel:not(.hidden)) .shell {
+    height: 100vh;
+    height: 100svh;
+    min-height: 0;
+    padding: 18px 20px;
+    justify-content: center;
+    overflow: hidden;
+  }
+  body:has(#loginPanel:not(.hidden)) #setupNotice {
+    margin-bottom: 10px;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+    margin-top: auto;
+    margin-bottom: auto;
+    padding-top: 24px;
+    padding-bottom: 22px;
+  }
+  body:has(#loginPanel:not(.hidden)) .login-mark {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 10px;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginForm,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm {
+    gap: 11px;
+    margin-top: 16px;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginForm input,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input {
+    min-height: 44px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+  body:has(#loginPanel:not(.hidden)) .login-privacy {
+    margin-top: 12px;
+  }
+}
