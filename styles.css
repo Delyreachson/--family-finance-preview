@@ -17392,3 +17392,19 @@ dialog.transaction-modal[data-receipt-image-dialog="true"] .delete-confirm-actio
     display: none !important;
   }}
 
+
+
+/* MOBILE DASHBOARD STABILITY — prevent asynchronous daily data rendering from
+   changing the browser's scroll anchor and visually shifting the fixed menu. */
+@media (max-width: 760px) {
+  #dashboardView,
+  #dashboardView .month-tools-section,
+  #dashboardView #dailyTransactionsPanel,
+  #dashboardView #dailyTransactionsPanel .transaction-calendar,
+  #dashboardView #dailyTransactionsPanel #dailyTransactionCalendarGrid,
+  #dashboardView #dailyTransactionsPanel #dailyTransactionSummary,
+  #dashboardView #dailyTransactionsPanel > .table-wrap,
+  #dashboardView #dailyTransactionsPanel #dailyTransactionPagination {
+    overflow-anchor: none !important;
+  }
+}
