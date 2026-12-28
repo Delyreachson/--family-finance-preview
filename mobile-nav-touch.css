@@ -861,3 +861,30 @@
     pointer-events:none !important;
   }
 }
+
+
+/* Stabilize the mobile navigation layer: no entrance, press, or compositing motion. */
+@media (max-width: 760px) {
+  .mobile-bottom-nav,
+  .mobile-more-menu {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    will-change: auto !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+
+  .mobile-bottom-nav a,
+  .mobile-bottom-nav button,
+  .mobile-more-menu a,
+  .mobile-more-menu button,
+  .mobile-bottom-nav a:active,
+  .mobile-bottom-nav button:active,
+  .mobile-more-menu a:active,
+  .mobile-more-menu button:active {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
