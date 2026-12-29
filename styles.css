@@ -18432,3 +18432,158 @@ dialog.transaction-modal[data-receipt-image-dialog="true"] .delete-confirm-actio
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Isolated Mobile Login refresh (Dec 28 design).
+   Presentation-only: keep authentication markup, app.js, desktop, navigation,
+   and all finance views unchanged. */
+@media (max-width: 760px) {
+  html:has(#loginPanel:not(.hidden)),
+  body:has(#loginPanel:not(.hidden)) {
+    min-height: 100%;
+    background: #071426 !important;
+    background-color: #071426 !important;
+    background-image: none !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) {
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 100dvh;
+    color: #f7f9fc;
+    overscroll-behavior-y: contain;
+  }
+
+  body:has(#loginPanel:not(.hidden)) .shell {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 100dvh;
+    margin: 0;
+    padding: max(18px, env(safe-area-inset-top)) 16px max(18px, env(safe-area-inset-bottom));
+    background: transparent !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+    box-sizing: border-box;
+    width: min(100%, 460px);
+    max-width: 460px;
+    flex: 0 0 auto;
+    margin: auto !important;
+    padding: 27px 22px 24px;
+    color: #f7f9fc !important;
+    background: #10243B !important;
+    background-image: none !important;
+    border: 2px solid #B89552 !important;
+    border-radius: 20px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, .34), inset 0 1px 0 rgba(255, 255, 255, .06);
+    animation: none !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginPanel .login-mark {
+    border: 1px solid rgba(184, 149, 82, .65);
+    box-shadow: 0 0 0 4px rgba(184, 149, 82, .10);
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginPanel .eyebrow {
+    color: #D9B56C !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginPanel h2 {
+    color: #F7F9FC !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginPanel .muted,
+  body:has(#loginPanel:not(.hidden)) #loginPanel .login-privacy {
+    color: #B8C5D5 !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm label,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm label {
+    color: #E8EDF5 !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm input:not([type="checkbox"]),
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input {
+    box-sizing: border-box;
+    min-height: 48px;
+    padding: 12px 14px;
+    color: #F7F9FC !important;
+    background: #0B1B2D !important;
+    border: 1px solid #40516A !important;
+    border-radius: 11px;
+    font-size: 16px !important;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, .22);
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm input::placeholder,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input::placeholder {
+    color: #8999AD !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm input:focus,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm input:focus {
+    border-color: #B89552 !important;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(184, 149, 82, .18);
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm .password-field > .password-toggle {
+    width: 44px !important;
+    min-width: 44px !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    color: #D9B56C !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm .login-options {
+    color: #DCE5F0;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm .login-link,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-link {
+    color: #D9B56C !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .btn-primary {
+    min-height: 48px;
+    color: #17130B !important;
+    -webkit-text-fill-color: #17130B;
+    background: #B89552 !important;
+    background-image: none !important;
+    border: 1px solid #D7B978 !important;
+    border-radius: 11px;
+    box-shadow: 0 7px 18px rgba(0, 0, 0, .24), inset 0 1px 0 rgba(255, 255, 255, .24);
+    font-weight: 800;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm .btn-primary:active,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .btn-primary:active {
+    background: #A9823E !important;
+    transform: translateY(1px);
+  }
+
+  body:has(#loginPanel:not(.hidden)) #loginForm .message,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .message {
+    color: #F0D9A8 !important;
+  }
+
+  body:has(#loginPanel:not(.hidden)) #setupNotice {
+    color: #F7F9FC;
+    background: #10243B;
+    border-color: #B89552;
+  }
+}
+
+@media (max-width: 380px) {
+  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+    padding: 23px 17px 21px;
+  }
+}
