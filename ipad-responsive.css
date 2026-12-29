@@ -1,6 +1,6 @@
 /* iPad-only desktop layout.
    Scope: touch-first tablet viewports only. Desktop and phone breakpoints are untouched. */
-@media (min-width: 761px) and (max-width: 1440px) and (hover: none) and (pointer: coarse) {
+@media (min-width: 761px) and (max-width: 1440px) and (any-pointer: coarse) {
   /* Keep the full desktop navigation and desktop content canvas on iPad. */
   body:has(#appPanel:not(.hidden)) .shell {
     width: 100%;
@@ -97,7 +97,7 @@
 }
 
 /* In iPad portrait, preserve desktop navigation but let dense panels breathe. */
-@media (min-width: 761px) and (max-width: 900px) and (hover: none) and (pointer: coarse) {
+@media (min-width: 761px) and (max-width: 900px) and (any-pointer: coarse) {
   #appPanel > .desktop-elegant-sidebar {
     width: 218px !important;
     padding-right: 12px !important;
