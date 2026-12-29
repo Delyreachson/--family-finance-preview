@@ -18783,3 +18783,28 @@ html.auth-initializing body::after {
   background-color: #071426 !important;
   background-image: none !important;
 }
+
+
+/* Mobile Login cleanup: remove decorative glow and hide page-scroll controls
+   only while the Login panel is visible. Other app views remain unchanged. */
+@media (max-width: 760px) {
+  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+    box-shadow: none !important;
+    filter: none !important;
+  }
+  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit,
+  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:hover,
+  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:focus,
+  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:active,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:hover,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:focus,
+  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:active {
+    box-shadow: none !important;
+    filter: none !important;
+    text-shadow: none !important;
+  }
+  body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
+    display: none !important;
+  }
+}
