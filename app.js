@@ -36,16 +36,11 @@ let selectedActivityDate = localDate(new Date());
 const THEME_STORAGE_KEY = 'family-finance-theme';
 function syncBrowserChromeTheme(theme){
  const dark = theme === 'dark';
- const loginPanel = document.getElementById('loginPanel');
- const loginVisible = Boolean(loginPanel && !loginPanel.classList.contains('hidden'));
- // Keep the installed iPhone Home Screen Login safe area on the same navy
- // canvas as the Login screen, independent of the saved app theme.
- // Match the iPhone Home Screen safe area to the Login card's deep-navy surface.
- const color = loginVisible ? '#071426' : (dark ? '#142b43' : '#d9edff');
+ const color = dark ? '#142b43' : '#d9edff';
  const themeMeta = document.querySelector('meta[name="theme-color"]');
  const statusBarMeta = document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]');
  if(themeMeta)themeMeta.setAttribute('content',color);
- if(statusBarMeta)statusBarMeta.setAttribute('content',loginVisible ? 'black-translucent' : (dark?'black':'default'));
+ if(statusBarMeta)statusBarMeta.setAttribute('content',dark?'black':'default');
  document.documentElement.style.backgroundColor = color;
 }
 function applyTheme(theme){
@@ -221,7 +216,7 @@ $('changePasswordBtn').addEventListener('click',()=>{
  if(!isMobilePasswordDialog)$('currentPasswordInput').focus({preventScroll:true});
 });
 
-$('logoutBtn').addEventListener('click',async()=>{if(!db)return;const {error}=await db.auth.signOut();if(error)showToast('មិនអាចចាកចេញបានទេ៖ '+error.message,true)});
+$('logoutBtn').addEventListener('click',async()=>{if(db)await db.auth.signOut();showLogin()});
 $('repairCurrentDevicePushBtn').addEventListener('click',async()=>{
  const button=$('repairCurrentDevicePushBtn');
  button.disabled=true;
@@ -712,41 +707,27 @@ async function repairCurrentDevicePushSubscription(){
  showToast('បានជួសជុល Push Subscription លើឧបករណ៍នេះរួចរាល់។');
 }
 
-let appLoadingPromise=null,appLoadingRevision=-1,appVisible=false,authStateRevision=0;
-async function showApp(revision=authStateRevision){
- if(revision!==authStateRevision)return;
+let appLoadingPromise=null,appVisible=false;
+async function showApp(){
  if(appVisible)return;
- if(appLoadingPromise&&appLoadingRevision===revision)return appLoadingPromise;
+ if(appLoadingPromise)return appLoadingPromise;
  document.documentElement.classList.add('data-loading');
- const startup=(async()=>{
-  $('loginPanel').classList.add('hidden');syncBrowserChromeTheme(document.documentElement.dataset.theme||'light');document.body.classList.add('app-authenticated');$('appPanel').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');$('themeToggle').classList.remove('hidden');$('changePasswordBtn').classList.remove('hidden');
+ appLoadingPromise=(async()=>{
+  $('loginPanel').classList.add('hidden');document.body.classList.add('app-authenticated');$('appPanel').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');$('themeToggle').classList.remove('hidden');$('changePasswordBtn').classList.remove('hidden');
   await Promise.all([loadCategories(),loadTransactions(),loadSavingsGoals()]);
-  // A sign-out or newer auth event may arrive while startup data is loading.
-  // Never let an older startup reveal the authenticated UI after that transition.
-  if(revision!==authStateRevision)return;
-  void loadDailyExpenseNotificationSettings();
+   void loadDailyExpenseNotificationSettings();
   void loadNotificationDashboard();
   void loadBackupReminderStatus();
   void loadAdvancedSecurityMonitor(true);
   subscribeCategories();appVisible=true;
  })();
- appLoadingPromise=startup;appLoadingRevision=revision;
- try{return await startup}
+ try{return await appLoadingPromise}
  finally{
-  if(appLoadingPromise===startup){appLoadingPromise=null;appLoadingRevision=-1}
-  if(revision===authStateRevision)document.documentElement.classList.remove('data-loading');
+  appLoadingPromise=null;
+  document.documentElement.classList.remove('data-loading');
  }
 }
-function showLogin(revision=authStateRevision){
- if(revision!==authStateRevision)return;
- appVisible=false;
- if(categoryChannel&&db){db.removeChannel(categoryChannel);categoryChannel=null}
- document.documentElement.classList.remove('data-loading');
- document.body.classList.remove('app-authenticated');
- $('appPanel').classList.add('hidden');$('loginPanel').classList.remove('hidden');
- syncBrowserChromeTheme(document.documentElement.dataset.theme||'light');
- $('logoutBtn').classList.add('hidden');$('themeToggle').classList.add('hidden');$('changePasswordBtn').classList.add('hidden');
-}
+function showLogin(){appVisible=false;if(categoryChannel&&db){db.removeChannel(categoryChannel);categoryChannel=null}document.body.classList.remove('app-authenticated');$('appPanel').classList.add('hidden');$('loginPanel').classList.remove('hidden');$('logoutBtn').classList.add('hidden');$('themeToggle').classList.add('hidden');$('changePasswordBtn').classList.add('hidden')}
 
 function formatSecurityMonitorDate(value){
  if(!value)return 'មិនមានទិន្នន័យ';
@@ -1904,9 +1885,7 @@ if(db){
  // Defer UI/data work out of the auth callback to avoid holding the auth lock.
  db.auth.onAuthStateChange((event,session)=>{
   if(event==='PASSWORD_RECOVERY'){
-   const revision=++authStateRevision;
    setTimeout(()=>{
-    if(revision!==authStateRevision)return;
     document.documentElement.classList.remove('auth-initializing');
     $('appPanel').classList.add('hidden');
     $('loginPanel').classList.remove('hidden');
@@ -1916,16 +1895,14 @@ if(db){
    return;
   }
   if(event==='INITIAL_SESSION'||event==='SIGNED_IN'||event==='SIGNED_OUT'){
-   const revision=++authStateRevision;
    setTimeout(()=>{
-    if(revision!==authStateRevision)return;
     if(session){
-     const startup=showApp(revision);
+     const startup=showApp();
      document.documentElement.classList.remove('auth-initializing');
      void startup.catch(error=>{console.error('Family Finance startup failed:',error);showToast('មិនអាចផ្ទុកទិន្នន័យបានទេ។ សូមពិនិត្យការតភ្ជាប់។',true)});
     }else{
      document.documentElement.classList.remove('auth-initializing');
-     if(event==='INITIAL_SESSION'||event==='SIGNED_OUT'){showLogin(revision);restoreLoginForm()}
+     if(event==='INITIAL_SESSION'||event==='SIGNED_OUT'){showLogin();restoreLoginForm()}
     }
    },0);
   }

@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="km">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#071426">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f3f6fb">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Family Finance">
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="manifest" href="manifest.webmanifest">
@@ -17,10 +17,9 @@
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   if (location.hash) history.replaceState(history.state, document.title, location.pathname + location.search);
 </script>
-  <link rel="stylesheet" href="styles.css?v=styles-ui-split-20261228-v4">
-  <link rel="stylesheet" href="login.css?v=login-isolated-20261228-v2">
+  <link rel="stylesheet" href="styles.css?v=mobile-page-background-unified-20261224">
   <link rel="stylesheet" href="house-construction.css?v=house-transaction-history-amount-colors-20261224">
-  <link rel="stylesheet" href="mobile-nav-touch.css?v=mobile-menu-isolated-20261228-v32">
+  <link rel="stylesheet" href="mobile-nav-touch.css?v=mobile-menu-tap-20261130-v8">
   <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
 </head>
@@ -578,6 +577,10 @@
         </section>
       </section>
     </section>
+      <div class="page-scroll-controls" aria-label="ការរំកិលទំព័រ">
+        <button id="scrollToTop" class="scroll-control" type="button" aria-label="រំកិលទៅខាងលើ" title="ទៅខាងលើ">↑</button>
+        <button id="scrollToBottom" class="scroll-control" type="button" aria-label="រំកិលទៅខាងក្រោម" title="ទៅខាងក្រោម">↓</button>
+      </div>
     <section id="pdfReport" class="pdf-report hidden" aria-hidden="true"></section>
   </main><script defer src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 <script defer src="app.js?v=house-report-period-dashboard-template-20261224"></script>
@@ -639,6 +642,8 @@
     setMoreMenuState(moreMenu,moreToggle,false);
     setMoreMenuState(desktopMoreMenu,desktopMoreToggle,false);
   };
+  const scrollTop=document.getElementById('scrollToTop');
+  const scrollBottom=document.getElementById('scrollToBottom');
   let viewNavigationSequence=0;
   const showView=(viewId)=>{
     const selected=document.getElementById(viewId);
@@ -915,8 +920,81 @@
     }
   });
 
+  let scrollAnimationFrame=0;
+  let scrollAnimationToken=0;
+  const getDocumentScrollLimit=()=>{
+    const root=document.documentElement;
+    const body=document.body;
+    const pageHeight=Math.max(root?root.scrollHeight:0,body?body.scrollHeight:0);
+    return Math.max(0,pageHeight-window.innerHeight);
+  };
+  const updateScrollControls=()=>{
+    const y=window.scrollY||document.documentElement.scrollTop||0;
+    const max=getDocumentScrollLimit();
+    if(scrollTop)scrollTop.hidden=y<120;
+    if(scrollBottom)scrollBottom.hidden=max<120||y>=max-80;
+  };
+  const cancelScrollAnimation=()=>{
+    scrollAnimationToken+=1;
+    if(scrollAnimationFrame){
+      window.cancelAnimationFrame(scrollAnimationFrame);
+      scrollAnimationFrame=0;
+    }
+  };
+  const scrollPage=(event,direction)=>{
+    if(event){
+      event.preventDefault();
+      event.stopPropagation();
+    }
+    // A new tap always replaces the previous animation instead of leaving
+    // multiple native smooth-scroll requests competing on mobile Safari.
+    cancelScrollAnimation();
+    const start=window.scrollY||document.documentElement.scrollTop||0;
+    const limit=getDocumentScrollLimit();
+    const target=direction==='top'?0:limit;
+    const distance=target-start;
+    if(Math.abs(distance)<2){
+      window.scrollTo(0,target);
+      updateScrollControls();
+      return;
+    }
+    const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduceMotion){
+      window.scrollTo(0,target);
+      updateScrollControls();
+      return;
+    }
+    const token=scrollAnimationToken;
+    const duration=Math.min(850,Math.max(420,Math.abs(distance)*0.32));
+    let startedAt=0;
+    const animateScroll=timestamp=>{
+      if(token!==scrollAnimationToken)return;
+      if(!startedAt)startedAt=timestamp;
+      const progress=Math.min(1,(timestamp-startedAt)/duration);
+      const eased=progress<0.5
+        ?4*progress*progress*progress
+        :1-Math.pow(-2*progress+2,3)/2;
+      window.scrollTo(0,Math.round(start+distance*eased));
+      if(progress<1){
+        scrollAnimationFrame=window.requestAnimationFrame(animateScroll);
+      }else{
+        scrollAnimationFrame=0;
+        window.scrollTo(0,target);
+        updateScrollControls();
+      }
+    };
+    scrollAnimationFrame=window.requestAnimationFrame(animateScroll);
+  };
+  if(scrollTop)scrollTop.addEventListener('click',event=>scrollPage(event,'top'));
+  if(scrollBottom)scrollBottom.addEventListener('click',event=>scrollPage(event,'bottom'));
+  // Let manual touch/trackpad scrolling take over immediately.
+  window.addEventListener('touchstart',cancelScrollAnimation,{passive:true});
+  window.addEventListener('wheel',cancelScrollAnimation,{passive:true});
+  window.addEventListener('scroll',updateScrollControls,{passive:true});
+  window.addEventListener('resize',updateScrollControls);
   // Every fresh page load starts at Dashboard; menu navigation after load remains unchanged.
   showView('dashboardView');
+  updateScrollControls();
 })();
 </script>
 <script>
