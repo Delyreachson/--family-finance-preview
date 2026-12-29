@@ -18785,26 +18785,25 @@ html.auth-initializing body::after {
 }
 
 
-/* Mobile Login cleanup: remove decorative glow and hide page-scroll controls
-   only while the Login panel is visible. Other app views remain unchanged. */
-@media (max-width: 760px) {
-  body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
-    box-shadow: none !important;
-    filter: none !important;
-  }
-  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit,
-  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:hover,
-  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:focus,
-  body:has(#loginPanel:not(.hidden)) #loginForm .login-submit:active,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:hover,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:focus,
-  body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm .login-submit:active {
-    box-shadow: none !important;
-    filter: none !important;
-    text-shadow: none !important;
-  }
-  body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
-    display: none !important;
-  }
+/* Login cleanup for Mobile and Desktop.
+   Remove card/button glow and hide floating scroll controls only on Login.
+   Logged-in views and their scroll controls remain unchanged. */
+body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+  box-shadow: none !important;
+  filter: none !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:hover,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:focus,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:active,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:hover,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:focus,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:active {
+  box-shadow: none !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
+  display: none !important;
 }
