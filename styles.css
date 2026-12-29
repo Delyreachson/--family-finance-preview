@@ -18735,3 +18735,51 @@ dialog.transaction-modal[data-receipt-image-dialog="true"] .delete-confirm-actio
     border-color: #B89552;
   }
 }
+
+
+/* Final Login palette enforcement for both Mobile and Desktop.
+   Keep this block last so older high-specificity login rules cannot override
+   the approved navy-and-gold colors. Scoped strictly to the visible Login UI. */
+html:has(#loginPanel:not(.hidden)),
+body:has(#loginPanel:not(.hidden)) {
+  background: #071426 !important;
+  background-color: #071426 !important;
+  background-image: none !important;
+}
+body:has(#loginPanel:not(.hidden)) {
+  color: #F7F9FC !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginPanel.login-card {
+  background: #10243B !important;
+  background-color: #10243B !important;
+  background-image: none !important;
+  border: 2px solid #B89552 !important;
+  color: #F7F9FC !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:hover,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:hover,
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:focus,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:focus {
+  color: #17130B !important;
+  -webkit-text-fill-color: #17130B !important;
+  background: #B89552 !important;
+  background-color: #B89552 !important;
+  background-image: none !important;
+  border: 1px solid #D7B978 !important;
+  text-shadow: none !important;
+}
+body:has(#loginPanel:not(.hidden)) #loginForm button.btn.btn-primary.login-submit:active,
+body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.login-submit:active {
+  color: #17130B !important;
+  -webkit-text-fill-color: #17130B !important;
+  background: #A9823E !important;
+  background-color: #A9823E !important;
+}
+html.auth-initializing body:has(#loginPanel:not(.hidden)),
+html.auth-initializing body::after {
+  background: #071426 !important;
+  background-color: #071426 !important;
+  background-image: none !important;
+}
