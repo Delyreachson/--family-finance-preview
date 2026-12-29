@@ -1,4 +1,4 @@
-const CACHE_NAME = "family-finance-pwa-v154";
+const CACHE_NAME = "family-finance-pwa-v155";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -72,22 +72,47 @@ self.addEventListener("fetch", event => {
 
 
 self.addEventListener("push", event => {
-  let payload = {};
-  try {
-    payload = event.data ? event.data.json() : {};
-  } catch (error) {
-    payload = { body: event.data ? event.data.text() : "" };
-  }
-  const title = payload.title || "សង្ខេបចំណាយប្រចាំថ្ងៃ";
-  const options = {
-    body: payload.body || "សូមបើក Family Finance ដើម្បីមើលចំណាយប្រចាំថ្ងៃ។",
-    icon: "./icons/family-finance-original.jpg",
-    badge: "./icons/family-finance-original.jpg",
-    tag: payload.tag || "family-finance-daily-expense",
-    renotify: false,
-    data: { url: payload.url || "./#dashboardView" }
-  };
-  event.waitUntil(self.registration.showNotification(title, options));
+  event.waitUntil((async () => {
+    let payload = {};
+    try {
+      payload = event.data ? event.data.json() : {};
+    } catch (error) {
+      payload = { body: event.data ? event.data.text() : "" };
+    }
+
+    const title = typeof payload.title === "string" && payload.title.trim()
+      ? payload.title
+      : "Family Finance";
+    const options = {
+      body: typeof payload.body === "string" && payload.body.trim()
+        ? payload.body
+        : "មានការជូនដំណឹងថ្មីពី Family Finance។",
+      icon: "./icons/family-finance-original.jpg",
+      badge: "./icons/family-finance-original.jpg",
+      tag: typeof payload.tag === "string" && payload.tag
+        ? payload.tag
+        : "family-finance-" + Date.now(),
+      renotify: true,
+      requireInteraction: true,
+      silent: false,
+      timestamp: Date.now(),
+      data: { url: payload.url || "./#dashboardView" }
+    };
+
+    try {
+      // Safari requires every received push to be presented immediately.
+      await self.registration.showNotification(title, options);
+    } catch (error) {
+      console.error("Family Finance notification display failed:", error);
+      // Retry with the smallest broadly-supported option set.
+      await self.registration.showNotification("Family Finance", {
+        body: options.body,
+        tag: options.tag,
+        data: options.data,
+        silent: false
+      });
+    }
+  })());
 });
 
 self.addEventListener("notificationclick", event => {

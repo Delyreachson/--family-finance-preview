@@ -319,6 +319,16 @@ function urlBase64ToUint8Array(value){
  const raw=atob(base64);
  return Uint8Array.from([...raw].map(char=>char.charCodeAt(0)));
 }
+function isIOSNotificationDevice(){
+ return /iPhone|iPad|iPod/i.test(navigator.userAgent)||
+  (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+}
+function isStandaloneNotificationApp(){
+ return navigator.standalone===true||window.matchMedia('(display-mode: standalone)').matches;
+}
+function requiresIOSHomeScreenNotificationApp(){
+ return isIOSNotificationDevice()&&!isStandaloneNotificationApp();
+}
 async function loadDailyExpenseNotificationSettings(){
  if(!db)return;
  try{
@@ -335,12 +345,18 @@ async function loadDailyExpenseNotificationSettings(){
   const registration=await navigator.serviceWorker.ready;
   const subscription=await registration.pushManager.getSubscription();
   const deviceReady=permission==='granted'&&Boolean(subscription);
+  if(requiresIOSHomeScreenNotificationApp()){
+   $('dailyExpenseNotificationEnabled').checked=false;
+   setDailyExpenseNotificationStatus('លើ iPhone/iPad ត្រូវបើក Family Finance ពីរូបតំណាងដែលបាន Add to Home Screen ទើបអាចទទួល Push Notification បាន។',true);
+   return;
+  }
   $('dailyExpenseNotificationEnabled').checked=Boolean(dailyExpenseNotificationSettings.enabled&&deviceReady);
-  // Re-sync an existing browser subscription so devices recover after a transient DB issue.
+  // Keep the push endpoint linked to the stable device identity used by the device monitor.
   if(deviceReady){
    const {data:userResult,error:userError}=await db.auth.getUser();
    if(userError||!userResult?.user)throw new Error('សូមចូលគណនីម្តងទៀត មុនពេលធ្វើបច្ចុប្បន្នភាព Push Subscription។');
-   const payload={user_id:userResult.user.id,endpoint:subscription.endpoint,subscription:subscription.toJSON(),updated_at:new Date().toISOString()};
+   await registerCurrentSecurityDevice();
+   const payload={user_id:userResult.user.id,device_id:getSecurityDeviceId(),endpoint:subscription.endpoint,subscription:subscription.toJSON(),updated_at:new Date().toISOString()};
    const {error:subscriptionError}=await db.from('push_subscriptions').upsert(payload,{onConflict:'endpoint'});
    if(subscriptionError)throw subscriptionError;
   }
@@ -572,9 +588,10 @@ async function loadNotificationDashboard(){
  const permissionLabels={granted:'បានអនុញ្ញាត',denied:'បានបិទក្នុង Browser',default:'មិនទាន់ស្នើសុំ',unsupported:'មិនគាំទ្រ'};
  $('notificationPermissionValue').textContent=permissionLabels[permission]||permission;
  try{
-  const {count,error}=await db.from('push_subscriptions').select('id',{count:'exact',head:true});
+  const {data:deviceRows,error}=await db.from('push_subscriptions').select('device_id').not('device_id','is',null);
   if(error)throw error;
-  $('notificationDeviceCount').textContent=String(count??0)+' ឧបករណ៍';
+  const deviceCount=new Set((deviceRows||[]).map(row=>row.device_id).filter(Boolean)).size;
+  $('notificationDeviceCount').textContent=String(deviceCount)+' ឧបករណ៍';
   const {data:latestRows,error:latestError}=await db.from('notification_delivery_history')
    .select('created_at').order('created_at',{ascending:false}).limit(1);
   if(latestError)throw latestError;
@@ -655,6 +672,7 @@ async function disableCurrentDevicePushNotifications(){
 }
 async function enableDailyExpensePushNotifications(){
  if(!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window))throw new Error('Browser នេះមិនគាំទ្រ Push Notification ទេ។');
+ if(requiresIOSHomeScreenNotificationApp())throw new Error('លើ iPhone/iPad សូមចុច Share → Add to Home Screen ហើយបើក Family Finance ពីរូបតំណាងថ្មី ដើម្បីបើក Notification។');
  if(DAILY_EXPENSE_VAPID_PUBLIC_KEY==='ADD_VAPID_PUBLIC_KEY_HERE')throw new Error('មិនទាន់បានកំណត់ VAPID Public Key សម្រាប់ Push Notification ទេ។');
  let permission=Notification.permission;
  if(permission!=='granted')permission=await Notification.requestPermission();
@@ -664,7 +682,8 @@ async function enableDailyExpensePushNotifications(){
  if(!subscription)subscription=await registration.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:urlBase64ToUint8Array(DAILY_EXPENSE_VAPID_PUBLIC_KEY)});
  const {data:userResult,error:userError}=await db.auth.getUser();
  if(userError||!userResult?.user)throw new Error('សូមចូលគណនីម្តងទៀត មុនពេលបើក Notification។');
- const payload={user_id:userResult.user.id,endpoint:subscription.endpoint,subscription:subscription.toJSON(),updated_at:new Date().toISOString()};
+ await registerCurrentSecurityDevice();
+ const payload={user_id:userResult.user.id,device_id:getSecurityDeviceId(),endpoint:subscription.endpoint,subscription:subscription.toJSON(),updated_at:new Date().toISOString()};
  const {error:subscriptionError}=await db.from('push_subscriptions').upsert(payload,{onConflict:'endpoint'});
  if(subscriptionError)throw new Error('មិនអាចរក្សាទុក Push Subscription បានទេ៖ '+subscriptionError.message);
  await persistDailyExpenseNotificationSettings(true);
@@ -674,6 +693,7 @@ async function enableDailyExpensePushNotifications(){
 
 async function repairCurrentDevicePushSubscription(){
  if(!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window))throw new Error('Browser នេះមិនគាំទ្រ Push Notification ទេ។');
+ if(requiresIOSHomeScreenNotificationApp())throw new Error('លើ iPhone/iPad សូមចុច Share → Add to Home Screen ហើយបើក Family Finance ពីរូបតំណាងថ្មី មុនពេលជួសជុល Notification។');
  if(DAILY_EXPENSE_VAPID_PUBLIC_KEY==='ADD_VAPID_PUBLIC_KEY_HERE')throw new Error('មិនទាន់បានកំណត់ VAPID Public Key សម្រាប់ Push Notification ទេ។');
  if(Notification.permission!=='granted')throw new Error('សូមអនុញ្ញាត Notification ក្នុង Browser Settings ជាមុនសិន។');
  const {data:userResult,error:userError}=await db.auth.getUser();
@@ -691,7 +711,8 @@ async function repairCurrentDevicePushSubscription(){
  }catch(error){
   throw new Error('មិនអាចបង្កើត Push Subscription ថ្មីបានទេ៖ '+(error?.message||String(error)));
  }
- const payload={user_id:userResult.user.id,endpoint:newSubscription.endpoint,subscription:newSubscription.toJSON(),updated_at:new Date().toISOString()};
+ await registerCurrentSecurityDevice();
+ const payload={user_id:userResult.user.id,device_id:getSecurityDeviceId(),endpoint:newSubscription.endpoint,subscription:newSubscription.toJSON(),updated_at:new Date().toISOString()};
  const {error:saveError}=await db.from('push_subscriptions').upsert(payload,{onConflict:'endpoint'});
  if(saveError){
   await newSubscription.unsubscribe();
