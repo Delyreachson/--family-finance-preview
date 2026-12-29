@@ -2,9 +2,9 @@
 <html lang="km">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f3f6fb">
+  <meta name="theme-color" content="#071426">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Family Finance">
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="manifest" href="manifest.webmanifest">
@@ -17,8 +17,31 @@
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   if (location.hash) history.replaceState(history.state, document.title, location.pathname + location.search);
 </script>
-  <link rel="stylesheet" href="styles.css?v=login-navy-gold-unified-20261229">
+  <link rel="stylesheet" href="styles.css?v=mobile-login-no-glow-statusbar-scroll-20261229">
   <link rel="stylesheet" href="house-construction.css?v=house-transaction-history-amount-colors-20261224">
+  <script>
+  // Match the browser/status-bar chrome to the visible app surface without
+  // changing the logged-in light/dark theme.
+  (() => {
+    const syncThemeColor = () => {
+      const meta = document.querySelector('meta[name="theme-color"]');
+      const login = document.getElementById("loginPanel");
+      if (!meta || !login) return;
+      const isLoginVisible = !login.classList.contains("hidden");
+      const appSurface = getComputedStyle(document.documentElement).getPropertyValue("--page-bg").trim() || "#f3f6fb";
+      meta.setAttribute("content", isLoginVisible ? "#071426" : appSurface);
+    };
+    const start = () => {
+      const login = document.getElementById("loginPanel");
+      if (!login) return;
+      syncThemeColor();
+      new MutationObserver(syncThemeColor).observe(login, { attributes: true, attributeFilter: ["class"] });
+      new MutationObserver(syncThemeColor).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true });
+    else start();
+  })();
+  </script>
   <link rel="stylesheet" href="mobile-nav-touch.css?v=mobile-menu-tap-20261130-v8">
   <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
