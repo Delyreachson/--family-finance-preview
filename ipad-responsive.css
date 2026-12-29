@@ -1,3 +1,5 @@
+/* Limit these touch-screen overrides to WebKit-based iPad browsers. */
+@supports (-webkit-touch-callout: none) {
 /* iPad-only desktop layout.
    Scope: touch-first tablet viewports only. Desktop and phone breakpoints are untouched. */
 @media (min-width: 761px) and (max-width: 1440px) and (any-pointer: coarse) {
@@ -151,4 +153,6 @@
     width: 100%;
     justify-content: stretch;
   }
+}
+
 }
