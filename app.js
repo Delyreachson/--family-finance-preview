@@ -1534,6 +1534,12 @@ function renderDashboard(){
   renderDailyActivity();
   $('monthIncome').textContent=money(income);$('monthExpense').textContent=money(expense);$('monthBalance').textContent=money(income-expense);
   $('monthRecordCount').textContent=rows.length+' ប្រតិបត្តិការ';
+  const periodSavings=savingsGoalContributionsData.filter(item=>(item.currency||'KHR').toUpperCase()==='KHR'&&(!month||(item.contribution_date||'').startsWith(month))).reduce((sum,item)=>sum+(Number(item.amount)||0),0);
+  $('dashboardOverviewIncome').textContent=money(income);
+  $('dashboardOverviewExpense').textContent=money(expense);
+  $('dashboardOverviewBalance').textContent=money(income-expense);
+  $('dashboardOverviewCount').textContent=rows.length+' ប្រតិបត្តិការ';
+  $('dashboardOverviewSavings').textContent=money(periodSavings);
   renderChart('dashboardFinanceChart');
  }else if(activeView==='summaryView'){
   $('yearIncome').textContent=money(yearIncome);$('yearExpense').textContent=money(yearExpense);$('yearBalance').textContent=money(yearIncome-yearExpense);
