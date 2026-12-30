@@ -18932,3 +18932,19 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
 .page-scroll-controls .scroll-control:active{
   transform:scale(.94);
 }
+
+
+/* Render consistent crisp arrow symbols in the floating scroll controls. */
+.page-scroll-controls .scroll-control-icon{
+  display:block!important;
+  width:21px!important;
+  height:21px!important;
+  overflow:visible;
+  fill:none!important;
+  stroke:currentColor!important;
+  stroke-width:2.4!important;
+  stroke-linecap:round!important;
+  stroke-linejoin:round!important;
+  pointer-events:none;
+  flex:none;
+}
