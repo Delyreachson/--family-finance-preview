@@ -18829,3 +18829,13 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
 #dashboardView #dailyTransactionsPanel #dailyTransactionPagination {
   margin-top: 8px;
 }
+
+
+/* Desktop-only follow-up: lift the Family Finance workspace divider farther
+   from the Home item. Keep the mobile sidebar and all navigation behavior intact. */
+@media (min-width: 761px) {
+  #appPanel > .desktop-elegant-sidebar .desktop-sidebar-brand {
+    padding-bottom: 8px !important;
+    margin-bottom: 5px !important;
+  }
+}
