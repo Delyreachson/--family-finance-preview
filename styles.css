@@ -9009,8 +9009,8 @@ dialog.savings-contribution-modal textarea:focus{
     box-shadow: 8px 0 26px rgba(28,49,78,.055) !important; color: #26364b !important;
   }
   .desktop-elegant-sidebar .desktop-sidebar-brand {
-    display: flex; align-items: center; gap: 11px; min-height: 58px;
-    padding: 0 3px 18px; border-bottom: 1px solid #edf1f6;
+    display: flex; align-items: center; gap: 11px; min-height: 54px;
+    padding: 0 3px 12px; border-bottom: 1px solid #edf1f6;
   }
   .desktop-elegant-sidebar .desktop-sidebar-logo {
     display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center;
