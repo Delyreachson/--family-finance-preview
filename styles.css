@@ -18813,3 +18813,9 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
 #savingsGoalsView .savings-goal-form-panel > .panel-head{
   margin-bottom:12px;
 }
+
+
+/* NEW SAVINGS PLAN: reduce the gap between the optional note and deposit actions. */
+#savingsGoalsView #savingsGoalForm .savings-goal-form-actions{
+  margin-top:2px;
+}
