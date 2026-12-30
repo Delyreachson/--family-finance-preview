@@ -2789,6 +2789,7 @@ async function loadSavingsGoals(){
     renderSavingsGoals();
     renderChart('financeChart');
     renderChart('dashboardFinanceChart');
+    if(document.querySelector('#dashboardView:not(.hidden)'))renderDashboard();
     if(document.querySelector('#summaryView:not(.hidden)'))renderSmartFinancialInsights();
     savingsGoalsLastLoadedAt=Date.now();
     loaded=true;
