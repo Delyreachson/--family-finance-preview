@@ -110,6 +110,26 @@ function renderTransactions(){
  nav.innerHTML='<span class="pagination-info">បង្ហាញ '+(start+1)+'–'+Math.min(start+size,rows.length)+' ក្នុង '+rows.length+' ប្រតិបត្តិការ</span><div class="pagination-controls"><button type="button" class="pagination-nav" data-house-page="'+(currentPage-1)+'" '+(currentPage===1?'disabled':'')+'>មុន</button>'+buttons.join('')+'<button type="button" class="pagination-nav" data-house-page="'+(currentPage+1)+'" '+(currentPage===pageCount?'disabled':'')+'>បន្ទាប់</button></div>';
 }
 function render(){renderSummary();renderCalendar();renderTransactions()}
+const HOUSE_EXPENSE_CATEGORY_DEFAULTS=[
+ 'ស៊ីម៉ង់ត៍','ឥដ្ឋ','ខ្សាច់','ថ្ម','ដែកសរសៃ','ដែកដំបូល','ឈើ','ការ៉ូ','ក្បឿង','ថ្នាំលាប','កញ្ចក់','ទ្វារ','បង្អួច','សម្ភារៈបិទជញ្ជាំង និងពិដាន','សម្ភារៈបំពង់ទឹក និងអគ្គិសនី',
+ 'ថ្លៃជាងសំណង់','ថ្លៃជាងចាក់បេតុង','ថ្លៃជាងផ្សារដែក','ថ្លៃជាងដំបូល','ថ្លៃជាងការ៉ូ','ថ្លៃជាងអគ្គិសនី','ថ្លៃជាងទឹក','ថ្លៃជាងលាបថ្នាំ','ថ្លៃជាងឈើ និងទ្វារ',
+ 'ថ្លៃដឹកសម្ភារៈ','ថ្លៃរថយន្តដឹកដី','ថ្លៃជួលអេស្កាវ៉ាទ័រ','ថ្លៃជួលម៉ាស៊ីនលាយស៊ីម៉ង់ត៍','ថ្លៃជួលម៉ាស៊ីនបូមបេតុង','ថ្លៃប្រេងម៉ាស៊ីន និងឥន្ធនៈ',
+ 'ថ្លៃឈូសឆាយដី','ថ្លៃជីកគ្រឹះ','ថ្លៃចាក់ដីបំពេញ','ថ្លៃរបងការដ្ឋាន','ថ្លៃសម្អាតទីតាំង','ថ្លៃបូមទឹកចេញពីការដ្ឋាន',
+ 'ថ្លៃភ្ជាប់ទឹក','ថ្លៃភ្ជាប់អគ្គិសនី','ថ្លៃខ្សែភ្លើង និងឧបករណ៍អគ្គិសនី','ថ្លៃប្រព័ន្ធលូ','ថ្លៃប្រព័ន្ធបង្ហូរទឹក','ថ្លៃអាងទឹក និងស្នប់ទឹក',
+ 'ថ្លៃគូរប្លង់ផ្ទះ','ថ្លៃវិស្វករ','ថ្លៃអ្នកត្រួតពិនិត្យសំណង់','ថ្លៃលិខិតអនុញ្ញាតសាងសង់','ថ្លៃឯកសារផ្សេងៗ',
+ 'ថ្លៃតុបតែងខាងក្នុង','ថ្លៃតុបតែងខាងក្រៅ','ថ្លៃភ្លើងបំភ្លឺ','ថ្លៃសម្ភារៈបន្ទប់ទឹក','ថ្លៃផ្ទះបាយ','ថ្លៃគ្រឿងសង្ហារឹម','ថ្លៃសម្អាតផ្ទះក្រោយសាងសង់',
+ 'ថ្លៃទឹកប្រើប្រាស់','ថ្លៃអគ្គិសនីប្រើប្រាស់','ថ្លៃអាហារជាង','ថ្លៃស្នាក់នៅជាង','ថ្លៃការពារសម្ភារៈ','ចំណាយបន្ទាន់','ចំណាយផ្សេងៗ'
+];
+async function ensureHouseExpenseCategories(existing){
+ const known=new Set(existing.filter(item=>item.transaction_type==='expense').map(item=>item.name));
+ const missing=HOUSE_EXPENSE_CATEGORY_DEFAULTS.filter(name=>!known.has(name)).map(name=>({transaction_type:'expense',name}));
+ if(!missing.length)return existing;
+ const {error}=await db.from('house_construction_categories').insert(missing);
+ if(error&&error.code!=='23505')throw error;
+ const {data,error:reloadError}=await db.from('house_construction_categories').select('id,transaction_type,name,created_at').order('name',{ascending:true});
+ if(reloadError)throw reloadError;
+ return data||existing;
+}
 async function load(){
  if(!db)return;
  if(loading)return loading;
@@ -120,7 +140,7 @@ async function load(){
     db.from('house_construction_categories').select('id,transaction_type,name,created_at').order('name',{ascending:true})
    ]);
    if(tx.error)throw tx.error;if(cat.error)throw cat.error;
-   transactions=tx.data||[];categories=cat.data||[];loadedAt=Date.now();populateHouseReportPeriodOptions();renderCategories();syncCategoryFilterOptions();render();
+   transactions=tx.data||[];categories=await ensureHouseExpenseCategories(cat.data||[]);loadedAt=Date.now();populateHouseReportPeriodOptions();renderCategories();syncCategoryFilterOptions();render();
   }catch(error){notify('មិនអាចផ្ទុកទិន្នន័យសាងសង់ផ្ទះបានទេ៖ '+error.message,true);console.error('House construction load failed:',error)}
  })();
  try{await loading}finally{loading=null}
