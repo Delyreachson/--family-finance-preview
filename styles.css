@@ -18823,3 +18823,11 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
 #savingsGoalsView #savingsGoalForm .savings-goal-form-actions{
   margin-top:2px;
 }
+
+
+/* Mobile: keep the Dashboard TOTAL EXPENSE TODAY table and pagination 8px apart. */
+@media (max-width: 760px) {
+  #dashboardView #dailyTransactionsPanel #dailyTransactionPagination {
+    margin-top: 8px;
+  }
+}
