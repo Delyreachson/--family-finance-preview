@@ -18825,9 +18825,7 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
 }
 
 
-/* Mobile: keep the Dashboard TOTAL EXPENSE TODAY table and pagination 8px apart. */
-@media (max-width: 760px) {
-  #dashboardView #dailyTransactionsPanel #dailyTransactionPagination {
-    margin-top: 8px;
-  }
+/* Dashboard TOTAL EXPENSE TODAY: keep the table and pagination 8px apart on all screen sizes. */
+#dashboardView #dailyTransactionsPanel #dailyTransactionPagination {
+  margin-top: 8px;
 }
