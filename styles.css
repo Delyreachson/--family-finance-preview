@@ -18894,3 +18894,35 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
   #dashboardView .financial-overview-stat strong{font-size:19px}
   #dashboardView .dashboard-financial-overview .chart-wrap{height:250px}
 }
+
+
+/* Use the same compact blue circular TOP/DOWN controls on desktop and mobile. */
+.page-scroll-controls{
+  gap:8px!important;
+}
+.page-scroll-controls .scroll-control{
+  display:grid!important;
+  width:38px!important;
+  min-width:38px!important;
+  height:38px!important;
+  padding:0!important;
+  place-items:center;
+  border:1px solid #1f5277!important;
+  border-radius:50%!important;
+  background:#28658f!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  font:700 21px/1 'Kantumruy Pro',sans-serif!important;
+  box-shadow:0 4px 12px rgba(18,54,84,.24)!important;
+  touch-action:manipulation;
+}
+.page-scroll-controls .scroll-control:hover{
+  background:#1f5277!important;
+  border-color:#173f5c!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  transform:translateY(-1px);
+}
+.page-scroll-controls .scroll-control:active{
+  transform:scale(.94);
+}
