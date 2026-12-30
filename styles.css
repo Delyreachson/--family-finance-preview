@@ -18807,3 +18807,9 @@ body:has(#loginPanel:not(.hidden)) #passwordRecoveryForm button.btn.btn-primary.
 body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
   display: none !important;
 }
+
+
+/* Slightly tighten the heading-to-first-field spacing in the Savings Goals form. */
+#savingsGoalsView .savings-goal-form-panel > .panel-head{
+  margin-bottom:12px;
+}
