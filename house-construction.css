@@ -2252,3 +2252,64 @@
     color: #ffad91 !important;
   }
 }
+
+
+/* House Categories: compact mobile pagination stays fully inside each category panel. */
+@media (max-width:760px) {
+  #houseConstructionView .house-category-list > .category-table-section {
+    min-width:0;
+    max-width:100%;
+    box-sizing:border-box;
+  }
+  #houseConstructionView .house-category-list > .category-table-section .category-table-pagination {
+    display:flex;
+    box-sizing:border-box;
+    width:100%;
+    max-width:100%;
+    min-width:0;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    flex-wrap:nowrap;
+    gap:8px;
+    padding:10px 8px 2px;
+    overflow:hidden;
+  }
+  #houseConstructionView .house-category-list > .category-table-section .category-table-pagination .pagination-info {
+    display:block;
+    width:100%;
+    min-width:0;
+    text-align:center;
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
+  #houseConstructionView .house-category-list > .category-table-section .category-table-pagination .pagination-controls {
+    display:flex;
+    box-sizing:border-box;
+    width:100%;
+    max-width:100%;
+    min-width:0;
+    align-items:center;
+    justify-content:center;
+    flex:0 1 auto;
+    flex-wrap:nowrap;
+    gap:8px;
+  }
+  #houseConstructionView .house-category-list > .category-table-section .category-table-pagination .pagination-controls button {
+    flex:0 0 36px;
+    width:36px;
+    min-width:36px;
+    max-width:36px;
+    min-height:36px;
+    padding:0;
+  }
+  #houseConstructionView .house-category-list > .category-table-section .category-table-pagination .category-page-indicator {
+    flex:0 1 auto;
+    min-width:76px;
+    text-align:center;
+    color:var(--text-muted);
+    font-size:12px;
+    font-weight:700;
+    white-space:nowrap;
+  }
+}
