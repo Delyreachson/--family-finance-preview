@@ -2313,3 +2313,14 @@
     white-space:nowrap;
   }
 }
+
+
+/* HOUSE CATEGORIES mobile: prevent iOS double-tap zoom on pagination controls.
+   Keep the touch behavior limited to these buttons; preserve page zoom elsewhere. */
+@media (max-width:760px) {
+  #houseConstructionView .house-category-list > .category-table-section .category-table-pagination .pagination-controls button {
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
