@@ -18831,11 +18831,12 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
 }
 
 
-/* Desktop-only follow-up: lift the Family Finance workspace divider farther
-   from the Home item. Keep the mobile sidebar and all navigation behavior intact. */
+/* Desktop-only correction: reduce the brand block's minimum height so its
+   divider actually moves upward; retain a small gap before the Home item. */
 @media (min-width: 761px) {
   #appPanel > .desktop-elegant-sidebar .desktop-sidebar-brand {
-    padding-bottom: 8px !important;
+    min-height: 46px !important;
+    padding-bottom: 4px !important;
     margin-bottom: 5px !important;
   }
 }
