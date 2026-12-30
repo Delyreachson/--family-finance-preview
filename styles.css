@@ -18913,18 +18913,18 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
   aspect-ratio:1 / 1!important;
   padding:0!important;
   place-items:center;
-  border:1px solid #2563eb!important;
+  border:1px solid #064e73!important;
   border-radius:50%!important;
-  background:#3b82f6!important;
+  background:#075985!important;
   color:#fff!important;
   -webkit-text-fill-color:#fff!important;
   font:700 21px/1 'Kantumruy Pro',sans-serif!important;
-  box-shadow:0 4px 12px rgba(37,99,235,.22)!important;
+  box-shadow:0 4px 12px rgba(7,89,133,.24)!important;
   touch-action:manipulation;
 }
 .page-scroll-controls .scroll-control:hover{
-  background:#2563eb!important;
-  border-color:#1d4ed8!important;
+  background:#064e73!important;
+  border-color:#043b55!important;
   color:#fff!important;
   -webkit-text-fill-color:#fff!important;
   transform:translateY(-1px);
