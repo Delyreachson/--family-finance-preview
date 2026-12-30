@@ -18809,9 +18809,13 @@ body:has(#loginPanel:not(.hidden)) .page-scroll-controls {
 }
 
 
-/* Slightly tighten the heading-to-first-field spacing in the Savings Goals form. */
+/* NEW SAVINGS PLAN: explicitly override the global form-grid top margin so the
+   first field sits closer to the heading on both desktop and mobile. */
 #savingsGoalsView .savings-goal-form-panel > .panel-head{
-  margin-bottom:12px;
+  margin-bottom:8px;
+}
+#savingsGoalsView .savings-goal-form-panel > #savingsGoalForm{
+  margin-top:0;
 }
 
 
