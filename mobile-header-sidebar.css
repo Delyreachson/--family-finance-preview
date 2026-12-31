@@ -41,7 +41,7 @@
   .mobile-sidebar-links a,.mobile-sidebar-links button{
     display:flex;align-items:center;gap:13px;width:100%;min-height:49px;box-sizing:border-box;
     padding:10px 12px;border:0;border-radius:11px;background:transparent;color:#26394e;
-    font:650 13px/1.35 inherit;text-align:left;text-decoration:none;cursor:pointer;
+    font:inherit;font-size:13px;font-weight:650;line-height:1.35;text-align:left;text-decoration:none;cursor:pointer;
     touch-action:manipulation;-webkit-tap-highlight-color:transparent;
   }
   .mobile-sidebar-links a:active,.mobile-sidebar-links button:active{background:#edf3f8}
@@ -53,7 +53,7 @@
     flex-direction:column;gap:4px;background:#fff;border:1px solid #e2e8f0;border-radius:14px;
     box-shadow:0 12px 30px rgba(15,30,48,.18);
   }
-  .mobile-profile-menu button{display:flex;align-items:center;gap:10px;min-height:46px;padding:10px 12px;border:0;border-radius:9px;background:transparent;color:#26394e;font:650 13px inherit;text-align:left}
+  .mobile-profile-menu button{display:flex;align-items:center;gap:10px;min-height:46px;padding:10px 12px;border:0;border-radius:9px;background:transparent;color:#26394e;font:inherit;font-size:13px;font-weight:650;text-align:left}
   .mobile-profile-menu .mobile-profile-logout{color:#dc2626}
   :root[data-theme="dark"] .mobile-app-header{background:var(--surface,#182333);border-bottom-color:var(--border-main,rgba(148,163,184,.2))}
   :root[data-theme="dark"] .mobile-header-icon-button{color:var(--text-main,#e2e8f0)}
