@@ -4,11 +4,11 @@
   .mobile-app-header{
     position:fixed;inset:0 0 auto 0;z-index:1400;
     display:flex;align-items:center;justify-content:space-between;
-    box-sizing:border-box;height:60px;padding:0 16px;
+    box-sizing:border-box;height:calc(60px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) 16px 0;
     background:var(--surface,#fff);border-bottom:1px solid var(--border-main,rgba(148,163,184,.22));
     box-shadow:0 3px 14px rgba(20,38,58,.08);
   }
-  .mobile-header-spacer{display:block;height:60px;flex:none}
+  .mobile-header-spacer{display:block;height:calc(60px + env(safe-area-inset-top,0px));flex:none}
   .mobile-header-icon-button,.mobile-profile-toggle{
     display:grid;place-items:center;width:42px;height:42px;padding:0;
     border:0;border-radius:12px;background:transparent;color:var(--text-main,#203044);
@@ -48,7 +48,7 @@
   .mobile-sidebar-icon{display:grid;place-items:center;flex:0 0 22px;width:22px;height:22px;color:#28658f}
   .mobile-sidebar-icon svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
   .mobile-profile-menu:not([hidden]){
-    display:flex;position:fixed;z-index:1470;top:68px;right:12px;
+    display:flex;position:fixed;z-index:1470;top:calc(68px + env(safe-area-inset-top,0px));right:12px;
     width:min(220px,calc(100vw - 24px));padding:7px;box-sizing:border-box;
     flex-direction:column;gap:4px;background:#fff;border:1px solid #e2e8f0;border-radius:14px;
     box-shadow:0 12px 30px rgba(15,30,48,.18);
