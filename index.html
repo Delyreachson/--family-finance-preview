@@ -1112,7 +1112,15 @@ if ("serviceWorker" in navigator) {
     profileMenu.hidden=true;
     profileButton.setAttribute('aria-expanded','false');
   };
-  openButton.addEventListener('click',()=>setSidebarOpen(!sidebar.classList.contains('is-open')));
+  const syncSidebarThemeLabel=()=>{
+    const label=document.querySelector('#mobileSidebarTheme span:last-child');
+    if(label)label.textContent=document.documentElement.dataset.theme==='dark'?'Light Mode':'Dark Mode';
+  };
+  syncSidebarThemeLabel();
+  openButton.addEventListener('click',()=>{
+    syncSidebarThemeLabel();
+    setSidebarOpen(!sidebar.classList.contains('is-open'));
+  });
   closeButton?.addEventListener('click',()=>setSidebarOpen(false));
   backdrop.addEventListener('click',()=>setSidebarOpen(false));
   sidebar.querySelectorAll('a[data-mobile-target]').forEach(link=>{
@@ -1126,9 +1134,7 @@ if ("serviceWorker" in navigator) {
   });
   document.getElementById('mobileSidebarTheme')?.addEventListener('click',()=>{
     document.getElementById('mobileThemeToggleBtn')?.click();
-    const dark=document.documentElement.dataset.theme==='dark';
-    const label=document.querySelector('#mobileSidebarTheme span:last-child');
-    if(label)label.textContent=dark?'Light Mode':'Dark Mode';
+    syncSidebarThemeLabel();
   });
   profileButton.addEventListener('click',()=>{
     if(!mobileQuery.matches)return;
